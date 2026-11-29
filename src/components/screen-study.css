@@ -50,20 +50,17 @@
 .film-section-meta { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .85rem; color: var(--muted); }
 .film-section-meta span { color: var(--mint); font-weight: 700; }
 .film-study h3 { margin: 0; font-size: 1.07rem; }
-.film-reading { padding-block: 14px; border-block: 1px solid var(--film-rule); }
+.film-reading { gap: 14px; }
 .film-paragraph { display: grid; gap: 6px; }
-.film-prose { max-width: 62ch; font: clamp(18px, 2.4vw, 23px)/1.65 Georgia, "Times New Roman", serif; }
-.film-reveal { min-width: 0; padding-inline: 12px; border-inline-start: 2px solid #a7c6b2; background: var(--film-tint); border-radius: 0 8px 8px 0; }
+.film-reveal { min-width: 0; padding-inline: 12px; border-inline-start: 2px solid var(--line); background: var(--panel); border-radius: 0 8px 8px 0; }
 .film-reveal > summary { min-height: 44px; padding-block: 10px; color: #145038; font-weight: 620; }
 .film-reveal > :not(summary) { margin-bottom: 12px; }
 .film-reveal > p { max-width: 68ch; }
 .film-phrases, .film-dialogue { display: grid; gap: 10px; margin: 0; padding: 0; }
-.film-phrases > div, .film-dialogue li { padding: 10px 12px; border: 1px solid var(--film-rule); border-radius: 9px; min-width: 0; overflow-wrap: anywhere; }
 .film-phrases dt, .film-dialogue strong { font-weight: 680; }
 .film-phrases dd { margin-inline-start: 0; }
-.film-phrases dd p { margin-top: 4px; font-style: italic; }
+.film-phrases dd p { margin-top: 4px; }
 .film-dialogue { list-style: none; }
-.film-dialogue li { background: var(--panel); }
 .film-dialogue strong { display: block; margin-bottom: 3px; color: var(--mint); font-size: .84rem; }
 .film-scene-footer, .film-pagination, .film-word-list { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .film-scene-footer { justify-content: space-between; }

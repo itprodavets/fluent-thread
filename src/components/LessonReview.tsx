@@ -66,7 +66,7 @@ function MaterialReviewCard({ resource, topics, refresh }: { resource: Resource;
     <p className="source-text">{resource.prompt || (resource.kind === 'dialogue' ? 'Разыграй диалог своими словами.' : 'Вспомни основные мысли и перескажи своими словами.')}</p>
     {content.passage && <p className="source-text" lang={resource.language}>{content.passage}</p>}
     <label>Твой ответ<textarea value={answer} onChange={event => setAnswer(event.target.value)} rows={3} lang={resource.language} /></label>
-    {revealed ? <><SourceLink url={content.url} /><ReadableMaterial text={content.reference} language={resource.language} translation={resource.translation} dialogue={resource.kind === 'dialogue'} /><MaterialReview resource={resource} onRated={refresh} /></>
+    {revealed ? <><SourceLink url={content.url} /><ReadableMaterial text={content.reference} language={resource.language} translation={resource.translation} dialogue={resource.kind === 'dialogue'} exercise={resource.kind === 'exercise'} /><MaterialReview resource={resource} onRated={refresh} /></>
       : <button type="button" className="primary" onClick={() => reveal(true)}>Показать ответ</button>}
   </article>;
 }

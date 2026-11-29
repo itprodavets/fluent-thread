@@ -111,27 +111,27 @@ export function ScreenStudy() {
           <h2 id="film-scene-title" tabIndex={-1} ref={sceneHeading}>{chapter.title}</h2>
           <p className="sub">{chapter.cue}</p>
         </header>
-        <section className="film-reading" aria-label="Текст для чтения">
+        <section className="film-reading reading-paper" aria-label="Текст для чтения">
           <h3>Пересказ</h3>
           {en.map((paragraph, index) => <div className="film-paragraph" key={index}>
             <p className="film-prose" lang="en">{paragraph}</p>
-            {ru.length === en.length && <details className="film-reveal"><summary>Показать перевод</summary><p lang="ru">{ru[index]}</p></details>}
+            {ru.length === en.length && <details className="film-reveal reading-translation"><summary>Показать перевод</summary><p lang="ru">{ru[index]}</p></details>}
           </div>)}
-          {ru.length !== en.length && <details className="film-reveal"><summary>Показать перевод</summary>{ru.map((value, index) => <p lang="ru" key={index}>{value}</p>)}</details>}
+          {ru.length !== en.length && <details className="film-reveal reading-translation"><summary>Показать перевод</summary>{ru.map((value, index) => <p lang="ru" key={index}>{value}</p>)}</details>}
         </section>
-        <section aria-label="Понимание на слух" className="film-activity">
+        <section aria-label="Понимание на слух" className="film-activity reading-task">
           <h3>Понимание на слух</h3>
           <p lang="en">{version.listening}</p>
           <details className="film-reveal"><summary>Сверить ответ</summary><p lang="en">{version.answer}</p></details>
         </section>
-        <section className="film-activity" aria-label="Полезные фразы">
+        <section className="film-activity reading-task" aria-label="Полезные фразы">
           <h3>Полезные фразы</h3>
           <dl className="film-phrases">{chapter.phrases.map(([phrase, translation, example]) => <div key={phrase}>
             <dt lang="en">{phrase}</dt>
             <dd>{translation}<p lang="en">{example}</p></dd>
           </div>)}</dl>
         </section>
-        <section className="film-activity" aria-label="Обсуждение">
+        <section className="film-activity reading-task" aria-label="Обсуждение">
           <h3>Обсуждение</h3>
           <p lang="en">{version.discussion}</p>
           <details className="film-reveal"><summary>Показать пример ответа</summary><p lang="en">{version.model}</p></details>

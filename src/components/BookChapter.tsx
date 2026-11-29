@@ -95,7 +95,7 @@ function ChapterReader({ chapter, number }: { chapter: Chapter; number: number }
       </div>
       {chapter.translation && <p className="sub">{chapter.translation}</p>}
     </header>
-    <article className="book-text" aria-label="Английский оригинал и перевод главы">
+    <article className="book-text reading-paper" aria-label="Английский оригинал и перевод главы">
       {chapter.paragraphs.map((paragraph, index) => <div className="book-paragraph" data-style={paragraph.kind} key={index}>
         <p className="book-prose" lang="en">{paragraph.cells ? <>
           <span>{paragraph.cells[0]}</span><span>{paragraph.cells.slice(1).join(' ')}</span>
