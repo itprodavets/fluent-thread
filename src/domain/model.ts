@@ -78,6 +78,7 @@ export interface AnkiImportReport {
 
 export interface Study {
   profileName?: string;
+  mobileShortcuts?: Page[];
   language: string;
   languages: Record<string, object>;
   words: Word[];

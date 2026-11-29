@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import { pages } from '../domain/model';
-import type { Page } from '../domain/model';
+import type { Page, Study } from '../domain/model';
+import { useWorkspace } from '../context';
+import { useIdentity, useProfileStore } from '../profiles';
 import { LanguageMenu } from './Language';
 import { Icon } from './Icon';
 import { ProfileSummary } from './ProfileSummary';
@@ -33,25 +35,27 @@ const defaultShortcuts = mobileLinks.slice(0, 3);
 const shortcutLimit = 3;
 const shortcutKey = 'fluent-thread:mobile-shortcuts';
 
-function readShortcuts(): MobileLink[] {
-  try {
-    const saved = localStorage.getItem(shortcutKey);
-    if (saved === null) return defaultShortcuts;
-    const values: unknown = JSON.parse(saved);
-    if (!Array.isArray(values)) return defaultShortcuts;
-    const links = [...new Set(values)].flatMap(value => {
-      const entry = mobileLinks.find(link => link.page === value);
-      return entry ? [entry] : [];
-    });
-    return links.length || values.length === 0 ? links.slice(0, shortcutLimit) : defaultShortcuts;
-  } catch {
-    return defaultShortcuts;
-  }
+function shortcutLinks(values: unknown): MobileLink[] | undefined {
+  if (!Array.isArray(values)) return undefined;
+  const links = [...new Set(values)].flatMap(value => {
+    const entry = mobileLinks.find(link => link.page === value);
+    return entry ? [entry] : [];
+  });
+  return links.length || values.length === 0 ? links.slice(0, shortcutLimit) : undefined;
+}
+
+function readBrowserShortcuts(): MobileLink[] | undefined {
+  try { return shortcutLinks(JSON.parse(localStorage.getItem(shortcutKey) ?? 'null')); }
+  catch { return undefined; }
 }
 
 function MobileNav({ page }: { page: Page }) {
+  const { study, update, notify } = useWorkspace();
+  const { user, storageMode } = useIdentity();
+  const store = useProfileStore();
   const menu = useRef<HTMLDialogElement>(null);
-  const [shortcuts, setShortcuts] = useState(readShortcuts);
+  const [browserShortcuts] = useState(readBrowserShortcuts);
+  const [transferring, setTransferring] = useState(false);
   const [editing, setEditing] = useState(false);
   useEffect(() => { menu.current?.close(); }, [page]);
   useEffect(() => {
@@ -63,25 +67,54 @@ function MobileNav({ page }: { page: Page }) {
     return () => mobile.removeEventListener('change', closeOnDesktop);
   }, []);
 
-  function saveShortcuts(next: MobileLink[]) {
-    setShortcuts(next);
-    try { localStorage.setItem(shortcutKey, JSON.stringify(next.map(entry => entry.page))); }
-    catch { /* The menu remains usable for the current visit. */ }
-  }
-
+  const fallbackShortcuts = (user ? undefined : browserShortcuts) ?? defaultShortcuts;
+  const shortcutsFor = (current: Study) => shortcutLinks(current.mobileShortcuts) ?? fallbackShortcuts;
+  const shortcuts = shortcutsFor(study);
   const pinned = new Set(shortcuts.map(entry => entry.page));
   const full = shortcuts.length >= shortcutLimit;
-  function toggleShortcut(entry: MobileLink) {
-    if (pinned.has(entry.page)) saveShortcuts(shortcuts.filter(link => link.page !== entry.page));
-    else if (!full) saveShortcuts([...shortcuts, entry]);
+
+  function editShortcuts(edit: (links: MobileLink[]) => MobileLink[]) {
+    void update(current => {
+      const links = shortcutsFor(current);
+      const next = edit(links);
+      if (next === links) return current;
+      return { ...current, mobileShortcuts: next.map(entry => entry.page) };
+    });
   }
 
-  function moveShortcut(index: number, direction: -1 | 1) {
-    const target = index + direction;
-    if (target < 0 || target >= shortcuts.length) return;
-    const next = [...shortcuts];
-    [next[index], next[target]] = [next[target], next[index]];
-    saveShortcuts(next);
+  function toggleShortcut(entry: MobileLink) {
+    editShortcuts(links => {
+      if (links.some(link => link.page === entry.page)) return links.filter(link => link.page !== entry.page);
+      return links.length < shortcutLimit ? [...links, entry] : links;
+    });
+  }
+
+  function moveShortcut(entry: MobileLink, direction: -1 | 1) {
+    editShortcuts(links => {
+      const index = links.findIndex(link => link.page === entry.page);
+      const target = index + direction;
+      if (index < 0 || target < 0 || target >= links.length) return links;
+      const next = [...links];
+      [next[index], next[target]] = [next[target], next[index]];
+      return next;
+    });
+  }
+
+  async function transferBrowserShortcuts() {
+    if (!browserShortcuts) return;
+    setTransferring(true);
+    try {
+      if (storageMode === 'cloud') {
+        await store.sync();
+        if (store.getStatus().state !== 'synced') {
+          notify('Профиль пока не синхронизирован. Попробуй перенести меню после подключения.');
+          return;
+        }
+      }
+      await update(current => current.mobileShortcuts === undefined
+        ? { ...current, mobileShortcuts: browserShortcuts.map(entry => entry.page) }
+        : current);
+    } finally { setTransferring(false); }
   }
 
   const sections = mobileSections.map(section => {
@@ -120,20 +153,27 @@ function MobileNav({ page }: { page: Page }) {
           <button type="button" className={editing ? 'primary' : ''} onClick={() => setEditing(!editing)}>
             {editing ? 'Готово' : 'Настроить нижнее меню'}
           </button>
-          {editing && <button type="button" onClick={() => saveShortcuts(defaultShortcuts)}>По умолчанию</button>}
+          {editing && <button type="button" onClick={() => editShortcuts(() => defaultShortcuts)}>По умолчанию</button>}
         </div>
         {editing ? <>
           <p className="mobile-shortcut-status" role="status">
             Закреплено {shortcuts.length} из {shortcutLimit}. {full ? 'Сними отметку, чтобы выбрать другой раздел.' : 'Выбери, что закрепить.'}
           </p>
+          <p className="mobile-shortcut-status">{storageMode === 'cloud'
+            ? 'Меню синхронизируется с профилем.'
+            : 'Меню сохраняется на этом устройстве.'}</p>
+          {user && browserShortcuts && study.mobileShortcuts === undefined && <button type="button" className="mobile-shortcut-transfer"
+            disabled={transferring || storageMode === 'checking' || storageMode === 'error'} onClick={() => void transferBrowserShortcuts()}>
+            Перенести меню из этого браузера
+          </button>}
           {shortcuts.length > 1 && <section className="mobile-section-group mobile-shortcut-order" aria-labelledby="shortcut-order-title">
             <h3 id="shortcut-order-title">Порядок слева направо</h3>
             <ol>{shortcuts.map((entry, index) => <li key={entry.page}>
               <span><Icon name={entry.icon} />{entry.label}</span>
               <button type="button" aria-label={entry.label + ' — переместить левее'} aria-disabled={index === 0}
-                onClick={() => moveShortcut(index, -1)}>←</button>
+                onClick={() => moveShortcut(entry, -1)}>←</button>
               <button type="button" aria-label={entry.label + ' — переместить правее'} aria-disabled={index === shortcuts.length - 1}
-                onClick={() => moveShortcut(index, 1)}>→</button>
+                onClick={() => moveShortcut(entry, 1)}>→</button>
             </li>)}</ol>
             <p className="sr-only" role="status">{shortcuts.map(entry => entry.label).join(', ')}</p>
           </section>}

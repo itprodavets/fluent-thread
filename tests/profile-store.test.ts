@@ -105,3 +105,41 @@ test('a temporary policy failure pauses transport without losing outbox or local
   assert.equal(store.document.outbox?.mutation,doc.outbox.mutation);
   store.dispose();
 });
+
+test('mobile shortcuts retain profile order on another device and sync an empty menu', async () => {
+  const rows = new Map<string, { id: string; value: unknown; revision: number }>();
+  let revision = 0;
+  const transport: SyncTransport = {
+    pull: async cursor => [...rows.values()].filter(row => row.revision > cursor),
+    push: async batch => {
+      const applied = batch.changes.map(({ id, value, expected }) => {
+        assert.equal(expected, rows.get(id)?.revision ?? 0);
+        const row = { id, value: structuredClone(value), revision: ++revision };
+        rows.set(id, row);
+        return row;
+      });
+      return { applied, conflicts: [] };
+    }
+  };
+  const a = new ProfileStore('same-user', fresh(), async () => {}, transport);
+  const b = new ProfileStore('same-user', fresh(), async () => {}, transport);
+  const other = new ProfileStore('other-user', fresh(), async () => {});
+  try {
+    await a.update(study => ({ ...study, mobileShortcuts: ['screen', 'map', 'today'] }));
+    await a.sync();
+    await b.sync();
+    assert.deepEqual(b.getStudy().mobileShortcuts, ['screen', 'map', 'today']);
+    assert.equal(other.getStudy().mobileShortcuts, undefined);
+
+    await b.update(study => ({ ...study, mobileShortcuts: ['today', 'screen', 'map'] }));
+    await b.sync();
+    await a.sync();
+    assert.deepEqual(a.getStudy().mobileShortcuts, ['today', 'screen', 'map']);
+
+    await a.update(study => ({ ...study, mobileShortcuts: [] }));
+    await a.sync();
+    await b.sync();
+    assert.deepEqual(b.getStudy().mobileShortcuts, []);
+    assert.equal(b.getDocument().conflicts.length, 0);
+  } finally { a.dispose(); b.dispose(); other.dispose(); }
+});
