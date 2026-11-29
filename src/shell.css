@@ -82,7 +82,7 @@ input:disabled, textarea:disabled { background: #f3f5f0; color: #56645b; }
     z-index: 10;
     inset: auto 0 0;
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 4px;
     padding: 6px max(8px, env(safe-area-inset-right)) max(6px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
     border-top: 1px solid #d8e0d2;
@@ -129,14 +129,6 @@ input:disabled, textarea:disabled { background: #f3f5f0; color: #56645b; }
   .mobile-section-panel header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
   .mobile-section-panel h2 { font-size: 1.25rem; line-height: 1.2; }
   .mobile-section-panel header button { flex: 0 0 44px; padding: 0; }
-  .mobile-section-panel nav { display: grid; gap: 4px; }
-  .mobile-section-panel nav a {
-    display: flex;
-    justify-content: flex-start;
-    gap: 12px;
-    padding: 9px 10px;
-    overflow-wrap: anywhere;
-  }
   .topbar { min-height: 68px; padding: 10px 20px; }
   .mobile-brand { display: flex; font-size: 18px; margin: 0; }
   .breadcrumb, .account-control > span { display: none; }

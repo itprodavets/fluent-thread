@@ -159,9 +159,30 @@
   .mobile-section-panel { padding-top: 12px; }
   .mobile-section-panel header { margin-bottom: 12px; }
   .mobile-section-panel h2 { font: 700 1.55rem/1.15 var(--reading-font); }
-  .mobile-section-panel nav { grid-template-columns: minmax(0, 1fr); gap: 6px; }
-  .mobile-section-panel nav a { min-height: 48px; align-items: center; border: 1px solid var(--line); font-size: .9375rem; }
-  .mobile-section-panel nav a .icon { color: var(--mint); }
+  .mobile-section-panel nav { display: grid; gap: 14px; }
+  .mobile-section-group h3 { margin: 0 0 6px 2px; color: var(--muted); font-size: .8125rem; }
+  .mobile-section-group ul {
+    margin: 0;
+    padding: 3px;
+    list-style: none;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--reading-paper);
+  }
+  .mobile-section-group li + li { border-top: 1px solid var(--line); }
+  .mobile-section-group a {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    justify-items: start;
+    gap: 10px;
+    min-height: 44px;
+    padding: 8px 10px;
+    color: var(--ink);
+    font-size: .9375rem;
+  }
+  .mobile-section-group a > .icon { color: var(--mint); }
+  .mobile-section-group .mobile-section-arrow { width: 16px; height: 16px; }
   #screen .account-sections { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
