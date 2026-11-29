@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useWorkspace } from '../context';
+import { gatsbyChapterHref, gatsbyFilmId } from '../domain/book-routes';
 import { materialLessonHref } from '../domain/material-route';
 import { selectLanguage } from '../domain/model';
 import { addFilmPractice, filmDialogueTitle, filmLevels, filmText, filmTopic } from '../domain/screen-study';
@@ -9,14 +10,14 @@ import './screen-study.css';
 
 const guides = import.meta.glob<FilmGuide>('../../materials/en/screen/*/guide.json', { eager: true, import: 'default' });
 const films = Object.entries(guides).map(([path, guide]) => ({ id: path.split('/').at(-2)!, ...guide }))
-  .sort((a, b) => Number(b.id === 'the-great-gatsby-2013') - Number(a.id === 'the-great-gatsby-2013') || a.title.localeCompare(b.title));
+  .sort((a, b) => Number(b.id === gatsbyFilmId) - Number(a.id === gatsbyFilmId) || a.title.localeCompare(b.title));
 
 const levelNames: Record<FilmLevel, string> = { B1: 'Основной смысл', B2: 'Детали речи', C1: 'Подтекст и оттенки' };
 const paragraphs = (text: string) => text.trim().split(/\r?\n\s*\r?\n/);
 
 export function ScreenStudy() {
   const { study, update, notify } = useWorkspace();
-  const [film, setFilm] = useState(films[0]);
+  const [film, setFilm] = useState(() => films.find(entry => location.hash === '#screen/' + entry.id) ?? films[0]);
   const [level, setLevel] = useState<FilmLevel>('B2');
   const [mode, setMode] = useState<'scenes' | 'subtitles'>('scenes');
   const [position, setPosition] = useState(0);
@@ -101,6 +102,7 @@ export function ScreenStudy() {
           </select>
         </label>
         <p className="sub">В разборе есть спойлеры.</p>
+        {film.id === gatsbyFilmId && <a href={gatsbyChapterHref}>Читать главу I романа →</a>}
         {(film.book || film.source) && <a href={film.book ?? film.source} target="_blank" rel="noreferrer">{film.book ? 'Роман Фицджеральда ↗' : 'Страница фильма ↗'}</a>}
       </aside>
       <article className="film-reader" aria-labelledby="film-scene-title" key={film.id + ':' + position + ':' + level}>
