@@ -1,5 +1,5 @@
 import { lazy, useState } from 'react';
-import { gatsbyChapterHref, gatsbyFilmHref } from '../domain/book-routes';
+import { gatsbyBookHref, gatsbyChapterNumber, gatsbyFilmHref } from '../domain/book-routes';
 import { useWorkspace } from '../context';
 import { storyHourLesson } from '../domain/bundled-lessons';
 import { applyChatPackage, parseChatPackage } from '../domain/chat-package.js';
@@ -8,8 +8,12 @@ import { Heading } from './common';
 
 const BookChapter = lazy(() => import('./BookChapter').then(module => ({ default: module.BookChapter })));
 
+const BookContents = lazy(() => import('./BookChapter').then(module => ({ default: module.BookContents })));
+
 export function Resources() {
-  return location.hash === gatsbyChapterHref ? <BookChapter /> : <ResourceCatalog />;
+  const number = gatsbyChapterNumber(location.hash);
+  if (number) return <BookChapter number={number} />;
+  return location.hash === gatsbyBookHref ? <BookContents /> : <ResourceCatalog />;
 }
 
 function ResourceCatalog() {
@@ -39,9 +43,9 @@ function ResourceCatalog() {
         <article className="resource">
           <p className="kicker">Роман · F. Scott Fitzgerald</p>
           <h3 lang="en">The Great Gatsby</h3>
-          <p>Глава I целиком. Английский оригинал, перевод по абзацам и пояснения к выражениям.</p>
+          <p>Все девять глав. Английский оригинал, перевод по абзацам и пояснения к выражениям.</p>
           <div className="actions">
-            <a className="button primary" href={gatsbyChapterHref}>Читать первую главу</a>
+            <a className="button primary" href={gatsbyBookHref}>Оглавление романа</a>
             <a className="button" href={gatsbyFilmHref}>Разбор фильма 2013 года</a>
           </div>
         </article>

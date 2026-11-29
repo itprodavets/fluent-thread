@@ -1,0 +1,955 @@
+{
+  "source": "https://standardebooks.org/ebooks/f-scott-fitzgerald/the-great-gatsby/text/chapter-3",
+  "translation": "Учебный перевод на основе машинного. Сложные фрагменты сверены с оригиналом.",
+  "paragraphs": [
+    {
+      "en": "There was music from my neighbour’s house through the summer nights. In his blue gardens men and girls came and went like moths among the whisperings and the champagne and the stars. At high tide in the afternoon I watched his guests diving from the tower of his raft, or taking the sun on the hot sand of his beach while his two motorboats slit the waters of the Sound, drawing aquaplanes over cataracts of foam. On weekends his Rolls-Royce became an omnibus, bearing parties to and from the city between nine in the morning and long past midnight, while his station wagon scampered like a brisk yellow bug to meet all trains. And on Mondays eight servants, including an extra gardener, toiled all day with mops and scrubbing-brushes and hammers and garden-shears, repairing the ravages of the night before.",
+      "ru": "Летними ночами из дома моего соседа доносилась музыка. По его синим садам, среди шёпота, шампанского и звёзд, словно мотыльки, сновали мужчины и девушки. Днём, в прилив, я смотрел, как гости ныряют с вышки на его плоту или греются на раскалённом песке его пляжа, а два моторных катера рассекают воды пролива и тащат за собой доски для катания через каскады пены. По выходным его «роллс-ройс» превращался в омнибус и с девяти утра до глубокой ночи возил компании из города и обратно, а жёлтый универсал, точно проворный жучок, спешил встречать каждый поезд. По понедельникам восемь слуг, включая ещё одного садовника, весь день трудились со швабрами, щётками, молотками и садовыми ножницами, устраняя следы вчерашнего разорения.",
+      "notes": [
+        {
+          "term": "taking the sun",
+          "meaning": "загорая, греясь на солнце",
+          "explanation": "Здесь take the sun означает проводить время на солнце. В современном английском привычнее sunbathe."
+        }
+      ]
+    },
+    {
+      "en": "Every Friday five crates of oranges and lemons arrived from a fruiterer in New York⁠—every Monday these same oranges and lemons left his back door in a pyramid of pulpless halves. There was a machine in the kitchen which could extract the juice of two hundred oranges in half an hour if a little button was pressed two hundred times by a butler’s thumb.",
+      "ru": "Каждую пятницу пять ящиков апельсинов и лимонов прибывали из фруктового магазина в Нью-Йорке — каждый понедельник эти же апельсины и лимоны покидали его заднюю дверь в пирамиде из безмякотных половинок. На кухне была машина, которая могла извлечь сок из двухсот апельсинов за полчаса, если маленькая кнопка была нажата большим пальцем дворецкого двести раз."
+    },
+    {
+      "en": "At least once a fortnight a corps of caterers came down with several hundred feet of canvas and enough coloured lights to make a Christmas tree of Gatsby’s enormous garden. On buffet tables, garnished with glistening hors-d’oeuvre, spiced baked hams crowded against salads of harlequin designs and pastry pigs and turkeys bewitched to a dark gold. In the main hall a bar with a real brass rail was set up, and stocked with gins and liquors and with cordials so long forgotten that most of his female guests were too young to know one from another.",
+      "ru": "По крайней мере, раз в две недели в город приходили несколько сотен футов холста и достаточно разноцветных огней, чтобы сделать рождественскую елку в огромном саду Гэтсби. На шведских столах, украшенных блестящими закусками, пряные печеные ветчины, переполненные салатами арлекиновых дизайнов и кондитерскими свиньями и индейками, заколдованными до темного золота. В главном зале был устроен бар с настоящим латунным рельсом, наполненный джинами и ликерами и так давно забытый, что большинство его гостей-женщин были слишком молоды, чтобы знать друг друга."
+    },
+    {
+      "en": "By seven o’clock the orchestra has arrived, no thin five-piece affair, but a whole pitful of oboes and trombones and saxophones and viols and cornets and piccolos, and low and high drums. The last swimmers have come in from the beach now and are dressing upstairs; the cars from New York are parked five deep in the drive, and already the halls and salons and verandas are gaudy with primary colours, and hair bobbed in strange new ways, and shawls beyond the dreams of Castile. The bar is in full swing, and floating rounds of cocktails permeate the garden outside, until the air is alive with chatter and laughter, and casual innuendo and introductions forgotten on the spot, and enthusiastic meetings between women who never knew each other’s names.",
+      "ru": "К семи часам оркестр прибыл, не тонкий пять штук дело, но целый кучи гобоев и тромбонов и саксофонов и виолы и корнеты и пикколо, и низкие и высокие барабаны. Последние пловцы пришли с пляжа и одеваются наверху; машины из Нью-Йорка припаркованы в пяти глубинах дороги, и уже залы, салоны и веранды безвкусны с основными цветами, и волосы покачиваются странным новым способом, и шали за пределами мечты Кастилии. Бар в самом разгаре, и плавающие раунды коктейлей пронизывают сад снаружи, пока воздух не оживет болтовней и смехом, случайными намеками и представлениями, забытыми на месте, и восторженными встречами между женщинами, которые никогда не знали имен друг друга."
+    },
+    {
+      "en": "The lights grow brighter as the earth lurches away from the sun, and now the orchestra is playing yellow cocktail music, and the opera of voices pitches a key higher. Laughter is easier minute by minute, spilled with prodigality, tipped out at a cheerful word. The groups change more swiftly, swell with new arrivals, dissolve and form in the same breath; already there are wanderers, confident girls who weave here and there among the stouter and more stable, become for a sharp, joyous moment the centre of a group, and then, excited with triumph, glide on through the sea-change of faces and voices and colour under the constantly changing light.",
+      "ru": "Огни разгораются ярче, пока Земля рывком уходит от солнца. Оркестр уже играет жёлтую музыку коктейлей, и опера голосов поднимается на тон выше. Смех с каждой минутой даётся легче, льётся без счёта, выплёскивается от одного весёлого слова. Компании меняются всё быстрее, разрастаются с приходом новых гостей, распадаются и тут же собираются вновь. Вот уже появились и странницы — уверенные в себе девушки, которые снуют среди гостей потяжелее и степеннее, на короткий, упоительный миг становятся центром одной из компаний и, воодушевлённые победой, скользят дальше сквозь текучее море лиц, голосов и красок под беспрестанно меняющимся светом.",
+      "notes": [
+        {
+          "term": "yellow cocktail music",
+          "meaning": "жёлтая музыка коктейлей",
+          "explanation": "Ник переносит цвет на звук. Музыка сливается с огнями и напитками в одно впечатление."
+        }
+      ]
+    },
+    {
+      "en": "Suddenly one of these gypsies, in trembling opal, seizes a cocktail out of the air, dumps it down for courage and, moving her hands like Frisco, dances out alone on the canvas platform. A momentary hush; the orchestra leader varies his rhythm obligingly for her, and there is a burst of chatter as the erroneous news goes around that she is Gilda Gray’s understudy from the Follies. The party has begun.",
+      "ru": "Вдруг одна из этих цыганок, в дрожащем опале, выхватывает из воздуха коктейль, сбрасывает его вниз для храбрости и, двигая руками, как Фриско, танцует в одиночестве на холщовой платформе. Сиюминутное молчание; руководитель оркестра меняет свой ритм, чтобы угодить ей, и появляется вспышка болтовни, когда появляются ошибочные новости о том, что она дублер Джильды Грей из Follies. Вечеринка началась."
+    },
+    {
+      "en": "I believe that on the first night I went to Gatsby’s house I was one of the few guests who had actually been invited. People were not invited⁠—they went there. They got into automobiles which bore them out to Long Island, and somehow they ended up at Gatsby’s door. Once there they were introduced by somebody who knew Gatsby, and after that they conducted themselves according to the rules of behaviour associated with an amusement park. Sometimes they came and went without having met Gatsby at all, came for the party with a simplicity of heart that was its own ticket of admission.",
+      "ru": "Я думаю, что в первый вечер, когда я пришел в дом Гэтсби, я был одним из немногих гостей, которые были приглашены. Людей не приглашали — они туда ходили. Они садились в машины, которые доставляли их на Лонг-Айленд, и каким-то образом они оказались у двери Гэтсби. Однажды их представил кто-то, кто знал Гэтсби, и после этого они вели себя по правилам поведения, связанным с парком развлечений. Иногда они приходили и уходили, совсем не встречаясь с Гэтсби, приходили на вечеринку с простотой сердца, которая была их собственным билетом."
+    },
+    {
+      "en": "I had been actually invited. A chauffeur in a uniform of robin’s-egg blue crossed my lawn early that Saturday morning with a surprisingly formal note from his employer: the honour would be entirely Gatsby’s, it said, if I would attend his “little party” that night. He had seen me several times, and had intended to call on me long before, but a peculiar combination of circumstances had prevented it⁠—signed Jay Gatsby, in a majestic hand.",
+      "ru": "Меня действительно пригласили. Шофер в форме голубого малинового яйца пересек мою лужайку рано утром в субботу с неожиданно официальной запиской от своего работодателя: честь была бы полностью у Гэтсби, если бы я присутствовал на его «маленькой вечеринке» в тот вечер. Он видел меня несколько раз, и намеревался позвать меня задолго до этого, но особая комбинация обстоятельств помешала этому - подписал Джей Гэтсби, в величественной руке.",
+      "notes": [
+        {
+          "term": "robin’s-egg blue",
+          "meaning": "нежно-голубой с бирюзовым оттенком",
+          "explanation": "Название цвета отсылает к яйцам американского странствующего дрозда. Дефис объединяет первые два слова в определение."
+        }
+      ]
+    },
+    {
+      "en": "Dressed up in white flannels I went over to his lawn a little after seven, and wandered around rather ill at ease among swirls and eddies of people I didn’t know⁠—though here and there was a face I had noticed on the commuting train. I was immediately struck by the number of young Englishmen dotted about; all well dressed, all looking a little hungry, and all talking in low, earnest voices to solid and prosperous Americans. I was sure that they were selling something: bonds or insurance or automobiles. They were at least agonizingly aware of the easy money in the vicinity and convinced that it was theirs for a few words in the right key.",
+      "ru": "Одетый в белые фланели, я подошел к его лужайке чуть позже семи и довольно непринужденно бродил среди вихрей и вихрей людей, которых я не знал, хотя здесь и там было лицо, которое я заметил в поезде. Я был сразу поражен количеством молодых англичан, разбросанных вокруг; все хорошо одеты, все выглядят немного голодными, и все говорят низкими, искренними голосами солидным и процветающим американцам. Я был уверен, что они продают что-то: облигации, страховку или автомобили. Они, по крайней мере, мучительно знали о легких деньгах в окрестностях и были убеждены, что это их для нескольких слов в правильном ключе.",
+      "notes": [
+        {
+          "term": "swirls and eddies of people",
+          "meaning": "водовороты и завихрения толпы",
+          "explanation": "Оба слова описывают движение воды. Здесь они показывают, как незнакомые люди собираются группами и расходятся."
+        }
+      ]
+    },
+    {
+      "en": "As soon as I arrived I made an attempt to find my host, but the two or three people of whom I asked his whereabouts stared at me in such an amazed way, and denied so vehemently any knowledge of his movements, that I slunk off in the direction of the cocktail table⁠—the only place in the garden where a single man could linger without looking purposeless and alone.",
+      "ru": "Как только я приехал, я попытался найти своего хозяина, но два или три человека, о которых я спросил его местонахождение, смотрели на меня с таким изумлением и так яростно отрицали любое знание о его движениях, что я ускользнул в сторону коктейльного стола - единственное место, где я мог найти его. В саду, где один человек может задержаться, не глядя бесцельно и в одиночестве."
+    },
+    {
+      "en": "I was on my way to get roaring drunk from sheer embarrassment when Jordan Baker came out of the house and stood at the head of the marble steps, leaning a little backward and looking with contemptuous interest down into the garden.",
+      "ru": "Я собирался напиться от смущения, когда Джордан Бейкер вышел из дома и встал во главе мраморных ступеней, наклонившись немного назад и с презрительным интересом глядя в сад.",
+      "notes": [
+        {
+          "term": "get roaring drunk",
+          "meaning": "напиться в стельку",
+          "explanation": "Roaring служит усилителем. Ник шутит, что собрался сильно напиться от неловкости."
+        }
+      ]
+    },
+    {
+      "en": "Welcome or not, I found it necessary to attach myself to someone before I should begin to address cordial remarks to the passersby.",
+      "ru": "Добро пожаловать или нет, я счел необходимым присоединиться к кому-то, прежде чем начать обращаться с сердечными замечаниями к прохожим."
+    },
+    {
+      "en": "“Hello!” I roared, advancing toward her. My voice seemed unnaturally loud across the garden.",
+      "ru": "«Здравствуйте!» Я рычал, приближаясь к ней. Мой голос казался неестественно громким по всему саду."
+    },
+    {
+      "en": "“I thought you might be here,” she responded absently as I came up. “I remembered you lived next door to⁠—”",
+      "ru": "«Я подумала, что вы можете быть здесь», — ответила она, когда я подошел. «Я помню, что ты жил по соседству с...»"
+    },
+    {
+      "en": "She held my hand impersonally, as a promise that she’d take care of me in a minute, and gave ear to two girls in twin yellow dresses, who stopped at the foot of the steps.",
+      "ru": "Она держала меня за руку, обещая, что позаботится обо мне через минуту, и прислушалась к двум девочкам в двойных желтых платьях, которые остановились у подножия лестницы."
+    },
+    {
+      "en": "“Hello!” they cried together. “Sorry you didn’t win.”",
+      "ru": "«Здравствуйте!» — кричали они вместе. «Извините, что не выиграли»."
+    },
+    {
+      "en": "That was for the golf tournament. She had lost in the finals the week before.",
+      "ru": "Это был турнир по гольфу. Она проиграла в финале за неделю до этого."
+    },
+    {
+      "en": "“You don’t know who we are,” said one of the girls in yellow, “but we met you here about a month ago.”",
+      "ru": "«Вы не знаете, кто мы, — сказала одна из девушек в желтом, — но мы встретили вас здесь около месяца назад»."
+    },
+    {
+      "en": "“You’ve dyed your hair since then,” remarked Jordan, and I started, but the girls had moved casually on and her remark was addressed to the premature moon, produced like the supper, no doubt, out of a caterer’s basket. With Jordan’s slender golden arm resting in mine, we descended the steps and sauntered about the garden. A tray of cocktails floated at us through the twilight, and we sat down at a table with the two girls in yellow and three men, each one introduced to us as Mr. Mumble.",
+      "ru": "— Вы с тех пор перекрасили волосы, — заметила Джордан. Я вздрогнул, но девушки уже как ни в чём не бывало пошли дальше, и её замечание досталось слишком рано взошедшей луне, которую, без сомнения, как и ужин, вынули из корзины поставщика. Тонкая загорелая рука Джордан лежала на моей руке. Мы спустились по ступеням и неспешно прошлись по саду. Сквозь сумерки к нам приплыл поднос с коктейлями, и мы сели за стол с двумя девушками в жёлтом и тремя мужчинами. Каждого из них нам представили как мистера Мямлю.",
+      "notes": [
+        {
+          "term": "I started",
+          "meaning": "я вздрогнул",
+          "explanation": "У start есть значение внезапного непроизвольного движения от испуга или удивления."
+        }
+      ]
+    },
+    {
+      "en": "“Do you come to these parties often?” inquired Jordan of the girl beside her.",
+      "ru": "«Вы часто ходите на эти вечеринки?» — спросил Джордан у девушки рядом с ней."
+    },
+    {
+      "en": "“The last one was the one I met you at,” answered the girl, in an alert confident voice. She turned to her companion: “Wasn’t it for you, Lucille?”",
+      "ru": "«Последний был тот, в котором я встретила тебя», — ответила девушка, настороженным уверенным голосом. Она повернулась к своей подруге: «Разве это не для тебя, Люсиль?»"
+    },
+    {
+      "en": "It was for Lucille, too.",
+      "ru": "Это было и для Люсиль."
+    },
+    {
+      "en": "“I like to come,” Lucille said. “I never care what I do, so I always have a good time. When I was here last I tore my gown on a chair, and he asked me my name and address⁠—inside of a week I got a package from Croirier’s with a new evening gown in it.”",
+      "ru": "«Мне нравится приходить», — сказала Люсиль. «Меня никогда не заботит то, что я делаю, поэтому я всегда хорошо провожу время. Когда я был здесь в последний раз, я порвал свое платье на стуле, и он спросил меня мое имя и адрес - в течение недели я получил пакет от Кройера с новым вечерним платьем в нем."
+    },
+    {
+      "en": "“Did you keep it?” asked Jordan.",
+      "ru": "«Вы сохранили его?» — спросил Джордан."
+    },
+    {
+      "en": "“Sure I did. I was going to wear it tonight, but it was too big in the bust and had to be altered. It was gas blue with lavender beads. Two hundred and sixty-five dollars.”",
+      "ru": "«Конечно, я это сделал. Я собирался надеть его сегодня вечером, но он был слишком большим в бюсте и должен был быть изменен. Он был голубого цвета с лавандовыми бусинами. Двести шестьдесят пять долларов»."
+    },
+    {
+      "en": "“There’s something funny about a fellow that’ll do a thing like that,” said the other girl eagerly. “He doesn’t want any trouble with anybody.”",
+      "parts": [
+        {
+          "text": "“There’s something funny about a fellow that’ll do a thing like that,” said the other girl eagerly. “He doesn’t want any trouble with "
+        },
+        {
+          "text": "any",
+          "italic": true
+        },
+        {
+          "text": "body.”"
+        }
+      ],
+      "ru": "«Есть что-то смешное в парне, который сделает что-то подобное», — сказала другая девушка с нетерпением. «Он не хочет никаких проблем ни с кем»."
+    },
+    {
+      "en": "“Who doesn’t?” I inquired.",
+      "ru": "«Кто не хочет?» Я спросил."
+    },
+    {
+      "en": "“Gatsby. Somebody told me⁠—”",
+      "ru": "«Гэтсби. Кто-то мне сказал -\""
+    },
+    {
+      "en": "The two girls and Jordan leaned together confidentially.",
+      "ru": "Две девушки и Джордан сблизились конфиденциально."
+    },
+    {
+      "en": "“Somebody told me they thought he killed a man once.”",
+      "ru": "«Кто-то сказал мне, что он однажды убил человека»."
+    },
+    {
+      "en": "A thrill passed over all of us. The three Mr. Mumbles bent forward and listened eagerly.",
+      "ru": "Волнение охватило всех нас. Три м-ра Мамблса наклонились вперед и с нетерпением слушали."
+    },
+    {
+      "en": "“I don’t think it’s so much that,” argued Lucille sceptically; “It’s more that he was a German spy during the war.”",
+      "parts": [
+        {
+          "text": "“I don’t think it’s so much "
+        },
+        {
+          "text": "that",
+          "italic": true
+        },
+        {
+          "text": ",” argued Lucille sceptically; “It’s more that he was a German spy during the war.”"
+        }
+      ],
+      "ru": "«Я не думаю, что это так много, — скептически утверждала Люсиль, — это больше то, что он был немецким шпионом во время войны»."
+    },
+    {
+      "en": "One of the men nodded in confirmation.",
+      "ru": "Один из мужчин кивнул в подтверждение."
+    },
+    {
+      "en": "“I heard that from a man who knew all about him, grew up with him in Germany,” he assured us positively.",
+      "ru": "«Я слышал это от человека, который знал о нем все, вырос с ним в Германии», — уверял он нас положительно."
+    },
+    {
+      "en": "“Oh, no,” said the first girl, “it couldn’t be that, because he was in the American army during the war.” As our credulity switched back to her she leaned forward with enthusiasm. “You look at him sometimes when he thinks nobody’s looking at him. I’ll bet he killed a man.”",
+      "ru": "«О, нет, — сказала первая девушка, — этого не могло быть, потому что он был в американской армии во время войны». Когда наша доверчивость повернулась к ней, она с энтузиазмом наклонилась вперед. «Вы смотрите на него иногда, когда он думает, что никто не смотрит на него. Я готов поспорить, что он убил человека»."
+    },
+    {
+      "en": "She narrowed her eyes and shivered. Lucille shivered. We all turned and looked around for Gatsby. It was testimony to the romantic speculation he inspired that there were whispers about him from those who had found little that it was necessary to whisper about in this world.",
+      "ru": "Она сузила глаза и вздрогнула. Люсиль дрожала. Мы повернулись и посмотрели на Гэтсби. Это было свидетельством романтических спекуляций, которые он внушал, что о нем шептались те, кто мало что нашел, о чем нужно было шептаться в этом мире."
+    },
+    {
+      "en": "The first supper⁠—there would be another one after midnight⁠—was now being served, and Jordan invited me to join her own party, who were spread around a table on the other side of the garden. There were three married couples and Jordan’s escort, a persistent undergraduate given to violent innuendo, and obviously under the impression that sooner or later Jordan was going to yield him up her person to a greater or lesser degree. Instead of rambling, this party had preserved a dignified homogeneity, and assumed to itself the function of representing the staid nobility of the countryside⁠—East Egg condescending to West Egg and carefully on guard against its spectroscopic gaiety.",
+      "ru": "Уже подавали первый ужин — после полуночи предстоял ещё один, — и Джордан предложила мне присоединиться к её компании за столом в другом конце сада. Там сидели три супружеские пары и кавалер Джордан, настойчивый студент, склонный к совершенно недвусмысленным намёкам и явно убеждённый, что рано или поздно она в большей или меньшей мере ему уступит. В отличие от прочих гостей, эта компания никуда не растеклась, сохраняла благопристойное единство и взяла на себя роль степенной местной знати. Ист-Эгг снизошёл до Уэст-Эгга и держался настороже перед его радужным весельем.",
+      "notes": [
+        {
+          "term": "its spectroscopic gaiety",
+          "meaning": "его радужное веселье",
+          "explanation": "Spectroscopic вызывает образ света, разложенного на цвета спектра. Необычное научное слово передаёт пестроту праздника."
+        }
+      ]
+    },
+    {
+      "en": "“Let’s get out,” whispered Jordan, after a somehow wasteful and inappropriate half-hour; “this is much too polite for me.”",
+      "ru": "«Давайте уйдем, — прошептал Джордан, после каких-то расточительных и неуместных полчаса; — это слишком вежливо для меня»."
+    },
+    {
+      "en": "We got up, and she explained that we were going to find the host: I had never met him, she said, and it was making me uneasy. The undergraduate nodded in a cynical, melancholy way.",
+      "ru": "Мы встали, и она объяснила, что мы собираемся найти хозяина: я никогда не встречался с ним, сказала она, и это меня беспокоило. Студент кивнул циничным, меланхоличным образом."
+    },
+    {
+      "en": "The bar, where we glanced first, was crowded, but Gatsby was not there. She couldn’t find him from the top of the steps, and he wasn’t on the veranda. On a chance we tried an important-looking door, and walked into a high Gothic library, panelled with carved English oak, and probably transported complete from some ruin overseas.",
+      "ru": "Бар, куда мы взглянули первыми, был переполнен, но Гэтсби там не было. Она не могла найти его с вершины лестницы, и его не было на веранде. По счастливой случайности мы попробовали важную дверь и вошли в высокую готическую библиотеку, облицованную резным английским дубом, и, вероятно, перевезенную из каких-то руин за границу."
+    },
+    {
+      "en": "A stout, middle-aged man, with enormous owl-eyed spectacles, was sitting somewhat drunk on the edge of a great table, staring with unsteady concentration at the shelves of books. As we entered he wheeled excitedly around and examined Jordan from head to foot.",
+      "ru": "Толстый мужчина средних лет, с огромными совиными очками, сидел несколько пьяный на краю большого стола, с неустойчивой концентрацией уставившись на полки с книгами. Когда мы вошли, он взволнованно обернулся и осмотрел Джордана с головы до ног."
+    },
+    {
+      "en": "“What do you think?” he demanded impetuously.",
+      "ru": "«Что вы думаете?» — спросил он быстро."
+    },
+    {
+      "en": "“About what?”",
+      "ru": "«О чем?»"
+    },
+    {
+      "en": "He waved his hand toward the bookshelves.",
+      "ru": "Он махнул рукой в сторону книжных полок."
+    },
+    {
+      "en": "“About that. As a matter of fact you needn’t bother to ascertain. I ascertained. They’re real.”",
+      "ru": "«Об этом. На самом деле, вам не нужно беспокоиться, чтобы убедиться. Я убедился. Они реальны»."
+    },
+    {
+      "en": "“The books?”",
+      "ru": "«Книги»?"
+    },
+    {
+      "en": "He nodded.",
+      "ru": "Он кивнул."
+    },
+    {
+      "en": "“Absolutely real⁠—have pages and everything. I thought they’d be a nice durable cardboard. Matter of fact, they’re absolutely real. Pages and⁠—Here! Lemme show you.”",
+      "ru": "«Абсолютно реально — есть страницы и все остальное. Я думал, что это будет хороший прочный картон. На самом деле, они абсолютно реальны. Страницы и - здесь! Покажи мне»."
+    },
+    {
+      "en": "Taking our scepticism for granted, he rushed to the bookcases and returned with Volume One of the Stoddard Lectures.",
+      "parts": [
+        {
+          "text": "Taking our scepticism for granted, he rushed to the bookcases and returned with Volume One of the "
+        },
+        {
+          "text": "Stoddard Lectures",
+          "italic": true
+        },
+        {
+          "text": "."
+        }
+      ],
+      "ru": "Приняв наш скептицизм как должное, он бросился к книжным шкафам и вернулся с первым томом лекций Стоддарда."
+    },
+    {
+      "en": "“See!” he cried triumphantly. “It’s a bona-fide piece of printed matter. It fooled me. This fella’s a regular Belasco. It’s a triumph. What thoroughness! What realism! Knew when to stop, too⁠—didn’t cut the pages. But what do you want? What do you expect?”",
+      "ru": "— Видите! — торжествующе воскликнул он. — Подлинное печатное издание. А я-то не поверил! Этот парень — прямо-таки Беласко. Триумф! Какая тщательность! Какой реализм! И знал ведь, где остановиться: страницы не разрезал. Чего ещё желать? Чего вы ждали?",
+      "notes": [
+        {
+          "term": "a regular Belasco",
+          "meaning": "прямо-таки Беласко",
+          "explanation": "Regular здесь усиливает сравнение. Имя театрального режиссёра Дэвида Беласко намекает на мастерство создавать убедительные декорации."
+        },
+        {
+          "term": "didn’t cut the pages",
+          "meaning": "не разрезал страницы",
+          "explanation": "В некоторых старых изданиях листы оставались соединёнными по сгибу. Неразрезанные страницы здесь выдают книги, которые никто не читал."
+        }
+      ]
+    },
+    {
+      "en": "He snatched the book from me and replaced it hastily on its shelf, muttering that if one brick was removed the whole library was liable to collapse.",
+      "ru": "Он выхватил у меня книгу и поспешно заменил ее на полке, бормоча, что если убрать один кирпич, вся библиотека может рухнуть."
+    },
+    {
+      "en": "“Who brought you?” he demanded. “Or did you just come? I was brought. Most people were brought.”",
+      "ru": "«Кто тебя привел?» — спросил он. «Или вы только что пришли? Меня привезли. Большинство из них были доставлены»."
+    },
+    {
+      "en": "Jordan looked at him alertly, cheerfully, without answering.",
+      "ru": "Джордан взглянул на него настороженно, весело, не отвечая."
+    },
+    {
+      "en": "“I was brought by a woman named Roosevelt,” he continued. “Mrs. Claud Roosevelt. Do you know her? I met her somewhere last night. I’ve been drunk for about a week now, and I thought it might sober me up to sit in a library.”",
+      "ru": "«Меня привела женщина по имени Рузвельт», — продолжил он. «Миссис Клод Рузвельт. Ты ее знаешь? Я встретил ее где-то прошлой ночью. Я был пьян уже около недели, и я думал, что это может отрезвить меня, чтобы сидеть в библиотеке."
+    },
+    {
+      "en": "“Has it?”",
+      "ru": "«А есть?»"
+    },
+    {
+      "en": "“A little bit, I think. I can’t tell yet. I’ve only been here an hour. Did I tell you about the books? They’re real. They’re⁠—”",
+      "ru": "«Немного, я думаю. Я пока не могу сказать. Я был здесь всего час. Я рассказывал тебе о книгах? Они настоящие. Они"
+    },
+    {
+      "en": "“You told us.”",
+      "ru": "«Вы сказали нам»."
+    },
+    {
+      "en": "We shook hands with him gravely and went back outdoors.",
+      "ru": "Мы крепко пожали ему руку и вернулись на улицу."
+    },
+    {
+      "en": "There was dancing now on the canvas in the garden; old men pushing young girls backward in eternal graceless circles, superior couples holding each other tortuously, fashionably, and keeping in the corners⁠—and a great number of single girls dancing individually or relieving the orchestra for a moment of the burden of the banjo or the traps. By midnight the hilarity had increased. A celebrated tenor had sung in Italian, and a notorious contralto had sung in jazz, and between the numbers people were doing “stunts” all over the garden, while happy, vacuous bursts of laughter rose toward the summer sky. A pair of stage twins, who turned out to be the girls in yellow, did a baby act in costume, and champagne was served in glasses bigger than finger-bowls. The moon had risen higher, and floating in the Sound was a triangle of silver scales, trembling a little to the stiff, tinny drip of the banjoes on the lawn.",
+      "ru": "В саду танцевали теперь на холсте; Старики толкают молодых девушек назад в вечных безблагодатных кругах, превосходные пары извилисто, модно держат друг друга и держат в углах, и большое количество одиноких девушек танцуют индивидуально или освобождают оркестр на мгновение от бремени банджо или ловушек. К полуночи веселье усилилось. Знаменитый тенор пел по-итальянски, пресловутый контральто пел в джазе, и между номерами люди делали «судорожные» трюки по всему саду, в то время как счастливые, пустые всплески смеха поднимались к летнему небу. Пара сценических близнецов, которые оказались девочками в желтом, сыграли ребенка в костюме, а шампанское было подано в бокалах, больших, чем чаши для пальцев. Луна поднялась выше, и плывущий в Звуке треугольник из серебряных чешуек, дрожащих немного до жесткой, тоненькой капельки банджо на лужайке.",
+      "notes": [
+        {
+          "term": "the burden of the banjo or the traps",
+          "meaning": "ноша банджо или ударных",
+          "explanation": "Traps — старое разговорное слово для ударной установки. Девушки на время берут инструменты у оркестрантов."
+        }
+      ]
+    },
+    {
+      "en": "I was still with Jordan Baker. We were sitting at a table with a man of about my age and a rowdy little girl, who gave way upon the slightest provocation to uncontrollable laughter. I was enjoying myself now. I had taken two finger-bowls of champagne, and the scene had changed before my eyes into something significant, elemental, and profound.",
+      "ru": "Я был с Джорданом Бейкером. Мы сидели за столом с мужчиной примерно моего возраста и шумной маленькой девочкой, которая уступала при малейшей провокации неконтролируемому смеху. Теперь я наслаждался собой. Я выпил две чаши шампанского, и сцена изменилась на моих глазах в нечто значительное, стихийное и глубокое."
+    },
+    {
+      "en": "At a lull in the entertainment the man looked at me and smiled.",
+      "ru": "На затишье в развлечении мужчина посмотрел на меня и улыбнулся."
+    },
+    {
+      "en": "“Your face is familiar,” he said politely. “Weren’t you in the First Division during the war?”",
+      "ru": "«Ваше лицо знакомо», — вежливо сказал он. «Разве вы не были в первом дивизионе во время войны?»"
+    },
+    {
+      "en": "“Why yes. I was in the Twenty-eighth Infantry.”",
+      "ru": "«Почему да. Я был в 28-й пехотной дивизии»."
+    },
+    {
+      "en": "“I was in the Sixteenth until June nineteen-eighteen. I knew I’d seen you somewhere before.”",
+      "ru": "«Я был в шестнадцатом до девятнадцатого июня. Я знал, что видел тебя где-то раньше»."
+    },
+    {
+      "en": "We talked for a moment about some wet, grey little villages in France. Evidently he lived in this vicinity, for he told me that he had just bought a hydroplane, and was going to try it out in the morning.",
+      "ru": "Мы немного поговорили о влажных, серых маленьких деревушках во Франции. Очевидно, он жил в этом районе, потому что он сказал мне, что только что купил гидросамолет, и собирался опробовать его утром."
+    },
+    {
+      "en": "“Want to go with me, old sport? Just near the shore along the Sound.”",
+      "ru": "— Хотите со мной, дружище? Полетаем над проливом у самого берега.",
+      "notes": [
+        {
+          "term": "old sport",
+          "meaning": "дружище, старина",
+          "explanation": "Фамильярное обращение становится речевой приметой Гэтсби. Оно придаёт его манере оттенок британской светской речи."
+        }
+      ]
+    },
+    {
+      "en": "“What time?”",
+      "ru": "«В какое время?»"
+    },
+    {
+      "en": "“Any time that suits you best.”",
+      "ru": "«В любое время, которое подходит вам лучше всего»."
+    },
+    {
+      "en": "It was on the tip of my tongue to ask his name when Jordan looked around and smiled.",
+      "ru": "Это было на кончике моего языка, чтобы спросить его имя, когда Джордан посмотрел вокруг и улыбнулся."
+    },
+    {
+      "en": "“Having a gay time now?” she inquired.",
+      "ru": "«Теперь у меня есть время для геев?» — спросила она."
+    },
+    {
+      "en": "“Much better.” I turned again to my new acquaintance. “This is an unusual party for me. I haven’t even seen the host. I live over there⁠—” I waved my hand at the invisible hedge in the distance, “and this man Gatsby sent over his chauffeur with an invitation.”",
+      "ru": "«Гораздо лучше». Я снова обратился к своему новому знакомому. «Это необычная для меня вечеринка. Я даже не видел хозяина. Я живу там, — махнул я рукой на невидимую изгородь вдалеке, — и этот человек Гэтсби послал своего шофера с приглашением»."
+    },
+    {
+      "en": "For a moment he looked at me as if he failed to understand.",
+      "ru": "На мгновение он посмотрел на меня, как будто не понял."
+    },
+    {
+      "en": "“I’m Gatsby,” he said suddenly.",
+      "ru": "«Я Гэтсби», — сказал он внезапно."
+    },
+    {
+      "en": "“What!” I exclaimed. “Oh, I beg your pardon.”",
+      "ru": "«Что!» Я воскликнул. «О, я прошу прощения»."
+    },
+    {
+      "en": "“I thought you knew, old sport. I’m afraid I’m not a very good host.”",
+      "ru": "Я думал, ты знаешь, старый спорт. Боюсь, я не очень хороший гость»."
+    },
+    {
+      "en": "He smiled understandingly⁠—much more than understandingly. It was one of those rare smiles with a quality of eternal reassurance in it, that you may come across four or five times in life. It faced⁠—or seemed to face⁠—the whole eternal world for an instant, and then concentrated on you with an irresistible prejudice in your favour. It understood you just so far as you wanted to be understood, believed in you as you would like to believe in yourself, and assured you that it had precisely the impression of you that, at your best, you hoped to convey. Precisely at that point it vanished⁠—and I was looking at an elegant young roughneck, a year or two over thirty, whose elaborate formality of speech just missed being absurd. Some time before he introduced himself I’d got a strong impression that he was picking his words with care.",
+      "parts": [
+        {
+          "text": "He smiled understandingly⁠—much more than understandingly. It was one of those rare smiles with a quality of eternal reassurance in it, that you may come across four or five times in life. It faced⁠—or seemed to face⁠—the whole eternal world for an instant, and then concentrated on "
+        },
+        {
+          "text": "you",
+          "italic": true
+        },
+        {
+          "text": " with an irresistible prejudice in your favour. It understood you just so far as you wanted to be understood, believed in you as you would like to believe in yourself, and assured you that it had precisely the impression of you that, at your best, you hoped to convey. Precisely at that point it vanished⁠—and I was looking at an elegant young roughneck, a year or two over thirty, whose elaborate formality of speech just missed being absurd. Some time before he introduced himself I’d got a strong impression that he was picking his words with care."
+        }
+      ],
+      "ru": "Он улыбнулся с пониманием — и это было куда больше, чем просто понимание. В его улыбке была та редкая, неизменная уверенность в вас, какую встречаешь четыре-пять раз в жизни. На миг она обращалась — или, казалось, обращалась — ко всему вечному миру, а потом сосредоточивалась на вас с неотразимой пристрастностью в вашу пользу. Она понимала вас ровно настолько, насколько вы хотели быть понятым, верила в вас так, как вам самому хотелось бы верить в себя, и заверяла вас, что вы произвели именно то впечатление, какое надеялись произвести в свои лучшие минуты. И тут она исчезла. Передо мной стоял элегантный молодой грубиян, лет тридцати с небольшим, чья вычурно официальная речь едва не казалась смешной. Ещё до того, как он представился, у меня сложилось отчётливое впечатление, что он тщательно подбирает слова.",
+      "notes": [
+        {
+          "term": "just missed being absurd",
+          "meaning": "едва не казалась смешной",
+          "explanation": "Just missed being означает, что до названной оценки не хватило самой малости. Ник замечает вычурность речи Гэтсби."
+        }
+      ]
+    },
+    {
+      "en": "Almost at the moment when Mr. Gatsby identified himself a butler hurried toward him with the information that Chicago was calling him on the wire. He excused himself with a small bow that included each of us in turn.",
+      "ru": "Почти в тот момент, когда мистер Гэтсби опознал себя, дворецкий поспешил к нему с информацией о том, что Чикаго звонит ему по телеграфу. Он простился с небольшим поклоном, который включал каждого из нас по очереди."
+    },
+    {
+      "en": "“If you want anything just ask for it, old sport,” he urged me. “Excuse me. I will rejoin you later.”",
+      "ru": "«Если ты хочешь чего-то, просто проси об этом, старый спорт», — призвал он меня. «Извините. Я вернусь к вам позже»."
+    },
+    {
+      "en": "When he was gone I turned immediately to Jordan⁠—constrained to assure her of my surprise. I had expected that Mr. Gatsby would be a florid and corpulent person in his middle years.",
+      "ru": "Когда он ушёл, я немедленно повернулся к Джордан, сдерживаясь, чтобы заверить её в своём удивлении. Я ожидал, что мистер Гэтсби будет цветистым и тучным человеком в его средние годы."
+    },
+    {
+      "en": "“Who is he?” I demanded. “Do you know?”",
+      "ru": "«Кто он?» Я потребовал. «Знаете?»"
+    },
+    {
+      "en": "“He’s just a man named Gatsby.”",
+      "ru": "«Он просто человек по имени Гэтсби»."
+    },
+    {
+      "en": "“Where is he from, I mean? And what does he do?”",
+      "ru": "«Откуда он, я имею в виду? И что он делает?»"
+    },
+    {
+      "en": "“Now you’re started on the subject,” she answered with a wan smile. “Well, he told me once he was an Oxford man.”",
+      "parts": [
+        {
+          "text": "“Now "
+        },
+        {
+          "text": "you",
+          "italic": true
+        },
+        {
+          "text": "’re started on the subject,” she answered with a wan smile. “Well, he told me once he was an Oxford man.”"
+        }
+      ],
+      "ru": "«Теперь вы начали заниматься этой темой», — ответила она с улыбкой. «Ну, он сказал мне однажды, что он был оксфордским человеком».",
+      "notes": [
+        {
+          "term": "an Oxford man",
+          "meaning": "человек, учившийся в Оксфорде",
+          "explanation": "Оборот связывает человека с университетом и его общественным кругом. Само выражение оставляет открытым вопрос, окончил ли он университет."
+        }
+      ]
+    },
+    {
+      "en": "A dim background started to take shape behind him, but at her next remark it faded away.",
+      "ru": "Тусклый фон начал формироваться позади него, но в следующем замечании он исчез."
+    },
+    {
+      "en": "“However, I don’t believe it.”",
+      "ru": "«Однако, я не верю в это»."
+    },
+    {
+      "en": "“Why not?”",
+      "ru": "«Почему бы и нет?»"
+    },
+    {
+      "en": "“I don’t know,” she insisted, “I just don’t think he went there.”",
+      "ru": "«Я не знаю, — настаивала она, — я просто не думаю, что он туда ходил»."
+    },
+    {
+      "en": "Something in her tone reminded me of the other girl’s “I think he killed a man,” and had the effect of stimulating my curiosity. I would have accepted without question the information that Gatsby sprang from the swamps of Louisiana or from the lower East Side of New York. That was comprehensible. But young men didn’t⁠—at least in my provincial inexperience I believed they didn’t⁠—drift coolly out of nowhere and buy a palace on Long Island Sound.",
+      "ru": "Что-то в ее тоне напомнило мне фразу другой девушки: «Я думаю, что он убил мужчину», и это стимулировало мое любопытство. Я бы без сомнения принял информацию о том, что Гэтсби появился из болот Луизианы или из нижнего Ист-Сайда Нью-Йорка. Это было понятно. Но молодые люди — по крайней мере, по моей провинциальной неопытности, как мне казалось, — не дрейфовали ниоткуда и не покупали дворец на Лонг-Айленд-Саунд."
+    },
+    {
+      "en": "“Anyhow, he gives large parties,” said Jordan, changing the subject with an urban distaste for the concrete. “And I like large parties. They’re so intimate. At small parties there isn’t any privacy.”",
+      "ru": "— Во всяком случае, он даёт многолюдные вечеринки, — сказала Джордан, меняя тему со светской неприязнью к конкретике. — А я люблю многолюдные вечеринки. На них так легко остаться наедине. На маленькой вечеринке от всех никуда не денешься.",
+      "notes": [
+        {
+          "term": "They’re so intimate",
+          "meaning": "на них так легко остаться наедине",
+          "explanation": "Джордан обыгрывает слово intimate. В большой толпе ей проще уединиться или поговорить без постороннего внимания."
+        }
+      ]
+    },
+    {
+      "en": "There was the boom of a bass drum, and the voice of the orchestra leader rang out suddenly above the echolalia of the garden.",
+      "ru": "Раздался грохот басового барабана, и голос руководителя оркестра вдруг раздался над эхолалией сада."
+    },
+    {
+      "en": "“Ladies and gentlemen,” he cried. “At the request of Mr. Gatsby we are going to play for you Mr. Vladimir Tostoff’s latest work, which attracted so much attention at Carnegie Hall last May. If you read the papers you know there was a big sensation.” He smiled with jovial condescension, and added: “Some sensation!” Whereupon everybody laughed.",
+      "ru": "«Дамы и господа», — воскликнул он. По просьбе мистера Гэтсби мы собираемся сыграть для вас последнюю работу мистера Владимира Тостоффа, которая привлекла так много внимания в Карнеги-холле в мае прошлого года. Если вы читаете газеты, вы знаете, что была большая сенсация». Он улыбнулся с веселой снисходительностью и добавил: «Некоторые ощущения!» И все смеялись."
+    },
+    {
+      "en": "“The piece is known,” he concluded lustily, “as ‘Vladimir Tostoff’s Jazz History of the World!’ ”",
+      "ru": "«Эта пьеса известна, — заключил он, — как «Джазовая история мира Владимира Тостоффа!»."
+    },
+    {
+      "en": "The nature of Mr. Tostoff’s composition eluded me, because just as it began my eyes fell on Gatsby, standing alone on the marble steps and looking from one group to another with approving eyes. His tanned skin was drawn attractively tight on his face and his short hair looked as though it were trimmed every day. I could see nothing sinister about him. I wondered if the fact that he was not drinking helped to set him off from his guests, for it seemed to me that he grew more correct as the fraternal hilarity increased. When the “Jazz History of the World” was over, girls were putting their heads on men’s shoulders in a puppyish, convivial way, girls were swooning backward playfully into men’s arms, even into groups, knowing that someone would arrest their falls⁠—but no one swooned backward on Gatsby, and no French bob touched Gatsby’s shoulder, and no singing quartets were formed with Gatsby’s head for one link.",
+      "ru": "Я так и не уловил, что собой представляло сочинение мистера Тостоффа. Едва оно началось, я увидел Гэтсби, который стоял один на мраморных ступенях и одобрительно поглядывал то на одну компанию, то на другую. Загорелая кожа красиво обтягивала его лицо, а короткие волосы выглядели так, будто их подстригали каждый день. Я не видел в нём ничего зловещего. Мне подумалось, что, может быть, его выделяло среди гостей то, что он не пил: чем сильнее разгоралось их дружеское веселье, тем безупречнее он держался. Когда «Джазовая история мира» закончилась, девушки уже по-щенячьи доверчиво клали головы мужчинам на плечи или, дурачась, откидывались назад им на руки, а то и падали спиной прямо в компанию, зная, что их кто-нибудь подхватит. Но никто так и не упал на руки Гэтсби, ни одна короткая стрижка на французский манер не коснулась его плеча, ни в одном поющем квартете его голова не оказалась четвёртым звеном.",
+      "notes": [
+        {
+          "term": "set him off from his guests",
+          "meaning": "выделяло его среди гостей",
+          "explanation": "В этом обороте set off означает сделать отличие заметным. Ник противопоставляет трезвую сдержанность хозяина общему веселью."
+        }
+      ]
+    },
+    {
+      "en": "“I beg your pardon.”",
+      "ru": "«Прошу прощения»."
+    },
+    {
+      "en": "Gatsby’s butler was suddenly standing beside us.",
+      "ru": "Дворецкий Гэтсби внезапно оказался рядом."
+    },
+    {
+      "en": "“Miss Baker?” he inquired. “I beg your pardon, but Mr. Gatsby would like to speak to you alone.”",
+      "ru": "«Мисс Бейкер?» — спросил он. «Прошу прощения, но мистер Гэтсби хотел бы поговорить с вами наедине»."
+    },
+    {
+      "en": "“With me?” she exclaimed in surprise.",
+      "ru": "«Со мной?» — в изумлении воскликнула она."
+    },
+    {
+      "en": "“Yes, madame.”",
+      "ru": "«Да, мадам»."
+    },
+    {
+      "en": "She got up slowly, raising her eyebrows at me in astonishment, and followed the butler toward the house. I noticed that she wore her evening-dress, all her dresses, like sports clothes⁠—there was a jauntiness about her movements as if she had first learned to walk upon golf courses on clean, crisp mornings.",
+      "ru": "Она медленно встала, в изумлении подняв на меня брови, и пошла за дворецким к дому. Я заметил, что она носила вечернее платье, все платья, как спортивную одежду, — в ее движениях было что-то веселое, как будто она впервые научилась ходить по полям для гольфа чистым, хрустящим утром."
+    },
+    {
+      "en": "I was alone and it was almost two. For some time confused and intriguing sounds had issued from a long, many-windowed room which overhung the terrace. Eluding Jordan’s undergraduate, who was now engaged in an obstetrical conversation with two chorus girls, and who implored me to join him, I went inside.",
+      "ru": "Я был один, и их было почти двое. В течение некоторого времени смущенные и интригующие звуки исходили из длинной, много оконной комнаты, которая нависала над террасой. Подъехав к студенту Джордану, который в это время вел акушерский разговор с двумя хористками, и который умолял меня присоединиться к нему, я зашел внутрь."
+    },
+    {
+      "en": "The large room was full of people. One of the girls in yellow was playing the piano, and beside her stood a tall, red-haired young lady from a famous chorus, engaged in song. She had drunk a quantity of champagne, and during the course of her song she had decided, ineptly, that everything was very, very sad⁠—she was not only singing, she was weeping too. Whenever there was a pause in the song she filled it with gasping, broken sobs, and then took up the lyric again in a quavering soprano. The tears coursed down her cheeks⁠—not freely, however, for when they came into contact with her heavily beaded eyelashes they assumed an inky colour, and pursued the rest of their way in slow black rivulets. A humorous suggestion was made that she sing the notes on her face, whereupon she threw up her hands, sank into a chair, and went off into a deep vinous sleep.",
+      "ru": "Большая комната была заполнена людьми. Одна из девушек в желтом играла на пианино, а рядом с ней стояла высокая рыжеволосая барышня из знаменитого хора, занимавшаяся пением. Она выпила немного шампанского и во время своей песни неумело решила, что все очень, очень грустно — она не только пела, но и плакала. Всякий раз, когда в песне была пауза, она наполняла ее задыханием, разбитыми рыданиями, а затем снова принималась за лирику в дрожащем сопрано. Слезы текли по ее щекам - не свободно, однако, когда они вошли в контакт с ее густыми ресницами из бисера, они приняли чернильный цвет и преследовали остальную часть своего пути в медленных черных ручейках. Было сделано шуточное предложение, чтобы она спела ноты на лице, после чего она подняла руки, опустилась в кресло и ушла в глубокий винный сон."
+    },
+    {
+      "en": "“She had a fight with a man who says he’s her husband,” explained a girl at my elbow.",
+      "ru": "«Она подралась с мужчиной, который говорит, что он ее муж», — объяснила девушка у моего локтя."
+    },
+    {
+      "en": "I looked around. Most of the remaining women were now having fights with men said to be their husbands. Even Jordan’s party, the quartet from East Egg, were rent asunder by dissension. One of the men was talking with curious intensity to a young actress, and his wife, after attempting to laugh at the situation in a dignified and indifferent way, broke down entirely and resorted to flank attacks⁠—at intervals she appeared suddenly at his side like an angry diamond, and hissed: “You promised!” into his ear.",
+      "ru": "Я оглянулся. Большинство оставшихся женщин теперь ссорились с мужчинами, которых считали их мужьями. Даже компания Джордан, четвёрка из Ист-Эгга, раскололась из-за раздоров. Один из мужчин с необычайным оживлением разговаривал с молодой актрисой. Его жена пыталась смеяться над происходящим с достоинством и равнодушием, но в конце концов не выдержала и перешла к атакам с фланга: то и дело она вдруг возникала рядом с ним, словно рассерженный бриллиант, и шипела ему в ухо: «Ты обещал!»",
+      "notes": [
+        {
+          "term": "were rent asunder by dissension",
+          "meaning": "распались из-за раздоров",
+          "explanation": "Rent — причастие от rend, «разрывать». Книжный оборот придаёт ссоре подвыпивших гостей нарочито торжественный тон."
+        }
+      ]
+    },
+    {
+      "en": "The reluctance to go home was not confined to wayward men. The hall was at present occupied by two deplorably sober men and their highly indignant wives. The wives were sympathizing with each other in slightly raised voices.",
+      "ru": "Нежелание возвращаться домой не ограничивалось своенравными мужчинами. Зал был занят в настоящее время двумя трезвыми мужчинами и их крайне возмущенными женами. Жены сочувствовали друг другу слегка приподнятыми голосами."
+    },
+    {
+      "en": "“Whenever he sees I’m having a good time he wants to go home.”",
+      "ru": "Всякий раз, когда он видит, что я хорошо провожу время, он хочет вернуться домой»."
+    },
+    {
+      "en": "“Never heard anything so selfish in my life.”",
+      "ru": "«Никогда не слышал ничего такого эгоистичного в своей жизни»."
+    },
+    {
+      "en": "“We’re always the first ones to leave.”",
+      "ru": "«Мы всегда первыми уходим»."
+    },
+    {
+      "en": "“So are we.”",
+      "ru": "«Мы тоже»."
+    },
+    {
+      "en": "“Well, we’re almost the last tonight,” said one of the men sheepishly. “The orchestra left half an hour ago.”",
+      "ru": "«Ну, мы почти последние сегодня вечером», — сказал один из мужчин овчарки. «Оркестр ушел полчаса назад."
+    },
+    {
+      "en": "In spite of the wives’ agreement that such malevolence was beyond credibility, the dispute ended in a short struggle, and both wives were lifted, kicking, into the night.",
+      "ru": "Несмотря на согласие жен, что такая недоброжелательность была за гранью правдоподобия, спор закончился короткой борьбой, и обе жены были сняты, пинками, в ночь."
+    },
+    {
+      "en": "As I waited for my hat in the hall the door of the library opened and Jordan Baker and Gatsby came out together. He was saying some last word to her, but the eagerness in his manner tightened abruptly into formality as several people approached him to say goodbye.",
+      "ru": "Когда я ждала свою шляпу в зале, дверь библиотеки открылась, и Джордан Бейкер и Гэтсби вышли вместе. Он сказал ей последнее слово, но его манера резко сузилась до формальности, когда несколько человек подошли к нему, чтобы попрощаться."
+    },
+    {
+      "en": "Jordan’s party were calling impatiently to her from the porch, but she lingered for a moment to shake hands.",
+      "ru": "Вечеринка Джордана нетерпеливо звала ее с крыльца, но она задержалась на мгновение, чтобы пожать ей руку."
+    },
+    {
+      "en": "“I’ve just heard the most amazing thing,” she whispered. “How long were we in there?”",
+      "ru": "«Я только что услышала самое удивительное», — прошептала она. «Как долго мы там были?»"
+    },
+    {
+      "en": "“Why, about an hour.”",
+      "ru": "«Почему?», около часа."
+    },
+    {
+      "en": "“It was⁠ ⁠… simply amazing,” she repeated abstractedly. “But I swore I wouldn’t tell it and here I am tantalizing you.” She yawned gracefully in my face. “Please come and see me⁠ ⁠… Phone book⁠ ⁠… Under the name of Mrs. Sigourney Howard⁠ ⁠… My aunt⁠ ⁠…” She was hurrying off as she talked⁠—her brown hand waved a jaunty salute as she melted into her party at the door.",
+      "ru": "«Это было... просто удивительно», — абстрактно повторила она. «Но я поклялся, что не скажу этого, и вот я дразню тебя». Она грациозно зевнула мне в лицо. — Пожалуйста, приходите ко мне... телефонная книга... под именем миссис Сигурни Ховард... моя тетя... — Она торопилась, пока говорила, — ее коричневая рука махала веселым салютом, когда она таяла в своей вечеринке у двери.",
+      "notes": [
+        {
+          "term": "here I am tantalizing you",
+          "meaning": "вот я тебя и дразню",
+          "explanation": "Here I am с формой на -ing привлекает внимание к тому, что человек уже делает. Джордан признаёт, что разжигает любопытство Ника, не раскрывая тайны."
+        }
+      ]
+    },
+    {
+      "en": "Rather ashamed that on my first appearance I had stayed so late, I joined the last of Gatsby’s guests, who were clustered around him. I wanted to explain that I’d hunted for him early in the evening and to apologize for not having known him in the garden.",
+      "ru": "Мне было стыдно, что при первом своем появлении я задержался допоздна, и я присоединился к последним гостям Гэтсби, которые собрались вокруг него. Я хотел объяснить, что охотился за ним рано вечером и извиниться за то, что не знал его в саду."
+    },
+    {
+      "en": "“Don’t mention it,” he enjoined me eagerly. “Don’t give it another thought, old sport.” The familiar expression held no more familiarity than the hand which reassuringly brushed my shoulder. “And don’t forget we’re going up in the hydroplane tomorrow morning, at nine o’clock.”",
+      "ru": "— Не стоит, — горячо заверил он меня. — И думать об этом забудьте, дружище. — В этом привычном обращении было столько же близости, сколько и в ободряющем прикосновении его руки к моему плечу. — И помните, завтра в девять утра летим на гидросамолёте.",
+      "notes": [
+        {
+          "term": "held no more familiarity than",
+          "meaning": "заключало в себе не больше близости, чем",
+          "explanation": "Familiar expression означает привычное обращение, а familiarity — личную близость. Повтор корня подчёркивает разницу между тоном и отношениями."
+        }
+      ]
+    },
+    {
+      "en": "Then the butler, behind his shoulder:",
+      "ru": "Потом дворецкий, за плечом:"
+    },
+    {
+      "en": "“Philadelphia wants you on the phone, sir.”",
+      "ru": "«Филадельфия хочет, чтобы вы позвонили, сэр»."
+    },
+    {
+      "en": "“All right, in a minute. Tell them I’ll be right there⁠ ⁠… Good night.”",
+      "ru": "«Хорошо, через минуту. Скажи им, что я сейчас буду... Спокойной ночи»."
+    },
+    {
+      "en": "“Good night.”",
+      "ru": "«Спокойной ночи»."
+    },
+    {
+      "en": "“Good night.” He smiled⁠—and suddenly there seemed to be a pleasant significance in having been among the last to go, as if he had desired it all the time. “Good night, old sport⁠ ⁠… Good night.”",
+      "ru": "«Спокойной ночи». Он улыбнулся — и вдруг показалось, что было приятно быть среди последних, как будто он хотел этого все время. «Спокойной ночи, старый спорт... Спокойной ночи»."
+    },
+    {
+      "en": "But as I walked down the steps I saw that the evening was not quite over. Fifty feet from the door a dozen headlights illuminated a bizarre and tumultuous scene. In the ditch beside the road, right side up, but violently shorn of one wheel, rested a new coupé which had left Gatsby’s drive not two minutes before. The sharp jut of a wall accounted for the detachment of the wheel, which was now getting considerable attention from half a dozen curious chauffeurs. However, as they had left their cars blocking the road, a harsh, discordant din from those in the rear had been audible for some time, and added to the already violent confusion of the scene.",
+      "ru": "Но когда я пошел по ступенькам, я увидел, что вечер не совсем закончился. В пятидесяти футах от двери дюжина фар освещала причудливую и бурную сцену. В канаве возле дороги, справа вверх, но яростно оторванным от одного колеса, покоился новый купе, который покинул Гэтсби за две минуты до этого. Острый джут стены объяснял отрыв колеса, который теперь привлекал значительное внимание полудюжины любопытных шоферов. Однако, когда они покинули свои машины, заблокировавшие дорогу, в течение некоторого времени был слышен резкий, диссонансный грохот от тех, кто находился сзади, что добавило и без того яростную путаницу на сцене.",
+      "notes": [
+        {
+          "term": "violently shorn of one wheel",
+          "meaning": "с оторванным ударом колесом",
+          "explanation": "Shorn — причастие от shear, «срезать, срывать». Здесь слово передаёт, с какой силой удар сорвал колесо."
+        }
+      ]
+    },
+    {
+      "en": "A man in a long duster had dismounted from the wreck and now stood in the middle of the road, looking from the car to the tyre and from the tyre to the observers in a pleasant, puzzled way.",
+      "ru": "Человек в длинной пыльнице слез с обломка и теперь стоял посреди дороги, любуясь от машины к шине и от шины к наблюдателям в приятной, озадаченной манере."
+    },
+    {
+      "en": "“See!” he explained. “It went in the ditch.”",
+      "ru": "«Посмотрите!» — пояснил он. «Это было в канаве»."
+    },
+    {
+      "en": "The fact was infinitely astonishing to him, and I recognized first the unusual quality of wonder, and then the man⁠—it was the late patron of Gatsby’s library.",
+      "ru": "Этот факт был для него бесконечно удивительным, и я узнал сначала необычное качество чуда, а затем человека — это был покойный покровитель библиотеки Гэтсби."
+    },
+    {
+      "en": "“How’d it happen?”",
+      "ru": "«Как это случилось?»"
+    },
+    {
+      "en": "He shrugged his shoulders.",
+      "ru": "Он пожал плечами."
+    },
+    {
+      "en": "“I know nothing whatever about mechanics,” he said decisively.",
+      "ru": "«Я ничего не знаю о механике», — сказал он решительно."
+    },
+    {
+      "en": "“But how did it happen? Did you run into the wall?”",
+      "ru": "«Но как это произошло? Ты что, в стену врезался?»"
+    },
+    {
+      "en": "“Don’t ask me,” said Owl Eyes, washing his hands of the whole matter. “I know very little about driving⁠—next to nothing. It happened, and that’s all I know.”",
+      "ru": "- Не спрашивай меня, - сказал Совиный Глаз, потирая руки. «Я очень мало знаю о вождении — почти ничего. Это случилось, и это все, что я знаю».",
+      "notes": [
+        {
+          "term": "washing his hands of the whole matter",
+          "meaning": "умывая руки, снимая с себя всякую ответственность",
+          "explanation": "Wash one’s hands of означает отказаться отвечать за случившееся. Оборот отсылает к библейскому жесту Пилата."
+        }
+      ]
+    },
+    {
+      "en": "“Well, if you’re a poor driver you oughtn’t to try driving at night.”",
+      "ru": "«Ну, если вы плохой водитель, вы не должны пытаться водить ночью»."
+    },
+    {
+      "en": "“But I wasn’t even trying,” he explained indignantly, “I wasn’t even trying.”",
+      "ru": "«Но я даже не пытался, — с возмущением объяснил он, — я даже не пытался»."
+    },
+    {
+      "en": "An awed hush fell upon the bystanders.",
+      "ru": "На прохожих обрушился ужасный тишина."
+    },
+    {
+      "en": "“Do you want to commit suicide?”",
+      "ru": "«Хочешь ли ты совершить самоубийство?»"
+    },
+    {
+      "en": "“You’re lucky it was just a wheel! A bad driver and not even trying!”",
+      "parts": [
+        {
+          "text": "“You’re lucky it was just a wheel! A bad driver and not even "
+        },
+        {
+          "text": "try",
+          "italic": true
+        },
+        {
+          "text": "ing!”"
+        }
+      ],
+      "ru": "«Вам повезло, что это было просто колесо! Плохой водитель и даже не пытается!»"
+    },
+    {
+      "en": "“You don’t understand,” explained the criminal. “I wasn’t driving. There’s another man in the car.”",
+      "ru": "«Ты не понимаешь», — объяснил преступник. «Я не был за рулем. В машине есть еще один человек»."
+    },
+    {
+      "en": "The shock that followed this declaration found voice in a sustained “Ah-h-h!” as the door of the coupé swung slowly open. The crowd⁠—it was now a crowd⁠—stepped back involuntarily, and when the door had opened wide there was a ghostly pause. Then, very gradually, part by part, a pale, dangling individual stepped out of the wreck, pawing tentatively at the ground with a large uncertain dancing shoe.",
+      "ru": "Шок, последовавший за этой декларацией, нашел отражение в постоянном «А-а-а!», когда дверь купе медленно распахнулась. Толпа — теперь это была толпа — невольно отошла назад, и когда дверь широко открылась, наступила призрачная пауза. Затем, очень постепенно, по частям, бледный, свисающий человек вышел из-под обломка, предварительно ударившись о землю большой неопределенной танцевальной обувью."
+    },
+    {
+      "en": "Blinded by the glare of the headlights and confused by the incessant groaning of the horns, the apparition stood swaying for a moment before he perceived the man in the duster.",
+      "ru": "Ослепленный ослепительными фарами и смущенный непрекращающимся стоном рогов, призрак на мгновение остановился, прежде чем увидел человека в пыльнике."
+    },
+    {
+      "en": "“Wha’s matter?” he inquired calmly. “Did we run outa gas?”",
+      "ru": "— Чё такое? — невозмутимо спросил он. — Бензин, что ли, кончился?",
+      "notes": [
+        {
+          "term": "Did we run outa gas?",
+          "meaning": "У нас бензин кончился?",
+          "explanation": "Outa передаёт слитное произношение out of. Эта запись вместе с другими репликами передаёт невнятную речь водителя."
+        }
+      ]
+    },
+    {
+      "en": "“Look!”",
+      "ru": "«Смотрите!»"
+    },
+    {
+      "en": "Half a dozen fingers pointed at the amputated wheel⁠—he stared at it for a moment, and then looked upward as though he suspected that it had dropped from the sky.",
+      "ru": "Полдюжины пальцев указали на ампутированное колесо — он посмотрел на него в течение некоторого времени, а затем посмотрел вверх, как будто он подозревал, что оно упало с неба."
+    },
+    {
+      "en": "“It came off,” someone explained.",
+      "ru": "«Это сорвалось», — объяснил кто-то."
+    },
+    {
+      "en": "He nodded.",
+      "ru": "Он кивнул."
+    },
+    {
+      "en": "“At first I din’ notice we’d stopped.”",
+      "ru": "«Сначала я заметил, что мы остановились»."
+    },
+    {
+      "en": "A pause. Then, taking a long breath and straightening his shoulders, he remarked in a determined voice:",
+      "ru": "Пауза. Затем, долго вздохнув и поправив плечи, он решительным голосом заметил:"
+    },
+    {
+      "en": "“Wonder’ff tell me where there’s a gas’line station?”",
+      "ru": "«Интересно, а где же газовая станция?»"
+    },
+    {
+      "en": "At least a dozen men, some of them a little better off than he was, explained to him that wheel and car were no longer joined by any physical bond.",
+      "ru": "По крайней мере, дюжина мужчин, некоторые из которых были немного лучше, чем он, объяснили ему, что колесо и машина больше не соединены никакой физической связью."
+    },
+    {
+      "en": "“Back out,” he suggested after a moment. “Put her in reverse.”",
+      "ru": "«Выходите», — предложил он через некоторое время. «Поместите ее в обратном направлении»."
+    },
+    {
+      "en": "“But the wheel’s off!”",
+      "parts": [
+        {
+          "text": "“But the "
+        },
+        {
+          "text": "wheel",
+          "italic": true
+        },
+        {
+          "text": "’s off!”"
+        }
+      ],
+      "ru": "«Колесо выключено!»"
+    },
+    {
+      "en": "He hesitated.",
+      "ru": "Он колебался."
+    },
+    {
+      "en": "“No harm in trying,” he said.",
+      "ru": "«Нет ничего плохого в попытках», — сказал он."
+    },
+    {
+      "en": "The caterwauling horns had reached a crescendo and I turned away and cut across the lawn toward home. I glanced back once. A wafer of a moon was shining over Gatsby’s house, making the night fine as before, and surviving the laughter and the sound of his still glowing garden. A sudden emptiness seemed to flow now from the windows and the great doors, endowing with complete isolation the figure of the host, who stood on the porch, his hand up in a formal gesture of farewell.",
+      "breakAfter": true,
+      "ru": "Визг автомобильных гудков достиг предела. Я отвернулся и пошёл домой напрямик через лужайку. Один раз я оглянулся. Над домом Гэтсби сиял тонкий ломтик луны, и ночь оставалась так же хороша, как прежде. Луна пережила смех и шум всё ещё сияющего сада. Теперь из окон и огромных дверей словно потекла внезапная пустота, и хозяин остался в полном одиночестве на крыльце, с рукой, поднятой в церемонном жесте прощания.",
+      "notes": [
+        {
+          "term": "A wafer of a moon",
+          "meaning": "тонкий ломтик луны",
+          "explanation": "Wafer — тонкая пластинка или вафля. Метафора передаёт, каким тонким был лунный серп."
+        }
+      ]
+    },
+    {
+      "en": "Reading over what I have written so far, I see I have given the impression that the events of three nights several weeks apart were all that absorbed me. On the contrary, they were merely casual events in a crowded summer, and, until much later, they absorbed me infinitely less than my personal affairs.",
+      "ru": "Читая то, что я написал до сих пор, я вижу, что у меня сложилось впечатление, что события трех ночей с разницей в несколько недель были все, что поглощало меня. Напротив, они были случайными событиями в переполненное лето, и до гораздо более позднего времени они поглощали меня бесконечно меньше, чем мои личные дела."
+    },
+    {
+      "en": "Most of the time I worked. In the early morning the sun threw my shadow westward as I hurried down the white chasms of lower New York to the Probity Trust. I knew the other clerks and young bond-salesmen by their first names, and lunched with them in dark, crowded restaurants on little pig sausages and mashed potatoes and coffee. I even had a short affair with a girl who lived in Jersey City and worked in the accounting department, but her brother began throwing mean looks in my direction, so when she went on her vacation in July I let it blow quietly away.",
+      "ru": "Большую часть времени я работал. Ранним утром солнце бросило мою тень на запад, когда я поспешил вниз по белым безднам нижнего Нью-Йорка к Probity Trust. Я знал других клерков и молодых продавцов облигаций по их именам и обедал с ними в темных, переполненных ресторанах на маленьких свиных колбасках, картофельном пюре и кофе. У меня даже был короткий роман с девушкой, которая жила в Джерси-Сити и работала в бухгалтерском отделе, но ее брат начал бросать злобные взгляды в мою сторону, поэтому, когда она отправилась в отпуск в июле, я позволил ей тихо продуть."
+    },
+    {
+      "en": "I took dinner usually at the Yale Club⁠—for some reason it was the gloomiest event of my day⁠—and then I went upstairs to the library and studied investments and securities for a conscientious hour. There were generally a few rioters around, but they never came into the library, so it was a good place to work. After that, if the night was mellow, I strolled down Madison Avenue past the old Murray Hill Hotel, and over 33rd Street to the Pennsylvania Station.",
+      "ru": "Обычно я ужинал в Йельском клубе — по какой-то причине это было самое мрачное событие моего дня — и затем я пошел наверх в библиотеку и изучал инвестиции и ценные бумаги в течение добросовестного часа. Вокруг, как правило, было несколько бунтовщиков, но они никогда не приходили в библиотеку, поэтому это было хорошее место для работы. После этого, если ночь была мягкой, я прогуливался по Мэдисон-авеню мимо старого отеля Murray Hill и по 33-й улице до Пенсильванского вокзала."
+    },
+    {
+      "en": "I began to like New York, the racy, adventurous feel of it at night, and the satisfaction that the constant flicker of men and women and machines gives to the restless eye. I liked to walk up Fifth Avenue and pick out romantic women from the crowd and imagine that in a few minutes I was going to enter into their lives, and no one would ever know or disapprove. Sometimes, in my mind, I followed them to their apartments on the corners of hidden streets, and they turned and smiled back at me before they faded through a door into warm darkness. At the enchanted metropolitan twilight I felt a haunting loneliness sometimes, and felt it in others⁠—poor young clerks who loitered in front of windows waiting until it was time for a solitary restaurant dinner⁠—young clerks in the dusk, wasting the most poignant moments of night and life.",
+      "ru": "Нью-Йорк начал мне нравиться. Мне нравились острота и обещание приключений в его ночном воздухе, то, как беспокойный взгляд находит удовольствие в непрестанном мелькании мужчин, женщин и машин. Я любил идти по Пятой авеню, выхватывать из толпы женщин, в которых чудилось что-то романтическое, и воображать, что через несколько минут войду в их жизнь и никто об этом не узнает и не осудит меня. Иногда я мысленно шёл за ними до квартир на углах укромных улиц, а они оборачивались и улыбались мне, прежде чем исчезнуть за дверью в тёплой темноте. В зачарованных сумерках большого города меня порой не оставляло одиночество, и я узнавал его в других — в бедных молодых клерках, которые слонялись перед витринами, дожидаясь часа, когда можно будет в одиночестве поужинать в ресторане. Молодые клерки в сумерках тратили впустую самые пронзительные мгновения ночи и жизни."
+    },
+    {
+      "en": "Again at eight o’clock, when the dark lanes of the Forties were lined five deep with throbbing taxicabs, bound for the theatre district, I felt a sinking in my heart. Forms leaned together in the taxis as they waited, and voices sang, and there was laughter from unheard jokes, and lighted cigarettes made unintelligible circles inside. Imagining that I, too, was hurrying towards gaiety and sharing their intimate excitement, I wished them well.",
+      "ru": "И снова в восемь часов, когда темные полосы сороковых годов были выложены в пять глубин пульсирующими такси, направляющимися в театральный район, я почувствовал тонущее сердце. Формы наклонялись в такси, когда они ждали, и голоса пели, и был смех от неслыханных шуток, и зажженные сигареты делали непонятные круги внутри. Вообразив, что я тоже спешу к веселью и разделяю их интимное волнение, я пожелал им всего наилучшего.",
+      "notes": [
+        {
+          "term": "a sinking in my heart",
+          "meaning": "тяжесть на сердце",
+          "explanation": "Передаёт внезапный прилив тоски. Чужое праздничное оживление заставляет Ника острее почувствовать одиночество."
+        }
+      ]
+    },
+    {
+      "en": "For a while I lost sight of Jordan Baker, and then in midsummer I found her again. At first I was flattered to go places with her, because she was a golf champion, and everyone knew her name. Then it was something more. I wasn’t actually in love, but I felt a sort of tender curiosity. The bored haughty face that she turned to the world concealed something⁠—most affectations conceal something eventually, even though they don’t in the beginning⁠—and one day I found what it was. When we were on a house-party together up in Warwick, she left a borrowed car out in the rain with the top down, and then lied about it⁠—and suddenly I remembered the story about her that had eluded me that night at Daisy’s. At her first big golf tournament there was a row that nearly reached the newspapers⁠—a suggestion that she had moved her ball from a bad lie in the semifinal round. The thing approached the proportions of a scandal⁠—then died away. A caddy retracted his statement, and the only other witness admitted that he might have been mistaken. The incident and the name had remained together in my mind.",
+      "ru": "На какое-то время я потерял Джордан Бейкер из виду. Потом, в середине лета, мы снова встретились. Поначалу мне льстило появляться с ней на людях: чемпионку по гольфу знали все. Потом к этому прибавилось что-то ещё. Влюблён я, пожалуй, не был, но испытывал что-то вроде нежного любопытства. Скучающее, надменное лицо, которое она показывала миру, что-то скрывало. Почти всякая поза со временем начинает что-нибудь скрывать, даже если поначалу скрывать было нечего. Однажды я понял, что скрывала она. Мы гостили в одном доме в Уорике, и она оставила под дождём взятый взаймы автомобиль с открытым верхом, а потом солгала об этом. И тут я вспомнил историю о ней, которая в тот вечер у Дейзи ускользала от меня. На её первом крупном турнире вышла шумиха, о которой едва не написали в газетах: говорили, будто в полуфинале она передвинула неудачно лежавший мяч. Дело чуть не дошло до скандала, а потом затихло. Помощник, который носил клюшки, взял свои слова обратно, а единственный другой свидетель признал, что мог ошибиться. В моей памяти этот случай так и остался связан с её именем.",
+      "notes": [
+        {
+          "term": "a bad lie",
+          "meaning": "неудобное положение мяча",
+          "explanation": "В гольфе lie — то, как и где лежит мяч перед ударом. Рядом с эпизодом про автомобиль и ложь Джордан слово получает ещё и смысловой отзвук."
+        }
+      ]
+    },
+    {
+      "en": "Jordan Baker instinctively avoided clever, shrewd men, and now I saw that this was because she felt safer on a plane where any divergence from a code would be thought impossible. She was incurably dishonest. She wasn’t able to endure being at a disadvantage and, given this unwillingness, I suppose she had begun dealing in subterfuges when she was very young in order to keep that cool, insolent smile turned to the world and yet satisfy the demands of her hard, jaunty body.",
+      "ru": "Джордан Бейкер инстинктивно избегала умных, проницательных мужчин, и теперь я видел, что это было потому, что она чувствовала себя безопаснее в самолете, где любое отклонение от кода считалось бы невозможным. Она была неизлечимо нечестна. Она не могла выдержать, находясь в невыгодном положении, и, учитывая это нежелание, я полагаю, что она начала заниматься уловками, когда была очень молода, чтобы сохранить эту прохладную, наглую улыбку, обращенную к миру, и в то же время удовлетворить требования ее жесткого, веселого тела."
+    },
+    {
+      "en": "It made no difference to me. Dishonesty in a woman is a thing you never blame deeply⁠—I was casually sorry, and then I forgot. It was on that same house-party that we had a curious conversation about driving a car. It started because she passed so close to some workmen that our fender flicked a button on one man’s coat.",
+      "ru": "Для меня это не имело никакого значения. Нечестность в женщине - это то, что вы никогда не вините глубоко - я был случайно извиняюсь, а затем я забыл. Именно на той же вечеринке у нас был любопытный разговор о вождении автомобиля. Это началось потому, что она прошла так близко к некоторым рабочим, что наше крыло щелкнуло пуговицей по пальто одного человека."
+    },
+    {
+      "en": "“You’re a rotten driver,” I protested. “Either you ought to be more careful, or you oughtn’t to drive at all.”",
+      "ru": "«Ты плохой водитель», — возразил я. «Либо ты должен быть осторожнее, либо вообще не должен водить машину»."
+    },
+    {
+      "en": "“I am careful.”",
+      "ru": "«Я осторожен»."
+    },
+    {
+      "en": "“No, you’re not.”",
+      "ru": "«Нет, ты не»."
+    },
+    {
+      "en": "“Well, other people are,” she said lightly.",
+      "ru": "«Ну, другие люди», - сказала она легкомысленно."
+    },
+    {
+      "en": "“What’s that got to do with it?”",
+      "ru": "«Что это имеет к этому отношение?»"
+    },
+    {
+      "en": "“They’ll keep out of my way,” she insisted. “It takes two to make an accident.”",
+      "ru": "«Они будут держаться подальше от меня», — настаивала она. «Требуется двое, чтобы совершить аварию».",
+      "notes": [
+        {
+          "term": "It takes two to make an accident",
+          "meaning": "для аварии нужны двое",
+          "explanation": "Джордан переиначивает распространённый оборот It takes two и рассчитывает, что другие водители возьмут осторожность на себя."
+        }
+      ]
+    },
+    {
+      "en": "“Suppose you met somebody just as careless as yourself.”",
+      "ru": "Предположим, вы встретили кого-то столь же небрежного, как и вы сами."
+    },
+    {
+      "en": "“I hope I never will,” she answered. “I hate careless people. That’s why I like you.”",
+      "ru": "«Надеюсь, что никогда не буду», — ответила она. «Я ненавижу нерадивых людей. Вот почему ты мне нравишься»."
+    },
+    {
+      "en": "Her grey, sun-strained eyes stared straight ahead, but she had deliberately shifted our relations, and for a moment I thought I loved her. But I am slow-thinking and full of interior rules that act as brakes on my desires, and I knew that first I had to get myself definitely out of that tangle back home. I’d been writing letters once a week and signing them: “Love, Nick,” and all I could think of was how, when that certain girl played tennis, a faint moustache of perspiration appeared on her upper lip. Nevertheless there was a vague understanding that had to be tactfully broken off before I was free.",
+      "ru": "Её серые глаза, уставшие от солнца, смотрели прямо перед собой. Она намеренно изменила то, что было между нами, и на миг мне показалось, что я её люблю. Но соображаю я медленно, и у меня полно внутренних правил, которые сдерживают мои желания. Я понимал, что сперва нужно окончательно выпутаться из той истории, что тянулась из дома. Я писал письма раз в неделю и подписывался «С любовью, Ник», а сам только и мог думать о том, как у той девушки, когда она играла в теннис, над верхней губой проступали едва заметные усики пота. И всё же между нами была какая-то негласная договорённость, которую следовало тактично расторгнуть, прежде чем я стану свободен."
+    },
+    {
+      "en": "Everyone suspects himself of at least one of the cardinal virtues, and this is mine: I am one of the few honest people that I have ever known.",
+      "ru": "Каждый подозревает, что обладает хотя бы одной из главных добродетелей. Вот моя: я один из немногих честных людей, каких мне доводилось знать.",
+      "notes": [
+        {
+          "term": "suspects himself of",
+          "meaning": "подозревает, что обладает",
+          "explanation": "Обычно suspect someone of связывают с проступком. Применение той же конструкции к добродетели придаёт заявлению Ника иронический оттенок."
+        }
+      ]
+    }
+  ]
+}
