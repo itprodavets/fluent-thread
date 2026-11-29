@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useWorkspace } from '../context';
-import { gatsbyChapterHref, gatsbyFilmId } from '../domain/book-routes';
+import { gatsbyBookHref, gatsbyFilmId } from '../domain/book-routes';
 import { materialLessonHref } from '../domain/material-route';
 import { selectLanguage } from '../domain/model';
 import { addFilmPractice, filmDialogueTitle, filmLevels, filmText, filmTopic } from '../domain/screen-study';
@@ -102,7 +102,7 @@ export function ScreenStudy() {
           </select>
         </label>
         <p className="sub">В разборе есть спойлеры.</p>
-        {film.id === gatsbyFilmId && <a href={gatsbyChapterHref}>Читать главу I романа →</a>}
+        {film.id === gatsbyFilmId && <a href={gatsbyBookHref}>Читать роман →</a>}
         {(film.book || film.source) && <a href={film.book ?? film.source} target="_blank" rel="noreferrer">{film.book ? 'Роман Фицджеральда ↗' : 'Страница фильма ↗'}</a>}
       </aside>
       <article className="film-reader" aria-labelledby="film-scene-title" key={film.id + ':' + position + ':' + level}>

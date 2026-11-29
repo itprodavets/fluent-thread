@@ -35,3 +35,14 @@
 .book-disclosure dd { margin-inline-start: 0; }
 .book-disclosure dd p { margin-top: 3px; }
 .book-break { margin: 16px 0 0; border: 0; border-top: 1px solid var(--line); }
+.book-contents { display: grid; gap: 12px; }
+.book-contents-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); gap: 8px; }
+.book-contents-links a, .book-chapter-navigation a { justify-content: center; min-height: 48px; }
+.book-chapter-navigation { flex-wrap: wrap; gap: 8px; }
+.book-paragraph[data-style="quote"] > .book-prose,
+.book-paragraph[data-style="verse"] > .book-prose,
+.book-paragraph[data-style="list-item"] > .book-prose { padding-inline-start: 12px; border-inline-start: 2px solid var(--line); }
+.book-paragraph[data-style="heading"] > .book-prose { font-weight: 700; }
+.book-paragraph[data-style="verse"] :is(.book-prose, .book-disclosure > p) { white-space: pre-line; }
+.book-paragraph[data-style="schedule"] > .book-prose { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; }
+.book-paragraph[data-style="schedule"] > .book-prose span:last-child { white-space: nowrap; font-variant-numeric: tabular-nums; }

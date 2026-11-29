@@ -1,0 +1,756 @@
+{
+  "source": "https://standardebooks.org/ebooks/f-scott-fitzgerald/the-great-gatsby/text/chapter-6",
+  "translation": "Учебный перевод на основе машинного. Сложные фрагменты сверены с оригиналом.",
+  "paragraphs": [
+    {
+      "en": "About this time an ambitious young reporter from New York arrived one morning at Gatsby’s door and asked him if he had anything to say.",
+      "ru": "Примерно в это время однажды утром у дверей Гэтсби появился честолюбивый молодой репортёр из Нью-Йорка и спросил, не хочет ли тот что-нибудь сказать."
+    },
+    {
+      "en": "“Anything to say about what?” inquired Gatsby politely.",
+      "ru": "«Что-нибудь сказать по этому поводу?» — вежливо спросил Гэтсби."
+    },
+    {
+      "en": "“Why⁠—any statement to give out.”",
+      "ru": "«Зачем — любое заявление выдавать»."
+    },
+    {
+      "en": "It transpired after a confused five minutes that the man had heard Gatsby’s name around his office in a connection which he either wouldn’t reveal or didn’t fully understand. This was his day off and with laudable initiative he had hurried out “to see.”",
+      "ru": "Через пять минут выяснилось, что мужчина слышал имя Гэтсби вокруг своего офиса в связи, которую он либо не раскрыл, либо не до конца понял. Это был его выходной день, и с похвальной инициативой он поспешил «увидеть».",
+      "notes": [
+        {
+          "term": "It transpired",
+          "meaning": "выяснилось, оказалось",
+          "explanation": "Книжный повествовательный оборот для сообщения о том, что открылось позднее."
+        }
+      ]
+    },
+    {
+      "en": "It was a random shot, and yet the reporter’s instinct was right. Gatsby’s notoriety, spread about by the hundreds who had accepted his hospitality and so become authorities upon his past, had increased all summer until he fell just short of being news. Contemporary legends such as the “underground pipeline to Canada” attached themselves to him, and there was one persistent story that he didn’t live in a house at all, but in a boat that looked like a house and was moved secretly up and down the Long Island shore. Just why these inventions were a source of satisfaction to James Gatz of North Dakota, isn’t easy to say.",
+      "ru": "Он явился наугад, и всё же чутьё его не обмануло. Сотни людей пользовались гостеприимством Гэтсби, после чего считали себя знатоками его прошлого и разносили его славу повсюду. Всё лето она росла, и о нём уже чуть было не начали писать газеты. К его имени прицепились ходячие легенды, вроде истории про «подземный трубопровод в Канаду». Упорно рассказывали и о том, что живёт он вовсе не в доме, а на судне, с виду похожем на дом, и это судно тайком перетаскивают с места на место вдоль берега Лонг-Айленда. Почему эти выдумки доставляли удовольствие Джеймсу Гэтцу из Северной Дакоты, сказать трудно.",
+      "notes": [
+        {
+          "term": "fell just short of being news",
+          "meaning": "едва не стал героем новостей",
+          "explanation": "Fall short of означает немного не дотянуть до порога. Здесь Гэтсби уже знаменит, но история о нём ещё не попала в газеты."
+        }
+      ]
+    },
+    {
+      "en": "James Gatz⁠—that was really, or at least legally, his name. He had changed it at the age of seventeen and at the specific moment that witnessed the beginning of his career⁠—when he saw Dan Cody’s yacht drop anchor over the most insidious flat on Lake Superior. It was James Gatz who had been loafing along the beach that afternoon in a torn green jersey and a pair of canvas pants, but it was already Jay Gatsby who borrowed a rowboat, pulled out to the Tuolomee, and informed Cody that a wind might catch him and break him up in half an hour.",
+      "parts": [
+        {
+          "text": "James Gatz⁠—that was really, or at least legally, his name. He had changed it at the age of seventeen and at the specific moment that witnessed the beginning of his career⁠—when he saw Dan Cody’s yacht drop anchor over the most insidious flat on Lake Superior. It was James Gatz who had been loafing along the beach that afternoon in a torn green jersey and a pair of canvas pants, but it was already Jay Gatsby who borrowed a rowboat, pulled out to the "
+        },
+        {
+          "text": "Tuolomee",
+          "italic": true
+        },
+        {
+          "text": ", and informed Cody that a wind might catch him and break him up in half an hour."
+        }
+      ],
+      "ru": "Джеймс Гэтц — так его звали на самом деле, во всяком случае по документам. Имя он сменил в семнадцать лет, в тот самый миг, с которого началась его карьера. Тогда он увидел, как яхта Дэна Коди бросила якорь над самой коварной отмелью озера Верхнего. В тот день по берегу в драной зелёной фуфайке и холщовых штанах слонялся Джеймс Гэтц. Но гребную лодку одолжил, выгреб к «Туоломи» и предупредил Коди, что ветер может подхватить яхту и за полчаса разбить её в щепки, уже Джей Гэтсби.",
+      "notes": [
+        {
+          "term": "had been loafing along the beach",
+          "meaning": "слонялся по берегу",
+          "explanation": "Loaf означает бездельничать, а along the beach задаёт направление неспешного движения."
+        }
+      ]
+    },
+    {
+      "en": "I suppose he’d had the name ready for a long time, even then. His parents were shiftless and unsuccessful farm people⁠—his imagination had never really accepted them as his parents at all. The truth was that Jay Gatsby of West Egg, Long Island, sprang from his Platonic conception of himself. He was a son of God⁠—a phrase which, if it means anything, means just that⁠—and he must be about His Father’s business, the service of a vast, vulgar, and meretricious beauty. So he invented just the sort of Jay Gatsby that a seventeen-year-old boy would be likely to invent, and to this conception he was faithful to the end.",
+      "ru": "Полагаю, это имя уже давно было у него наготове. Его родители были безалаберными, невезучими фермерами. В воображении он так никогда и не признал их своими родителями. По правде говоря, Джей Гэтсби из Уэст-Эгга на Лонг-Айленде родился из платоновского представления Гэтца о самом себе. Он был сыном Божьим — если эти слова вообще что-то значат, то именно это, — и должен был заниматься делами Отца своего, служить грандиозной, пошлой и обманчивой красоте. Так он выдумал себе именно такого Джея Гэтсби, какого мог выдумать семнадцатилетний мальчишка, и остался верен этой выдумке до конца.",
+      "notes": [
+        {
+          "term": "sprang from his Platonic conception of himself",
+          "meaning": "возник из идеального представления о самом себе",
+          "explanation": "Упоминание Платона подчёркивает первенство идеального образа. Гэтц сначала воображает Джея Гэтсби, а затем живёт согласно этому образу."
+        }
+      ]
+    },
+    {
+      "en": "For over a year he had been beating his way along the south shore of Lake Superior as a clam-digger and a salmon-fisher or in any other capacity that brought him food and bed. His brown, hardening body lived naturally through the half-fierce, half-lazy work of the bracing days. He knew women early, and since they spoiled him he became contemptuous of them, of young virgins because they were ignorant, of the others because they were hysterical about things which in his overwhelming self-absorption he took for granted.",
+      "ru": "Более года он пробирался вдоль южного берега Верхнего озера в качестве моллюска и лосося или в любом другом качестве, который приносил ему еду и постель. Его коричневое, отвердевающее тело жило естественно через полужесткую, полуленивую работу крепежных дней. Он знал женщин рано, и так как они баловали его, он стал презрительно относиться к ним, к молодым девственницам, потому что они были невежественны, к другим, потому что они были в истерике о вещах, которые в своем подавляющем самопоглощении он принимал как должное."
+    },
+    {
+      "en": "But his heart was in a constant, turbulent riot. The most grotesque and fantastic conceits haunted him in his bed at night. A universe of ineffable gaudiness spun itself out in his brain while the clock ticked on the washstand and the moon soaked with wet light his tangled clothes upon the floor. Each night he added to the pattern of his fancies until drowsiness closed down upon some vivid scene with an oblivious embrace. For a while these reveries provided an outlet for his imagination; they were a satisfactory hint of the unreality of reality, a promise that the rock of the world was founded securely on a fairy’s wing.",
+      "ru": "А в его сердце всё время бушевала смута. Ночами в постели его преследовали самые причудливые, невероятные фантазии. В голове у него разворачивалась вселенная невыразимой пестроты. Часы тикали на умывальном столике, а луна пропитывала влажным светом спутанную одежду на полу. Каждую ночь он вплетал что-нибудь новое в узор своих фантазий, пока сонливость не смыкала забывчивых объятий над какой-нибудь яркой сценой. Какое-то время эти грёзы давали простор его воображению. Они приятно намекали на призрачность действительного мира, обещали, что каменная громада мира прочно держится на крылышке феи.",
+      "notes": [
+        {
+          "term": "provided an outlet for his imagination",
+          "meaning": "давали выход его воображению",
+          "explanation": "An outlet for — способ дать выход чувствам, энергии или творческой способности. Эту роль здесь играют ночные грёзы."
+        }
+      ]
+    },
+    {
+      "en": "An instinct toward his future glory had led him, some months before, to the small Lutheran College of St. Olaf’s in southern Minnesota. He stayed there two weeks, dismayed at its ferocious indifference to the drums of his destiny, to destiny itself, and despising the janitor’s work with which he was to pay his way through. Then he drifted back to Lake Superior, and he was still searching for something to do on the day that Dan Cody’s yacht dropped anchor in the shallows alongshore.",
+      "ru": "За несколько месяцев до этого чутьё, подсказывавшее ему, что впереди слава, привело его в маленький лютеранский колледж Святого Олафа на юге Миннесоты. Там он выдержал две недели. Его удручало яростное равнодушие колледжа к барабанному бою его судьбы, да и к самой судьбе, а работу уборщика, которой он должен был оплачивать учёбу, он презирал. Потом его снова занесло к Верхнему озеру. Он всё ещё искал, чем бы заняться, когда яхта Дэна Коди бросила якорь на прибрежном мелководье.",
+      "notes": [
+        {
+          "term": "pay his way through",
+          "meaning": "самому оплачивать свою учёбу",
+          "explanation": "Подразумевается колледж, упомянутый выше. Оборот часто означает работать, чтобы покрывать расходы на учёбу и жизнь."
+        }
+      ]
+    },
+    {
+      "en": "Cody was fifty years old then, a product of the Nevada silver fields, of the Yukon, of every rush for metal since seventy-five. The transactions in Montana copper that made him many times a millionaire found him physically robust but on the verge of soft-mindedness, and, suspecting this, an infinite number of women tried to separate him from his money. The none too savoury ramifications by which Ella Kaye, the newspaper woman, played Madame de Maintenon to his weakness and sent him to sea in a yacht, were common property of the turgid journalism in 1902. He had been coasting along all too hospitable shores for five years when he turned up as James Gatz’s destiny in Little Girl Bay.",
+      "ru": "Тогда Коди было пятьдесят лет, он был продуктом серебряных месторождений Невады, Юкона, всякого стремления к металлу с семидесяти пяти лет. Сделки в Монтане, которые сделали его много раз миллионером, нашли его физически крепким, но на грани мягкого ума, и, подозревая это, бесконечное количество женщин пытались отделить его от его денег. Не слишком пикантные последствия, с помощью которых Элла Кей, газетчица, сыграла мадам де Майнтенон в его слабости и отправила его в море на яхте, были общим достоянием упругой журналистики в 1902 году. Он плыл по слишком гостеприимным берегам в течение пяти лет, когда он появился как судьба Джеймса Гэтца в заливе Литтл-Гёрл."
+    },
+    {
+      "en": "To young Gatz, resting on his oars and looking up at the railed deck, that yacht represented all the beauty and glamour in the world. I suppose he smiled at Cody⁠—he had probably discovered that people liked him when he smiled. At any rate Cody asked him a few questions (one of them elicited the brand new name) and found that he was quick and extravagantly ambitious. A few days later he took him to Duluth and bought him a blue coat, six pairs of white duck trousers, and a yachting cap. And when the Tuolomee left for the West Indies and the Barbary Coast, Gatsby left too.",
+      "parts": [
+        {
+          "text": "To young Gatz, resting on his oars and looking up at the railed deck, that yacht represented all the beauty and glamour in the world. I suppose he smiled at Cody⁠—he had probably discovered that people liked him when he smiled. At any rate Cody asked him a few questions (one of them elicited the brand new name) and found that he was quick and extravagantly ambitious. A few days later he took him to Duluth and bought him a blue coat, six pairs of white duck trousers, and a yachting cap. And when the "
+        },
+        {
+          "text": "Tuolomee",
+          "italic": true
+        },
+        {
+          "text": " left for the West Indies and the Barbary Coast, Gatsby left too."
+        }
+      ],
+      "ru": "Молодому Гатцу, отдыхающему на веслах и смотрящему на рельсовую палубу, эта яхта представляла всю красоту и гламур в мире. Я полагаю, он улыбнулся Коди — он, вероятно, обнаружил, что люди любят его, когда он улыбается. Во всяком случае, Коди задал ему несколько вопросов (один из них вызвал новое имя) и обнаружил, что он был быстрым и экстравагантно амбициозным. Через несколько дней он отвел его в Дулут и купил ему синее пальто, шесть пар белых утиных брюк и кепку для яхт. А когда туоломее ушли в Вест-Индию и на берберское побережье, Гэтсби тоже ушёл."
+    },
+    {
+      "en": "He was employed in a vague personal capacity⁠—while he remained with Cody he was in turn steward, mate, skipper, secretary, and even jailor, for Dan Cody sober knew what lavish doings Dan Cody drunk might soon be about, and he provided for such contingencies by reposing more and more trust in Gatsby. The arrangement lasted five years, during which the boat went three times around the Continent. It might have lasted indefinitely except for the fact that Ella Kaye came on board one night in Boston and a week later Dan Cody inhospitably died.",
+      "ru": "У Коди он служил кем-то вроде личного помощника. За это время он успел побывать стюардом, помощником капитана, шкипером, секретарём и даже тюремщиком. Трезвый Дэн Коди знал, какие кутежи может затеять пьяный Дэн Коди, и на такой случай доверял Гэтсби всё больше. Так прошло пять лет, и яхта трижды обогнула континент. Всё могло бы продолжаться сколько угодно, если бы однажды ночью в Бостоне на борт не поднялась Элла Кей, а неделю спустя Дэн Коди, вопреки всем законам гостеприимства, не умер.",
+      "notes": [
+        {
+          "term": "provided for such contingencies",
+          "meaning": "предусмотрел такие случайности",
+          "explanation": "Provide for означает заранее устроить всё на случай возможного события. Коди доверяет Гэтсби, чтобы тот мог вмешаться, когда Коди напьётся."
+        }
+      ]
+    },
+    {
+      "en": "I remember the portrait of him up in Gatsby’s bedroom, a grey, florid man with a hard, empty face⁠—the pioneer debauchee, who during one phase of American life brought back to the Eastern seaboard the savage violence of the frontier brothel and saloon. It was indirectly due to Cody that Gatsby drank so little. Sometimes in the course of gay parties women used to rub champagne into his hair; for himself he formed the habit of letting liquor alone.",
+      "ru": "Я помню его портрет в спальне Гэтсби, серого, цветущего человека с жестким, пустым лицом — пионера разврата, который на одном из этапов американской жизни вернул на восточное побережье дикое насилие борделя и салона. Это было косвенно из-за Коди, что Гэтсби пил так мало. Иногда во время гей-вечеринок женщины втирали ему шампанское в волосы; для себя он сформировал привычку оставлять в покое спиртное."
+    },
+    {
+      "en": "And it was from Cody that he inherited money⁠—a legacy of twenty-five thousand dollars. He didn’t get it. He never understood the legal device that was used against him, but what remained of the millions went intact to Ella Kaye. He was left with his singularly appropriate education; the vague contour of Jay Gatsby had filled out to the substantiality of a man.",
+      "breakAfter": true,
+      "ru": "И именно от Коди он унаследовал деньги — наследство в двадцать пять тысяч долларов. Он не получил его. Он так и не понял, какой закон был использован против него, но то, что осталось от миллионов, осталось нетронутым для Эллы Кайе. Он остался с его исключительно подходящим образованием; смутный контур Джея Гэтсби заполнился до существенности человека."
+    },
+    {
+      "en": "He told me all this very much later, but I’ve put it down here with the idea of exploding those first wild rumours about his antecedents, which weren’t even faintly true. Moreover he told it to me at a time of confusion, when I had reached the point of believing everything and nothing about him. So I take advantage of this short halt, while Gatsby, so to speak, caught his breath, to clear this set of misconceptions away.",
+      "ru": "Он рассказал мне всё это гораздо позже, но я записал его рассказ здесь, чтобы развеять первые безумные слухи о его прошлом. В них не было ни крупицы правды. Да и рассказал он мне всё в пору смятения, когда я уже готов был верить всему, что о нём слышал, и ничему не верил. Вот я и пользуюсь этой короткой паузой, пока Гэтсби, так сказать, переводит дух, чтобы покончить с этими заблуждениями.",
+      "notes": [
+        {
+          "term": "exploding those first wild rumours",
+          "meaning": "развенчать первые невероятные слухи",
+          "explanation": "Explode в переносном смысле означает разоблачить или убедительно опровергнуть. Ник объясняет, зачем пересказывает историю Гэтсби именно здесь."
+        }
+      ]
+    },
+    {
+      "en": "It was a halt, too, in my association with his affairs. For several weeks I didn’t see him or hear his voice on the phone⁠—mostly I was in New York, trotting around with Jordan and trying to ingratiate myself with her senile aunt⁠—but finally I went over to his house one Sunday afternoon. I hadn’t been there two minutes when somebody brought Tom Buchanan in for a drink. I was startled, naturally, but the really surprising thing was that it hadn’t happened before.",
+      "ru": "Был это и перерыв в моём участии в его делах. Несколько недель я его не видел и даже по телефону не слышал. Я проводил время главным образом в Нью-Йорке, всюду разъезжал с Джордан и старался снискать расположение её дряхлой тётки. Наконец, в одно воскресенье после полудня, я зашёл к нему. Не прошло и двух минут, как кто-то привёл выпить Тома Бьюкенена. Я, конечно, опешил, но по-настоящему удивительно было то, что этого не случилось раньше.",
+      "notes": [
+        {
+          "term": "ingratiate myself with",
+          "meaning": "втереться в доверие к, снискать расположение",
+          "explanation": "Ingratiate oneself with описывает намеренное старание понравиться кому-либо. В слове слышен оттенок расчёта."
+        }
+      ]
+    },
+    {
+      "en": "They were a party of three on horseback⁠—Tom and a man named Sloane and a pretty woman in a brown riding-habit, who had been there previously.",
+      "ru": "Они были группой из трех человек верхом — Том и мужчина по имени Слоан и красивая женщина в коричневой привычке кататься, которая была там раньше."
+    },
+    {
+      "en": "“I’m delighted to see you,” said Gatsby, standing on his porch. “I’m delighted that you dropped in.”",
+      "ru": "— Очень рад вас видеть, — сказал Гэтсби с крыльца. — Как хорошо, что вы заглянули.",
+      "notes": [
+        {
+          "term": "dropped in",
+          "meaning": "заглянули, зашли ненадолго",
+          "explanation": "Разговорный оборот о коротком неформальном визите, часто без предварительной договорённости."
+        }
+      ]
+    },
+    {
+      "en": "As though they cared!",
+      "ru": "Как будто они заботились!"
+    },
+    {
+      "en": "“Sit right down. Have a cigarette or a cigar.” He walked around the room quickly, ringing bells. “I’ll have something to drink for you in just a minute.”",
+      "ru": "«Садитесь прямо. «Сигара или сигарета». Он быстро ходил по комнате, звоня в колокола. «Я выпью за тебя через минуту»."
+    },
+    {
+      "en": "He was profoundly affected by the fact that Tom was there. But he would be uneasy anyhow until he had given them something, realizing in a vague way that that was all they came for. Mr. Sloane wanted nothing. A lemonade? No, thanks. A little champagne? Nothing at all, thanks⁠ ⁠… I’m sorry⁠—",
+      "ru": "Он был глубоко тронут тем, что там был Том. Но он все равно будет беспокойным, пока не даст им что-то, смутно понимая, что это все, для чего они пришли. Мистеру Слоуну ничего не нужно. Лимонад? Нет, спасибо. Немного шампанского? Ничего, спасибо... прости..."
+    },
+    {
+      "en": "“Did you have a nice ride?”",
+      "ru": "«Хорошая ли у тебя была поездка?»"
+    },
+    {
+      "en": "“Very good roads around here.”",
+      "ru": "«Очень хорошие дороги здесь»."
+    },
+    {
+      "en": "“I suppose the automobiles⁠—”",
+      "ru": "«Я думаю, что автомобили...»"
+    },
+    {
+      "en": "“Yeah.”",
+      "ru": "«Да»."
+    },
+    {
+      "en": "Moved by an irresistible impulse, Gatsby turned to Tom, who had accepted the introduction as a stranger.",
+      "ru": "Движимый непреодолимым порывом, Гэтсби обратился к Тому, который принял введение как чужое."
+    },
+    {
+      "en": "“I believe we’ve met somewhere before, Mr. Buchanan.”",
+      "ru": "«Я думаю, что мы встречались где-то раньше, мистер Бьюкенен»."
+    },
+    {
+      "en": "“Oh, yes,” said Tom, gruffly polite, but obviously not remembering. “So we did. I remember very well.”",
+      "ru": "— О, да, — сказал Том, грубо вежливый, но, очевидно, не помня. «Так мы и сделали. Я очень хорошо помню»."
+    },
+    {
+      "en": "“About two weeks ago.”",
+      "ru": "«Около двух недель назад»."
+    },
+    {
+      "en": "“That’s right. You were with Nick here.”",
+      "ru": "«Это верно. Ты был с Ником здесь»."
+    },
+    {
+      "en": "“I know your wife,” continued Gatsby, almost aggressively.",
+      "ru": "«Я знаю вашу жену», — продолжал Гэтсби, почти агрессивно."
+    },
+    {
+      "en": "“That so?”",
+      "ru": "«Это так?»"
+    },
+    {
+      "en": "Tom turned to me.",
+      "ru": "Том повернулся ко мне."
+    },
+    {
+      "en": "“You live near here, Nick?”",
+      "ru": "— Ты живешь рядом, Ник?"
+    },
+    {
+      "en": "“Next door.”",
+      "ru": "«Следующая дверь»."
+    },
+    {
+      "en": "“That so?”",
+      "ru": "«Это так?»"
+    },
+    {
+      "en": "Mr. Sloane didn’t enter into the conversation, but lounged back haughtily in his chair; the woman said nothing either⁠—until unexpectedly, after two highballs, she became cordial.",
+      "ru": "Мистер Слоун не вступал в разговор, но надменно откинулся на спинку стула; женщина тоже ничего не сказала — до тех пор, пока неожиданно, после двух ударов, она не стала сердечной."
+    },
+    {
+      "en": "“We’ll all come over to your next party, Mr. Gatsby,” she suggested. “What do you say?”",
+      "ru": "«Мы все придем на вашу следующую вечеринку, мистер Гэтсби», — предложила она. «Что скажешь?»"
+    },
+    {
+      "en": "“Certainly; I’d be delighted to have you.”",
+      "ru": "«Конечно, я был бы рад иметь вас»."
+    },
+    {
+      "en": "“Be ver’ nice,” said Mr. Sloane, without gratitude. “Well⁠—think ought to be starting home.”",
+      "ru": "«Будь красив», — сказал мистер Слоун, не испытывая благодарности. «Хорошо, думаю, надо начинать с дома»."
+    },
+    {
+      "en": "“Please don’t hurry,” Gatsby urged them. He had control of himself now, and he wanted to see more of Tom. “Why don’t you⁠—why don’t you stay for supper? I wouldn’t be surprised if some other people dropped in from New York.”",
+      "ru": "«Пожалуйста, не торопитесь», — призвал их Гэтсби. Теперь он контролировал себя, и он хотел видеть больше Тома. «Почему бы тебе... почему бы тебе не остаться на ужин? Я не удивлюсь, если кто-то другой приедет из Нью-Йорка»."
+    },
+    {
+      "en": "“You come to supper with me,” said the lady enthusiastically. “Both of you.”",
+      "parts": [
+        {
+          "text": "“You come to supper with "
+        },
+        {
+          "text": "me",
+          "italic": true
+        },
+        {
+          "text": ",” said the lady enthusiastically. “Both of you.”"
+        }
+      ],
+      "ru": "«Ты идешь ужинать со мной», — с энтузиазмом сказала дама. «Оба из вас»."
+    },
+    {
+      "en": "This included me. Mr. Sloane got to his feet.",
+      "ru": "В том числе и я. Мистер Слоан встал на ноги."
+    },
+    {
+      "en": "“Come along,” he said⁠—but to her only.",
+      "ru": "«Пойдемте», — сказал он, но только к ней."
+    },
+    {
+      "en": "“I mean it,” she insisted. “I’d love to have you. Lots of room.”",
+      "ru": "«Я серьезно», — настаивала она. «Я бы хотел иметь тебя. Много комнат».",
+      "notes": [
+        {
+          "term": "I mean it",
+          "meaning": "я серьёзно",
+          "explanation": "Фразой подтверждают, что сказанное следует понимать всерьёз. Дама настаивает, что её приглашение искреннее."
+        }
+      ]
+    },
+    {
+      "en": "Gatsby looked at me questioningly. He wanted to go and he didn’t see that Mr. Sloane had determined he shouldn’t.",
+      "ru": "Гэтсби вопросительно посмотрел на меня. Он хотел уйти, и он не видел, что мистер Слоан решил, что он не должен."
+    },
+    {
+      "en": "“I’m afraid I won’t be able to,” I said.",
+      "ru": "«Боюсь, я не смогу», — сказал я."
+    },
+    {
+      "en": "“Well, you come,” she urged, concentrating on Gatsby.",
+      "ru": "«Ну, ты идешь», — настаивала она, концентрируясь на Гэтсби."
+    },
+    {
+      "en": "Mr. Sloane murmured something close to her ear.",
+      "ru": "Мистер Слоан пробормотал что-то близко к ее уху."
+    },
+    {
+      "en": "“We won’t be late if we start now,” she insisted aloud.",
+      "ru": "«Мы не опоздаем, если начнем сейчас», — настаивала она вслух."
+    },
+    {
+      "en": "“I haven’t got a horse,” said Gatsby. “I used to ride in the army, but I’ve never bought a horse. I’ll have to follow you in my car. Excuse me for just a minute.”",
+      "ru": "«У меня нет лошади», — сказал Гэтсби. «Раньше я ходил в армию, но никогда не покупал лошадей. Мне придется следовать за тобой на своей машине. Извините, я на минутку»."
+    },
+    {
+      "en": "The rest of us walked out on the porch, where Sloane and the lady began an impassioned conversation aside.",
+      "ru": "Остальные вышли на крыльцо, где Слоан и леди начали страстный разговор в сторону."
+    },
+    {
+      "en": "“My God, I believe the man’s coming,” said Tom. “Doesn’t he know she doesn’t want him?”",
+      "ru": "«Боже мой, я верю, что этот человек придет», — сказал Том. «Разве он не знает, что она не хочет его?»"
+    },
+    {
+      "en": "“She says she does want him.”",
+      "ru": "«Она говорит, что хочет его»."
+    },
+    {
+      "en": "“She has a big dinner party and he won’t know a soul there.” He frowned. “I wonder where in the devil he met Daisy. By God, I may be old-fashioned in my ideas, but women run around too much these days to suit me. They meet all kinds of crazy fish.”",
+      "ru": "— У неё большой званый ужин, а он там ни души не знает. — Том нахмурился. — И где, чёрт возьми, он познакомился с Дейзи? Ей-богу, может, я и старомоден, но женщины нынче слишком много разъезжают, как по мне. Цепляют всяких чудаков.",
+      "notes": [
+        {
+          "term": "to suit me",
+          "meaning": "на мой вкус, как мне бы хотелось",
+          "explanation": "После too much оборот обозначает личную меру допустимого. Том считает, что женщины выходят в общество чаще, чем ему по нраву."
+        }
+      ]
+    },
+    {
+      "en": "Suddenly Mr. Sloane and the lady walked down the steps and mounted their horses.",
+      "ru": "Внезапно мистер Слоан и дама спустились по ступенькам и сели на своих лошадей."
+    },
+    {
+      "en": "“Come on,” said Mr. Sloane to Tom, “we’re late. We’ve got to go.” And then to me: “Tell him we couldn’t wait, will you?”",
+      "ru": "«Давай, — сказал мистер Слоун Тому, — мы опаздываем. Мы должны идти». А потом мне: «Скажи ему, что мы не можем ждать, не так ли?»"
+    },
+    {
+      "en": "Tom and I shook hands, the rest of us exchanged a cool nod, and they trotted quickly down the drive, disappearing under the August foliage just as Gatsby, with hat and light overcoat in hand, came out the front door.",
+      "ru": "Мы с Томом пожали друг другу руки, остальные обменялись прохладными кивками, и они быстро побежали по дороге, исчезнув под августовской листвой, как раз когда Гэтсби с шляпой и легким пальто в руке вышел из входной двери."
+    },
+    {
+      "en": "Tom was evidently perturbed at Daisy’s running around alone, for on the following Saturday night he came with her to Gatsby’s party. Perhaps his presence gave the evening its peculiar quality of oppressiveness⁠—it stands out in my memory from Gatsby’s other parties that summer. There were the same people, or at least the same sort of people, the same profusion of champagne, the same many-coloured, many-keyed commotion, but I felt an unpleasantness in the air, a pervading harshness that hadn’t been there before. Or perhaps I had merely grown used to it, grown to accept West Egg as a world complete in itself, with its own standards and its own great figures, second to nothing because it had no consciousness of being so, and now I was looking at it again, through Daisy’s eyes. It is invariably saddening to look through new eyes at things upon which you have expended your own powers of adjustment.",
+      "ru": "Видимо, Тома тревожило, что Дейзи ездит повсюду одна, и в следующую субботу вечером он пришёл с ней на приём к Гэтсби. Возможно, именно его присутствие наложило на тот вечер особый гнёт. Среди всех праздников Гэтсби того лета этот стоит в моей памяти особняком. Люди были те же, или, во всяком случае, того же круга, шампанское лилось так же щедро, вокруг царила та же пёстрая многоголосая суматоха. Но в воздухе я чувствовал что-то неприятное, какую-то резкость во всём, и прежде её не было. А может, я попросту привык ко всему, научился принимать Уэст-Эгг за целый, самодостаточный мир со своими мерками и знаменитостями. Этот мир ничему не уступал уже потому, что и помыслить не мог, будто чему-то уступает. А теперь я снова на него смотрел, глазами Дейзи. Всегда грустно взглянуть чужими глазами на то, к чему ты привык ценой собственных усилий.",
+      "notes": [
+        {
+          "term": "stands out in my memory",
+          "meaning": "особенно ярко запомнилось",
+          "explanation": "Stand out выделяет один случай среди похожих. Приём вспоминается Нику прежде всего из-за гнетущей атмосферы."
+        }
+      ]
+    },
+    {
+      "en": "They arrived at twilight, and, as we strolled out among the sparkling hundreds, Daisy’s voice was playing murmurous tricks in her throat.",
+      "ru": "Они прибыли в сумерки, и, когда мы прогуливались среди сверкающих сотен, голос Дейзи играл ропот в ее горле."
+    },
+    {
+      "en": "“These things excite me so,” she whispered. “If you want to kiss me any time during the evening, Nick, just let me know and I’ll be glad to arrange it for you. Just mention my name. Or present a green card. I’m giving out green⁠—”",
+      "parts": [
+        {
+          "text": "“These things excite me "
+        },
+        {
+          "text": "so",
+          "italic": true
+        },
+        {
+          "text": ",” she whispered. “If you want to kiss me any time during the evening, Nick, just let me know and I’ll be glad to arrange it for you. Just mention my name. Or present a green card. I’m giving out green⁠—”"
+        }
+      ],
+      "ru": "«Эти вещи так волнуют меня», — прошептала она. «Если ты хочешь поцеловать меня в любое время вечера, Ник, просто дай мне знать, и я буду рад устроить это для тебя. Просто упомяни мое имя. Или предъявить грин-карту. Я выдаю зелень —"
+    },
+    {
+      "en": "“Look around,” suggested Gatsby.",
+      "ru": "«Оглянитесь вокруг», — предложил Гэтсби."
+    },
+    {
+      "en": "“I’m looking around. I’m having a marvellous⁠—”",
+      "ru": "«Я смотрю вокруг. У меня есть чудесный -\""
+    },
+    {
+      "en": "“You must see the faces of many people you’ve heard about.”",
+      "ru": "«Вы должны видеть лица многих людей, о которых вы слышали»."
+    },
+    {
+      "en": "Tom’s arrogant eyes roamed the crowd.",
+      "ru": "Надменные глаза Тома бродили по толпе."
+    },
+    {
+      "en": "“We don’t go around very much,” he said; “in fact, I was just thinking I don’t know a soul here.”",
+      "ru": "«Мы не очень часто ходим вокруг, — сказал он; — на самом деле, я просто думал, что не знаю здесь ни одной души».",
+      "notes": [
+        {
+          "term": "I don’t know a soul here",
+          "meaning": "я здесь ни души не знаю",
+          "explanation": "A soul в отрицательной фразе означает «хоть кто-нибудь». Том подчёркивает, что среди гостей у него совсем нет знакомых."
+        }
+      ]
+    },
+    {
+      "en": "“Perhaps you know that lady.” Gatsby indicated a gorgeous, scarcely human orchid of a woman who sat in state under a white-plum tree. Tom and Daisy stared, with that peculiarly unreal feeling that accompanies the recognition of a hitherto ghostly celebrity of the movies.",
+      "ru": "Может быть, вы знаете эту женщину». Гэтсби указал на великолепную, едва человечную орхидею женщины, которая сидела в состоянии под белым сливовым деревом. Том и Дейзи смотрели с тем особенно нереальным чувством, которое сопровождает признание до сих пор призрачной знаменитости фильмов."
+    },
+    {
+      "en": "“She’s lovely,” said Daisy.",
+      "ru": "«Она прекрасна», — сказала Дейзи."
+    },
+    {
+      "en": "“The man bending over her is her director.”",
+      "ru": "«Человек, наклоняющийся над ней, является ее режиссером»."
+    },
+    {
+      "en": "He took them ceremoniously from group to group:",
+      "ru": "Он взял их торжественно из группы в группу:"
+    },
+    {
+      "en": "“Mrs. Buchanan⁠ ⁠… and Mr. Buchanan⁠—” After an instant’s hesitation he added: “the polo player.”",
+      "ru": "— Миссис Бьюкенен... и мистер Бьюкенен... — после минутного колебания он добавил: «игрок в поло»."
+    },
+    {
+      "en": "“Oh no,” objected Tom quickly, “not me.”",
+      "ru": "«О нет, — быстро возразил Том, — не я»."
+    },
+    {
+      "en": "But evidently the sound of it pleased Gatsby for Tom remained “the polo player” for the rest of the evening.",
+      "ru": "Но, очевидно, звук этого порадовал Гэтсби, потому что Том оставался «игроком в поло» до конца вечера."
+    },
+    {
+      "en": "“I’ve never met so many celebrities,” Daisy exclaimed. “I liked that man⁠—what was his name?⁠—with the sort of blue nose.”",
+      "ru": "«Я никогда не встречал так много знаменитостей», — воскликнула Дейзи. «Мне понравился этот человек — как его звали? — с голубым носом»."
+    },
+    {
+      "en": "Gatsby identified him, adding that he was a small producer.",
+      "ru": "Гэтсби опознал его, добавив, что он был небольшим продюсером."
+    },
+    {
+      "en": "“Well, I liked him anyhow.”",
+      "ru": "«Он мне нравился в любом случае»."
+    },
+    {
+      "en": "“I’d a little rather not be the polo player,” said Tom pleasantly, “I’d rather look at all these famous people in⁠—in oblivion.”",
+      "ru": "«Я бы предпочел не быть игроком в поло, — сказал Том. — Я бы предпочел смотреть на всех этих знаменитых людей в забвении»."
+    },
+    {
+      "en": "Daisy and Gatsby danced. I remember being surprised by his graceful, conservative foxtrot⁠—I had never seen him dance before. Then they sauntered over to my house and sat on the steps for half an hour, while at her request I remained watchfully in the garden. “In case there’s a fire or a flood,” she explained, “or any act of God.”",
+      "ru": "Дейзи и Гэтсби потанцевали. Помню, меня удивил его изящный, сдержанный фокстрот. Прежде я никогда не видел, как он танцует. Потом они неспешно прошли к моему дому и полчаса просидели на ступеньках, а я по её просьбе сторожил в саду. «На случай пожара, наводнения, — объяснила она, — или ещё какого-нибудь стихийного бедствия».",
+      "notes": [
+        {
+          "term": "any act of God",
+          "meaning": "какое-нибудь стихийное бедствие",
+          "explanation": "Формула применяется к непредотвратимым природным явлениям. Дейзи шутливо ставит её в один ряд с пожаром и наводнением."
+        }
+      ]
+    },
+    {
+      "en": "Tom appeared from his oblivion as we were sitting down to supper together. “Do you mind if I eat with some people over here?” he said. “A fellow’s getting off some funny stuff.”",
+      "ru": "Том вышел из своего «забвения», когда мы уже садились ужинать. — Вы не возражаете, если я сяду вот к той компании? — спросил он. — Там один малый такие шуточки отпускает.",
+      "notes": [
+        {
+          "term": "getting off some funny stuff",
+          "meaning": "отпускает смешные шуточки",
+          "explanation": "Get off здесь значит произнести шутку или реплику. Том ссылается на чьё-то остроумие, чтобы пересесть."
+        }
+      ]
+    },
+    {
+      "en": "“Go ahead,” answered Daisy genially, “and if you want to take down any addresses here’s my little gold pencil.”⁠ ⁠… She looked around after a moment and told me the girl was “common but pretty,” and I knew that except for the half-hour she’d been alone with Gatsby she wasn’t having a good time.",
+      "ru": "— Иди, — ответила Дейзи, — и если ты хочешь снять какие-нибудь адреса, вот мой маленький золотой карандаш. — Она оглянулась и сказала мне, что девочка «обычная, но красивая», и я знал, что кроме получаса, когда она была одна с Гэтсби, ей было нехорошо."
+    },
+    {
+      "en": "We were at a particularly tipsy table. That was my fault⁠—Gatsby had been called to the phone, and I’d enjoyed these same people only two weeks before. But what had amused me then turned septic on the air now.",
+      "ru": "Мы сидели за особым столом. Это была моя вина — Гэтсби позвонили, и я наслаждался этими людьми всего две недели назад. Но то, что меня тогда забавляло, теперь стало септиком в воздухе."
+    },
+    {
+      "en": "“How do you feel, Miss Baedeker?”",
+      "ru": "«Как вы себя чувствуете, мисс Педекер?»"
+    },
+    {
+      "en": "The girl addressed was trying, unsuccessfully, to slump against my shoulder. At this inquiry she sat up and opened her eyes.",
+      "ru": "Девушка, к которой обращалась, безуспешно пыталась упасть мне на плечо. На этот вопрос она села и открыла глаза."
+    },
+    {
+      "en": "“Wha’?”",
+      "ru": "«Что?»"
+    },
+    {
+      "en": "A massive and lethargic woman, who had been urging Daisy to play golf with her at the local club tomorrow, spoke in Miss Baedeker’s defence:",
+      "ru": "Массивная и вялая женщина, которая завтра уговаривала Дейзи поиграть с ней в гольф в местном клубе, выступила в защиту мисс Бедекер:"
+    },
+    {
+      "en": "“Oh, she’s all right now. When she’s had five or six cocktails she always starts screaming like that. I tell her she ought to leave it alone.”",
+      "ru": "«О, сейчас она в порядке. Когда она выпила пять или шесть коктейлей, она всегда начинает кричать так. Я говорю ей, что она должна оставить это в покое»."
+    },
+    {
+      "en": "“I do leave it alone,” affirmed the accused hollowly.",
+      "ru": "«Я оставляю это в покое», — подтвердил обвиняемый."
+    },
+    {
+      "en": "“We heard you yelling, so I said to Doc Civet here: ‘There’s somebody that needs your help, Doc.’ ”",
+      "ru": "«Мы слышали, как вы кричали, поэтому я сказал доктору Сивету: «Есть кто-то, кто нуждается в вашей помощи, доктор»."
+    },
+    {
+      "en": "“She’s much obliged, I’m sure,” said another friend, without gratitude, “but you got her dress all wet when you stuck her head in the pool.”",
+      "ru": "«Она очень благодарна, я уверен, — сказал другой друг, без благодарности, — но ты заставил ее платье мокрым, когда ты засунул ее голову в бассейн»."
+    },
+    {
+      "en": "“Anything I hate is to get my head stuck in a pool,” mumbled Miss Baedeker. “They almost drowned me once over in New Jersey.”",
+      "ru": "«Все, что я ненавижу, — это застревать в бассейне», — пробормотал мисс Бедекер. «Они чуть не утопили меня однажды в Нью-Джерси»."
+    },
+    {
+      "en": "“Then you ought to leave it alone,” countered Doctor Civet.",
+      "ru": "«Тогда вы должны оставить это в покое», — возразил доктор Сивет."
+    },
+    {
+      "en": "“Speak for yourself!” cried Miss Baedeker violently. “Your hand shakes. I wouldn’t let you operate on me!”",
+      "ru": "«Говорите сами!» — яростно воскликнула мисс Бедекер. «Твоя рука дрожит. Я не позволю тебе оперировать меня!»",
+      "notes": [
+        {
+          "term": "Speak for yourself!",
+          "meaning": "За себя говори!",
+          "explanation": "Реплика оспаривает право собеседника судить о других. Мисс Бедекер обращает упрёк доктора против него самого."
+        }
+      ]
+    },
+    {
+      "en": "It was like that. Almost the last thing I remember was standing with Daisy and watching the moving-picture director and his Star. They were still under the white-plum tree and their faces were touching except for a pale, thin ray of moonlight between. It occurred to me that he had been very slowly bending toward her all evening to attain this proximity, and even while I watched I saw him stoop one ultimate degree and kiss at her cheek.",
+      "ru": "Это было так. Почти последнее, что я помню, это то, что я стоял с Дейзи и смотрел на режиссера фильма и его звезду. Они все еще были под белым сливовым деревом, и их лица касались только бледного, тонкого луча лунного света между ними. Мне пришло в голову, что он весь вечер очень медленно наклонялся к ней, чтобы достичь этой близости, и даже когда я наблюдал, я видел, как он опустился на один градус и поцеловал ее в щеку."
+    },
+    {
+      "en": "“I like her,” said Daisy, “I think she’s lovely.”",
+      "ru": "«Мне она нравится, — сказала Дейзи, — я думаю, что она прекрасна»."
+    },
+    {
+      "en": "But the rest offended her⁠—and inarguably because it wasn’t a gesture but an emotion. She was appalled by West Egg, this unprecedented “place” that Broadway had begotten upon a Long Island fishing village⁠—appalled by its raw vigour that chafed under the old euphemisms and by the too obtrusive fate that herded its inhabitants along a shortcut from nothing to nothing. She saw something awful in the very simplicity she failed to understand.",
+      "ru": "А всё остальное её оскорбило. В этом нельзя было сомневаться, потому что чувство было подлинным, никакой игры на публику. Её потряс Уэст-Эгг, это невиданное «место», которое Бродвей породил в рыбацкой деревушке на Лонг-Айленде. Её потрясла его необузданная сила, которой было тесно под старыми благопристойными словами, и слишком уж явная судьба, гнавшая его обитателей кратчайшим путём из ниоткуда в никуда. Нечто ужасное мерещилось ей в самой этой простоте, которой она не могла понять.",
+      "notes": [
+        {
+          "term": "chafed under the old euphemisms",
+          "meaning": "не укладывалась в привычные благопристойные формулировки",
+          "explanation": "Chafe under передаёт раздражение от стесняющего давления. Здесь Ник наделяет первозданную энергию Уэст-Эгга способностью противиться условностям."
+        }
+      ]
+    },
+    {
+      "en": "I sat on the front steps with them while they waited for their car. It was dark here in front; only the bright door sent ten square feet of light volleying out into the soft black morning. Sometimes a shadow moved against a dressing-room blind above, gave way to another shadow, an indefinite procession of shadows, who rouged and powdered in an invisible glass.",
+      "ru": "Я сидела с ними на первых ступенях, пока они ждали свою машину. Спереди было темно; только светлая дверь посылала десять квадратных футов света, вылетающего в мягкое черное утро. Иногда тень двигалась против слепой вверху гримерки, уступая место другой тени, неопределенной процессии теней, которые шли и пудрились в невидимом стекле."
+    },
+    {
+      "en": "“Who is this Gatsby anyhow?” demanded Tom suddenly. “Some big bootlegger?”",
+      "ru": "«Кто же этот Гэтсби?» — вдруг спросил Том. «Большой бутлегер».",
+      "notes": [
+        {
+          "term": "bootlegger",
+          "meaning": "нелегальный торговец спиртным",
+          "explanation": "В Америке времён сухого закона так называли тех, кто подпольно производил, перевозил или продавал алкоголь."
+        }
+      ]
+    },
+    {
+      "en": "“Where’d you hear that?” I inquired.",
+      "ru": "«Где ты это слышал?» Я спросил."
+    },
+    {
+      "en": "“I didn’t hear it. I imagined it. A lot of these newly rich people are just big bootleggers, you know.”",
+      "ru": "«Я этого не слышал. Я представляла это. Многие из этих новых богатых людей просто большие бутлегеры, вы знаете."
+    },
+    {
+      "en": "“Not Gatsby,” I said shortly.",
+      "ru": "«Не Гэтсби», — сказал я вскоре."
+    },
+    {
+      "en": "He was silent for a moment. The pebbles of the drive crunched under his feet.",
+      "ru": "Он на мгновение замолчал. Под ногами хрустели камешки привода."
+    },
+    {
+      "en": "“Well, he certainly must have strained himself to get this menagerie together.”",
+      "ru": "«Ну, он, безусловно, напрягся, чтобы собраться с этим зверинцем»."
+    },
+    {
+      "en": "A breeze stirred the grey haze of Daisy’s fur collar.",
+      "ru": "Ветерок взбудоражил серую дымку мехового воротника Дейзи."
+    },
+    {
+      "en": "“At least they are more interesting than the people we know,” she said with an effort.",
+      "ru": "«По крайней мере, они более интересны, чем люди, которых мы знаем», — сказала она с усилием."
+    },
+    {
+      "en": "“You didn’t look so interested.”",
+      "ru": "«Вы не выглядели столь заинтересованными»."
+    },
+    {
+      "en": "“Well, I was.”",
+      "ru": "«Ну, я был»."
+    },
+    {
+      "en": "Tom laughed and turned to me.",
+      "ru": "Том засмеялся и повернулся ко мне."
+    },
+    {
+      "en": "“Did you notice Daisy’s face when that girl asked her to put her under a cold shower?”",
+      "ru": "«Вы заметили лицо Дейзи, когда та девушка попросила ее положить ее под холодный душ?»"
+    },
+    {
+      "en": "Daisy began to sing with the music in a husky, rhythmic whisper, bringing out a meaning in each word that it had never had before and would never have again. When the melody rose her voice broke up sweetly, following it, in a way contralto voices have, and each change tipped out a little of her warm human magic upon the air.",
+      "ru": "Дейзи начала петь под музыку хриплым ритмичным шепотом, выявляя в каждом слове смысл, которого у него никогда не было раньше и никогда не будет снова. Когда мелодия поднялась, ее голос сладко разошелся, следуя за ней, в некотором роде, противоположные голоса, и каждое изменение вылило немного ее теплой человеческой магии в воздух."
+    },
+    {
+      "en": "“Lots of people come who haven’t been invited,” she said suddenly. “That girl hadn’t been invited. They simply force their way in and he’s too polite to object.”",
+      "ru": "«Приходит много людей, которые не были приглашены», — сказала она внезапно. «Эта девушка не была приглашена. Они просто пробираются, а он слишком вежлив, чтобы возражать»."
+    },
+    {
+      "en": "“I’d like to know who he is and what he does,” insisted Tom. “And I think I’ll make a point of finding out.”",
+      "ru": "— Хотелось бы знать, кто он такой и чем занимается, — настаивал Том. — И я, пожалуй, непременно это выясню.",
+      "notes": [
+        {
+          "term": "make a point of finding out",
+          "meaning": "непременно выясню",
+          "explanation": "Make a point of doing something означает сознательно позаботиться о том, чтобы это сделать. Том заявляет о намерении разузнать о Гэтсби."
+        }
+      ]
+    },
+    {
+      "en": "“I can tell you right now,” she answered. “He owned some drugstores, a lot of drugstores. He built them up himself.”",
+      "ru": "«Я могу сказать вам прямо сейчас», — ответила она. «Он владел несколькими аптеками, множеством аптек. Он сам их создал»."
+    },
+    {
+      "en": "The dilatory limousine came rolling up the drive.",
+      "ru": "Приехал лимузин с промедлением."
+    },
+    {
+      "en": "“Good night, Nick,” said Daisy.",
+      "ru": "«Спокойной ночи, Ник», — сказала Дейзи."
+    },
+    {
+      "en": "Her glance left me and sought the lighted top of the steps, where “Three O’Clock in the Morning,” a neat, sad little waltz of that year, was drifting out the open door. After all, in the very casualness of Gatsby’s party there were romantic possibilities totally absent from her world. What was it up there in the song that seemed to be calling her back inside? What would happen now in the dim, incalculable hours? Perhaps some unbelievable guest would arrive, a person infinitely rare and to be marvelled at, some authentically radiant young girl who with one fresh glance at Gatsby, one moment of magical encounter, would blot out those five years of unwavering devotion.",
+      "ru": "Она отвела от меня взгляд и посмотрела на освещённую верхнюю площадку крыльца. Из открытой двери доносились «Три часа ночи», ладный, печальный вальс, появившийся в том году. Всё-таки в самой непринуждённости вечера у Гэтсби таились романтические возможности, каких в её мире вовсе не было. Что было в той песне, отчего казалось, будто она зовёт Дейзи обратно в дом? Что случится теперь, в эти тёмные часы, когда ничего нельзя предугадать? Может быть, появится какая-нибудь невероятная гостья, дивное, редчайшее создание, по-настоящему лучезарная девушка, которая одним свежим взглядом на Гэтсби, одним мгновением волшебной встречи сотрёт пять лет его неизменной преданности.",
+      "notes": [
+        {
+          "term": "would blot out those five years of unwavering devotion",
+          "meaning": "могла бы стереть пять лет неизменной преданности",
+          "explanation": "Blot out означает затмить или стереть из памяти. Воображаемая гостья могла бы в одно мгновение перечеркнуть все годы преданности Гэтсби Дейзи."
+        }
+      ]
+    },
+    {
+      "en": "I stayed late that night. Gatsby asked me to wait until he was free, and I lingered in the garden until the inevitable swimming party had run up, chilled and exalted, from the black beach, until the lights were extinguished in the guestrooms overhead. When he came down the steps at last the tanned skin was drawn unusually tight on his face, and his eyes were bright and tired.",
+      "ru": "Я остался допоздна той ночью. Гэтсби попросил меня подождать, пока он не освободится, и я задержался в саду, пока не подбежала неизбежная купальная вечеринка, охлажденная и возвышенная, с черного пляжа, пока не погасли огни в номерах над головой. Когда он, наконец, спустился по ступенькам, на его лице была необычайно плотно натянута загорелая кожа, и глаза его были светлыми и усталыми."
+    },
+    {
+      "en": "“She didn’t like it,” he said immediately.",
+      "ru": "«Ей это не понравилось», — сразу сказал он."
+    },
+    {
+      "en": "“Of course she did.”",
+      "ru": "«Конечно, она сделала»."
+    },
+    {
+      "en": "“She didn’t like it,” he insisted. “She didn’t have a good time.”",
+      "ru": "«Ей это не понравилось», — настаивал он. «У нее не было хорошего времени»."
+    },
+    {
+      "en": "He was silent, and I guessed at his unutterable depression.",
+      "ru": "Он молчал, и я догадывался о его невыразимой депрессии."
+    },
+    {
+      "en": "“I feel far away from her,” he said. “It’s hard to make her understand.”",
+      "ru": "«Я чувствую себя далеко от нее», — сказал он. «Трудно заставить ее понять»."
+    },
+    {
+      "en": "“You mean about the dance?”",
+      "ru": "«Вы имеете в виду танцы?»"
+    },
+    {
+      "en": "“The dance?” He dismissed all the dances he had given with a snap of his fingers. “Old sport, the dance is unimportant.”",
+      "ru": "«Танец»? Он отмахнулся от всех танцев, которые он дал, щелкнув пальцами. «Старый спорт, танец не имеет значения»."
+    },
+    {
+      "en": "He wanted nothing less of Daisy than that she should go to Tom and say: “I never loved you.” After she had obliterated four years with that sentence they could decide upon the more practical measures to be taken. One of them was that, after she was free, they were to go back to Louisville and be married from her house⁠—just as if it were five years ago.",
+      "ru": "Он ждал от Дейзи ни много ни мало, чтобы она пошла к Тому и сказала: «Я никогда тебя не любила». Как только она этой фразой сотрёт четыре года, можно будет заняться практическими вопросами. В частности, освободившись, она вернётся с ним в Луисвилл, в родной дом, откуда и выйдет за него замуж, словно снова настал тот год, пять лет назад."
+    },
+    {
+      "en": "“And she doesn’t understand,” he said. “She used to be able to understand. We’d sit for hours⁠—”",
+      "ru": "«И она не понимает», — сказал он. «Раньше она умела понимать. Мы бы сидели часами —"
+    },
+    {
+      "en": "He broke off and began to walk up and down a desolate path of fruit rinds and discarded favours and crushed flowers.",
+      "ru": "Он оторвался и начал ходить вверх и вниз по пустынной дорожке фруктовых корок и выброшенных милостей и раздавленных цветов."
+    },
+    {
+      "en": "“I wouldn’t ask too much of her,” I ventured. “You can’t repeat the past.”",
+      "ru": "«Я бы не стал просить от нее слишком многого», — отважился я. «Вы не можете повторить прошлое»."
+    },
+    {
+      "en": "“Can’t repeat the past?” he cried incredulously. “Why of course you can!”",
+      "ru": "«Прошлое нельзя повторить?» — воскликнул он недоверчиво. «Да конечно же можно!»"
+    },
+    {
+      "en": "He looked around him wildly, as if the past were lurking here in the shadow of his house, just out of reach of his hand.",
+      "ru": "Он дико оглянулся вокруг себя, как будто прошлое скрывалось здесь, в тени его дома, просто вне досягаемости его руки.",
+      "notes": [
+        {
+          "term": "just out of reach of his hand",
+          "meaning": "совсем рядом, а рукой не достать",
+          "explanation": "Out of reach употребляется и буквально, и переносно. Ник представляет прошлое как нечто, что затаилось поблизости и ускользает."
+        }
+      ]
+    },
+    {
+      "en": "“I’m going to fix everything just the way it was before,” he said, nodding determinedly. “She’ll see.”",
+      "ru": "«Я собираюсь исправить все так, как было раньше», — сказал он, решительно кивая. «Она увидит»."
+    },
+    {
+      "en": "He talked a lot about the past, and I gathered that he wanted to recover something, some idea of himself perhaps, that had gone into loving Daisy. His life had been confused and disordered since then, but if he could once return to a certain starting place and go over it all slowly, he could find out what that thing was⁠ ⁠…",
+      "ru": "Он много говорил о прошлом, и я понял, что он хочет вернуть себе что-то, быть может, какое-то представление о себе самом, которое вложил в любовь к Дейзи. С тех пор жизнь его пошла вкривь и вкось. Но сумей он вернуться к тому, с чего всё началось, и снова пройти весь путь, на этот раз не спеша, он, возможно, понял бы, что именно потерял…"
+    },
+    {
+      "en": "… One autumn night, five years before, they had been walking down the street when the leaves were falling, and they came to a place where there were no trees and the sidewalk was white with moonlight. They stopped here and turned toward each other. Now it was a cool night with that mysterious excitement in it which comes at the two changes of the year. The quiet lights in the houses were humming out into the darkness and there was a stir and bustle among the stars. Out of the corner of his eye Gatsby saw that the blocks of the sidewalks really formed a ladder and mounted to a secret place above the trees⁠—he could climb to it, if he climbed alone, and once there he could suck on the pap of life, gulp down the incomparable milk of wonder.",
+      "ru": "Однажды осенней ночью, пять лет назад, они шли по улице, когда листья падали, и пришли к месту, где не было деревьев, а тротуар был белым от лунного света. Они остановились и повернулись друг к другу. Теперь это была прохладная ночь с тем таинственным волнением в ней, которое приходит на две смены года. Тихие огни в домах гудели во тьме, и среди звезд было волнение и суета. Из угла его глаза Гэтсби увидел, что блоки тротуаров действительно образуют лестницу и монтируются в тайное место над деревьями - он может подняться на нее, если он взобрался в одиночку, и, оказавшись там, он может пососать папу жизни, проглотить несравненное молоко чуда."
+    },
+    {
+      "en": "His heart beat faster as Daisy’s white face came up to his own. He knew that when he kissed this girl, and forever wed his unutterable visions to her perishable breath, his mind would never romp again like the mind of God. So he waited, listening for a moment longer to the tuning-fork that had been struck upon a star. Then he kissed her. At his lips’ touch she blossomed for him like a flower and the incarnation was complete.",
+      "ru": "Сердце его забилось быстрее, когда белое лицо Дейзи поднялось к его лицу. Он знал: стоит ему поцеловать эту девушку и навеки связать свои несказанные видения с её бренным дыханием, и его мысль уже никогда не будет резвиться вольно, как мысль Бога. Поэтому он помедлил, ещё мгновение слушая камертон, которым ударили о звезду. Потом поцеловал её. От прикосновения его губ она распустилась для него, как цветок, и воплощение свершилось.",
+      "notes": [
+        {
+          "term": "wed his unutterable visions to her perishable breath",
+          "meaning": "соединить неизречённые видения с её смертным дыханием",
+          "explanation": "Wed означает прочно соединить. Образ брака передаёт, что беспредельные мечты Гэтсби отныне будут связаны с одной живой, смертной женщиной."
+        }
+      ]
+    },
+    {
+      "en": "Through all he said, even through his appalling sentimentality, I was reminded of something⁠—an elusive rhythm, a fragment of lost words, that I had heard somewhere a long time ago. For a moment a phrase tried to take shape in my mouth and my lips parted like a dumb man’s, as though there was more struggling upon them than a wisp of startled air. But they made no sound, and what I had almost remembered was uncommunicable forever.",
+      "ru": "За всем, что он говорил, даже за всей его ужасающей сентиментальностью, мне слышалось что-то знакомое. Неуловимый ритм, обрывок забытых слов, которые я когда-то давно где-то слышал. На миг у меня во рту попыталась сложиться фраза, и губы приоткрылись, как у немого, словно на них билось что-то большее, чем лёгкий вздох испуга. Но с губ не сорвалось ни звука, и то, что я чуть было не вспомнил, передать словами было уже невозможно."
+    }
+  ]
+}
