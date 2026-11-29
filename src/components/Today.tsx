@@ -91,18 +91,22 @@ function TodayDashboard() {
 
   return <div className="today-page">
     <header className="today-heading"><div><p className="kicker">{new Intl.DateTimeFormat('ru', { weekday: 'long', day: 'numeric', month: 'long' }).format(now)}</p>
-      <h1>Каждый день — чуть свободнее.</h1><p className="sub">Небольшое занятие. Слова, которые пригодятся тебе.</p></div><span className="language-pill"><LanguageLabel code={study.language} /></span></header>
-    <a className="button primary daily-review-entry" href={lessonReviewHash}>
-      <span>Повторить сегодня</span><span>{reviewCount ? 'К повторению: ' + reviewCount : 'Сейчас нет повторений'}</span>
-    </a>
-    <div className="today-mode-picker"><div><p className="kicker">ПРАКТИКА ПОД ТВОЮ ЗАДАЧУ</p><p>Повторить слова или поговорить на нужную тему</p></div><button type="button" className="dialogue-entry" onClick={() => setDialogue(true)}><Icon name="map" /><span>Практика по теме<small>Моя история или диалог</small></span><Icon name="arrow" /></button></div>
-    {!!mistakes.all.length && <a className="button" href={dialogueMistakesHash}>
-      {mistakes.due.length ? 'Повторить ошибки в диалогах · ' + mistakes.due.length : 'Ошибки в диалогах · запланировано ' + mistakes.all.length}
-    </a>}
+      <h1>Сегодня</h1></div><span className="language-pill"><LanguageLabel code={study.language} /></span></header>
+    <div className="today-shortcuts">
+      <a className="button primary daily-review-entry" href={lessonReviewHash}>
+        <Icon name="clock" /><span>Повторить сегодня<small>{reviewCount ? 'К повторению: ' + reviewCount : 'Сейчас нет повторений'}</small></span><Icon name="arrow" />
+      </a>
+      <button type="button" className="dialogue-entry" onClick={() => setDialogue(true)}>
+        <Icon name="map" /><span>Практика по теме<small>Моя история или диалог</small></span><Icon name="arrow" />
+      </button>
+      {!!mistakes.all.length && <a className="button" href={dialogueMistakesHash}>
+        <Icon name="materials" /><span>Ошибки в диалогах<small>{mistakes.due.length ? 'К повторению: ' + mistakes.due.length : 'Запланировано: ' + mistakes.all.length}</small></span><Icon name="arrow" />
+      </a>}
+    </div>
     <div className="today-grid">
       <section className={'daily-hero ' + (completed ? 'daily-complete' : '')} aria-labelledby="today-lesson-title">
         <div className="hero-content"><p className="eyebrow"><span className="status-dot" />{completed ? 'СЕГОДНЯ УЖЕ ПОЛУЧИЛОСЬ' : session ? 'ТВОЁ ЗАНЯТИЕ СОХРАНЕНО' : 'ТВОЯ ЕЖЕДНЕВНАЯ ПРАКТИКА'}</p>
-          <h2 id="today-lesson-title">{completed ? <>Хорошая работа.<br />Можно выдохнуть.</> : session ? <>Продолжим с того,<br />где остановились.</> : active.words.length ? <>Дай своим словам<br />зазвучать.</> : <>Начни с короткого<br />разговора.</>}</h2>
+          <h2 id="today-lesson-title">{completed ? <>Занятие завершено</> : session ? <>Продолжить занятие</> : active.words.length ? <>Слова в речи</> : <>Короткий разговор</>}</h2>
           <p className="hero-description">{completed ? 'Ты проработал ' + wordCount(answers.length) + '. Трудные вернутся в следующих занятиях.'
             : session ? 'Пройдено шагов: ' + session.cursor + ' из ' + session.queue.length + '. Ответы сохранены.'
               : active.words.length ? 'Вспомни слово, используй его в своей фразе и закрепи то, что пока трудно.' : 'Попробуй готовый пример «Я в офисе» или добавь свои слова из Anki.'}</p>
