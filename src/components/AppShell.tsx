@@ -11,16 +11,22 @@ const destinations = ['today', 'map', 'materials', 'resources', 'screen', 'schoo
 const mobileShortcuts = [
   { page: 'today', label: 'Сегодня' },
   { page: 'map', label: 'Карта' },
-  { page: 'materials', label: 'Уроки' },
-  { page: 'screen', label: 'Кино' }
+  { page: 'materials', label: 'Уроки' }
 ] as const;
 const mobileSections = [
-  { page: 'resources', label: pages.resources, icon: 'resources' },
-  { page: 'schools', label: pages.schools, icon: 'schools' },
-  { page: 'progress', label: pages.progress, icon: 'progress' },
-  { page: 'practice', label: 'Свободная практика', icon: 'practice' },
-  { page: 'account', label: 'Слова и импорт', icon: 'words' },
-  { page: 'profile', label: 'Профиль и синхронизация', icon: 'account' }
+  { title: 'Учёба', links: [
+    { page: 'practice', label: 'Свободная практика', icon: 'practice' },
+    { page: 'account', label: 'Слова и импорт', icon: 'words' },
+    { page: 'progress', label: pages.progress, icon: 'progress' }
+  ] },
+  { title: 'Каталоги', links: [
+    { page: 'resources', label: pages.resources, icon: 'resources' },
+    { page: 'screen', label: pages.screen, icon: 'screen' },
+    { page: 'schools', label: pages.schools, icon: 'schools' }
+  ] },
+  { title: 'Аккаунт', links: [
+    { page: 'profile', label: 'Профиль и синхронизация', icon: 'account' }
+  ] }
 ] as const;
 
 function MobileNav({ page }: { page: Page }) {
@@ -39,7 +45,7 @@ function MobileNav({ page }: { page: Page }) {
     <nav className="mobile-nav" aria-label="Основные разделы">
       {mobileShortcuts.map(entry => <a key={entry.page} href={'#' + entry.page} aria-label={pages[entry.page]}
         aria-current={page === entry.page ? 'page' : undefined}><Icon name={entry.page} /><span>{entry.label}</span></a>)}
-      <button type="button" aria-haspopup="dialog" aria-controls="mobile-sections" data-active={mobileSections.some(entry => entry.page === page)}
+      <button type="button" aria-haspopup="dialog" aria-controls="mobile-sections" data-active={mobileSections.some(section => section.links.some(entry => entry.page === page))}
         onClick={() => menu.current?.showModal()}><Icon name="more" /><span>Ещё</span></button>
     </nav>
     <dialog ref={menu} className="mobile-section-dialog" id="mobile-sections" aria-labelledby="mobile-section-title"
@@ -49,8 +55,15 @@ function MobileNav({ page }: { page: Page }) {
           <button type="button" aria-label="Закрыть разделы" onClick={() => menu.current?.close()}><Icon name="close" /></button>
         </header>
         <nav aria-label="Дополнительные разделы">
-          {mobileSections.map(entry => <a key={entry.page} href={'#' + entry.page} aria-current={page === entry.page ? 'page' : undefined}
-            onClick={() => menu.current?.close()}><Icon name={entry.icon} /><span>{entry.label}</span></a>)}
+          {mobileSections.map(section => <section className="mobile-section-group" key={section.title} aria-label={section.title}>
+            <h3>{section.title}</h3>
+            <ul>{section.links.map(entry => <li key={entry.page}>
+              <a href={'#' + entry.page} aria-current={page === entry.page ? 'page' : undefined}
+                onClick={() => menu.current?.close()}>
+                <Icon name={entry.icon} /><span>{entry.label}</span><Icon name="arrow" className="mobile-section-arrow" />
+              </a>
+            </li>)}</ul>
+          </section>)}
         </nav>
       </div>
     </dialog>
