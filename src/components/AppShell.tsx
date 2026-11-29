@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import { pages } from '../domain/model';
 import type { Page } from '../domain/model';
@@ -8,29 +8,51 @@ import { ProfileSummary } from './ProfileSummary';
 import { LocalStorageNotice } from './LocalStorageNotice';
 
 const destinations = ['today', 'map', 'materials', 'resources', 'screen', 'schools', 'progress'] as const;
-const mobileShortcuts = [
-  { page: 'today', label: 'Сегодня' },
-  { page: 'map', label: 'Карта' },
-  { page: 'materials', label: 'Уроки' }
-] as const;
 const mobileSections = [
   { title: 'Учёба', links: [
-    { page: 'practice', label: 'Свободная практика', icon: 'practice' },
-    { page: 'account', label: 'Слова и импорт', icon: 'words' },
-    { page: 'progress', label: pages.progress, icon: 'progress' }
+    { page: 'today', label: pages.today, short: 'Сегодня', icon: 'today' },
+    { page: 'map', label: pages.map, short: 'Карта', icon: 'map' },
+    { page: 'materials', label: pages.materials, short: 'Уроки', icon: 'materials' },
+    { page: 'practice', label: 'Свободная практика', short: 'Практика', icon: 'practice' },
+    { page: 'account', label: 'Слова и импорт', short: 'Слова', icon: 'words' },
+    { page: 'progress', label: pages.progress, short: 'Прогресс', icon: 'progress' }
   ] },
   { title: 'Каталоги', links: [
-    { page: 'resources', label: pages.resources, icon: 'resources' },
-    { page: 'screen', label: pages.screen, icon: 'screen' },
-    { page: 'schools', label: pages.schools, icon: 'schools' }
+    { page: 'resources', label: pages.resources, short: 'Ресурсы', icon: 'resources' },
+    { page: 'screen', label: pages.screen, short: 'Кино', icon: 'screen' },
+    { page: 'schools', label: pages.schools, short: 'Школы', icon: 'schools' }
   ] },
   { title: 'Аккаунт', links: [
-    { page: 'profile', label: 'Профиль и синхронизация', icon: 'account' }
+    { page: 'profile', label: 'Профиль и синхронизация', short: 'Профиль', icon: 'account' }
   ] }
 ] as const;
 
+type MobileLink = typeof mobileSections[number]['links'][number];
+const mobileLinks = mobileSections.flatMap<MobileLink>(section => section.links);
+const defaultShortcuts = mobileLinks.slice(0, 3);
+const shortcutLimit = 3;
+const shortcutKey = 'fluent-thread:mobile-shortcuts';
+
+function readShortcuts(): MobileLink[] {
+  try {
+    const saved = localStorage.getItem(shortcutKey);
+    if (saved === null) return defaultShortcuts;
+    const values: unknown = JSON.parse(saved);
+    if (!Array.isArray(values)) return defaultShortcuts;
+    const links = [...new Set(values)].flatMap(value => {
+      const entry = mobileLinks.find(link => link.page === value);
+      return entry ? [entry] : [];
+    });
+    return links.length || values.length === 0 ? links.slice(0, shortcutLimit) : defaultShortcuts;
+  } catch {
+    return defaultShortcuts;
+  }
+}
+
 function MobileNav({ page }: { page: Page }) {
   const menu = useRef<HTMLDialogElement>(null);
+  const [shortcuts, setShortcuts] = useState(readShortcuts);
+  const [editing, setEditing] = useState(false);
   useEffect(() => { menu.current?.close(); }, [page]);
   useEffect(() => {
     const mobile = window.matchMedia('(max-width: 760px)');
@@ -41,30 +63,63 @@ function MobileNav({ page }: { page: Page }) {
     return () => mobile.removeEventListener('change', closeOnDesktop);
   }, []);
 
+  function saveShortcuts(next: MobileLink[]) {
+    setShortcuts(next);
+    try { localStorage.setItem(shortcutKey, JSON.stringify(next.map(entry => entry.page))); }
+    catch { /* The menu remains usable for the current visit. */ }
+  }
+
+  const pinned = new Set(shortcuts.map(entry => entry.page));
+  const full = shortcuts.length >= shortcutLimit;
+  function toggleShortcut(entry: MobileLink) {
+    if (pinned.has(entry.page)) saveShortcuts(shortcuts.filter(link => link.page !== entry.page));
+    else if (!full) saveShortcuts([...shortcuts, entry]);
+  }
+
+  const sections = mobileSections.map(section => {
+    const links = section.links.filter(entry => editing || !pinned.has(entry.page));
+    if (!links.length) return null;
+    return <section className="mobile-section-group" key={section.title} aria-label={section.title}>
+      <h3>{section.title}</h3>
+      <ul>{links.map(entry => <li key={entry.page}>
+        {editing ? <label className="mobile-shortcut-choice">
+          <Icon name={entry.icon} /><span>{entry.label}</span>
+          <input type="checkbox" checked={pinned.has(entry.page)} disabled={full && !pinned.has(entry.page)}
+            onChange={() => toggleShortcut(entry)} />
+        </label> : <a href={'#' + entry.page} aria-current={page === entry.page ? 'page' : undefined}
+          onClick={() => menu.current?.close()}>
+          <Icon name={entry.icon} /><span>{entry.label}</span><Icon name="arrow" className="mobile-section-arrow" />
+        </a>}
+      </li>)}</ul>
+    </section>;
+  });
+
   return <>
     <nav className="mobile-nav" aria-label="Основные разделы">
-      {mobileShortcuts.map(entry => <a key={entry.page} href={'#' + entry.page} aria-label={pages[entry.page]}
-        aria-current={page === entry.page ? 'page' : undefined}><Icon name={entry.page} /><span>{entry.label}</span></a>)}
-      <button type="button" aria-haspopup="dialog" aria-controls="mobile-sections" data-active={mobileSections.some(section => section.links.some(entry => entry.page === page))}
+      {shortcuts.map(entry => <a key={entry.page} href={'#' + entry.page} aria-label={entry.label}
+        aria-current={page === entry.page ? 'page' : undefined}><Icon name={entry.icon} /><span>{entry.short}</span></a>)}
+      <button type="button" aria-haspopup="dialog" aria-controls="mobile-sections" data-active={!pinned.has(page)}
         onClick={() => menu.current?.showModal()}><Icon name="more" /><span>Ещё</span></button>
     </nav>
     <dialog ref={menu} className="mobile-section-dialog" id="mobile-sections" aria-labelledby="mobile-section-title"
+      onClose={() => setEditing(false)}
       onClick={event => { if (event.target === event.currentTarget) event.currentTarget.close(); }}>
       <div className="mobile-section-panel">
-        <header><h2 id="mobile-section-title">Другие разделы</h2>
+        <header><h2 id="mobile-section-title">{editing ? 'Нижнее меню' : 'Другие разделы'}</h2>
           <button type="button" aria-label="Закрыть разделы" onClick={() => menu.current?.close()}><Icon name="close" /></button>
         </header>
-        <nav aria-label="Дополнительные разделы">
-          {mobileSections.map(section => <section className="mobile-section-group" key={section.title} aria-label={section.title}>
-            <h3>{section.title}</h3>
-            <ul>{section.links.map(entry => <li key={entry.page}>
-              <a href={'#' + entry.page} aria-current={page === entry.page ? 'page' : undefined}
-                onClick={() => menu.current?.close()}>
-                <Icon name={entry.icon} /><span>{entry.label}</span><Icon name="arrow" className="mobile-section-arrow" />
-              </a>
-            </li>)}</ul>
-          </section>)}
-        </nav>
+        <div className="mobile-section-actions">
+          <button type="button" className={editing ? 'primary' : ''} onClick={() => setEditing(!editing)}>
+            {editing ? 'Готово' : 'Настроить нижнее меню'}
+          </button>
+          {editing && <button type="button" onClick={() => saveShortcuts(defaultShortcuts)}>По умолчанию</button>}
+        </div>
+        {editing ? <>
+          <p className="mobile-shortcut-status" role="status">
+            Закреплено {shortcuts.length} из {shortcutLimit}. {full ? 'Сними отметку, чтобы выбрать другой раздел.' : 'Выбери, что закрепить.'}
+          </p>
+          <div className="mobile-shortcut-options" role="group" aria-label="Разделы для закрепления">{sections}</div>
+        </> : <nav aria-label="Дополнительные разделы">{sections}</nav>}
       </div>
     </dialog>
   </>;
