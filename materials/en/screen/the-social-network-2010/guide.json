@@ -1,0 +1,396 @@
+{
+  "id": "the-social-network-2010",
+  "title": "The Social Network",
+  "year": 2010,
+  "description": "Девять сцен от разговора в баре до финального запроса в друзья. Разберите английский на слух и проследите, как запуск Facebook приводит к двум судебным спорам. Пересказы, задания и учебные диалоги на уровнях B1, B2 и C1.",
+  "source": "https://www.sonypictures.com/movies/thesocialnetwork",
+  "chapters": [
+    {
+      "title": "Разговор в баре",
+      "cue": "Самое начало: Марк и Эрика сидят за столиком. Остановитесь, когда Эрика уходит.",
+      "text": "At the bar, Mark keeps returning to Harvard’s exclusive student clubs and the advantages of being admitted. Erica tries to work out how his plans involve her. Mark changes direction so quickly that even an ordinary question can sound like an insult. By the time he realizes the conversation has gone wrong, Erica has decided to break up with him.",
+      "translation": "В баре Марк снова и снова возвращается к закрытым студенческим клубам Гарварда и к тому, какие возможности даёт членство. Эрика пытается понять, какое место она занимает в его планах. Марк так быстро перескакивает с темы на тему, что даже обычный вопрос может прозвучать как оскорбление. К тому моменту, когда Марк понимает, что разговор пошёл не так, Эрика уже решила с ним расстаться.",
+      "listening": "Listen for the change in tone. What matters to Mark at the start, and what decision does Erica make at the end?",
+      "answer": "Mark wants access to a prestigious student club. Erica ends the relationship after he repeatedly says things that offend her.",
+      "discussion": "At what point do Mark and Erica begin to talk past each other? Describe one clue in the pacing or tone.",
+      "model": "The gap becomes clear when Erica asks for clarification and Mark keeps developing his own point. His quick replies make him come across as dismissive.",
+      "dialogue": "Viewer: I hear a conversation about getting into a club.\nPartner: I hear Erica trying to figure out how Mark sees her.\nViewer: That explains why they keep talking past each other.\nPartner: Yes, even though both are paying close attention to the words.",
+      "phrases": [
+        [
+          "talk past each other",
+          "говорить каждый о своём",
+          "We spent the whole meeting talking past each other."
+        ],
+        [
+          "come across as",
+          "производить впечатление",
+          "That question came across as a criticism."
+        ]
+      ],
+      "variants": {
+        "B1": {
+          "text": "Mark and Erica are sitting in a busy bar. Mark talks about getting into an important college club. Erica tries to follow him, but he keeps changing the subject. Some of his comments hurt her. She ends the relationship and leaves.",
+          "translation": "Марк и Эрика сидят в шумном баре. Марк говорит о том, как попасть в престижный студенческий клуб. Эрика пытается следить за его мыслью, но он постоянно меняет тему. Некоторые его замечания задевают её. Она решает расстаться с ним и уходит.",
+          "listening": "What kind of club does Mark talk about? Who decides to leave?",
+          "answer": "He talks about a college club that is hard to get into. Erica decides to leave.",
+          "discussion": "What could Mark do to make the conversation easier for Erica?",
+          "model": "He could slow down and ask Erica what she thinks. Then she would have time to answer.",
+          "dialogue": "Viewer: Why does Erica leave?\nPartner: She is upset by the way Mark speaks to her.\nViewer: He seems surprised.\nPartner: Yes. He has been thinking about the club."
+        },
+        "C1": {
+          "text": "The opening conversation establishes a mismatch in priorities. Mark treats club membership as a route to status, while Erica listens for what his assumptions imply about her. The speed of his replies gives him control over the subject without giving him control over how his remarks land. Her departure brings that difference into focus.",
+          "translation": "Вступительный разговор сразу показывает, что для героев важно разное. Марк воспринимает членство в клубе как способ повысить свой статус, а Эрика улавливает, что его взгляды говорят об отношении к ней. Быстрые реплики позволяют ему задавать тему, но не определяют, как собеседница воспримет сказанное. Её уход подчёркивает эту разницу.",
+          "listening": "Follow the questions and interruptions. When does Erica stop trying to clarify Mark’s meaning, and what has changed in her response?",
+          "answer": "She shifts from asking what Mark means to judging how he is treating her. That shift culminates in her decision to end the relationship.",
+          "discussion": "How does the rapid turn-taking help the film portray Mark’s intelligence and his difficulty reading the exchange?",
+          "model": "He can pursue several associations in seconds, which makes him sound quick-witted. Erica’s unanswered questions expose what that speed costs him as a listener.",
+          "dialogue": "Viewer: Mark sets the pace, so he seems to control the exchange.\nPartner: Erica controls when it ends.\nViewer: Her exit tells us how little he understood about her part in it.\nPartner: And it gives the film a pattern to return to."
+        }
+      }
+    },
+    {
+      "title": "Facemash за одну ночь",
+      "cue": "После бара Марк возвращается в общежитие. Найдите монтаж с блогом, фотографиями и запуском Facemash.",
+      "text": "Back in his dorm, Mark posts about Erica and builds Facemash using pictures taken from Harvard’s student directories. Eduardo supplies the ranking formula. The site pairs photos of women for visitors to judge, and traffic builds rapidly enough to disrupt the university network. The sudden attention gives Mark a reputation, while the people pictured have had no say in the experiment.",
+      "translation": "Вернувшись в общежитие, Марк публикует записи об Эрике и создаёт Facemash, используя фотографии из студенческих справочников Гарварда. Эдуардо даёт ему формулу для рейтинга. Посетители сравнивают фотографии студенток, представленные попарно, а поток пользователей так быстро растёт, что работа университетской сети нарушается. Марк становится известен, хотя людей на фотографиях никто не спрашивал, хотят ли они участвовать.",
+      "listening": "During the dorm-room sequence, what does Mark ask Eduardo to contribute? What happens when traffic takes off?",
+      "answer": "Eduardo contributes a formula to rank the results. Traffic surges and disrupts Harvard’s network.",
+      "discussion": "Why might the same evening look like a success to Mark and a failure to someone whose photo appeared on the site?",
+      "model": "Mark gets quick proof he can attract attention. For a person whose image was used without permission, that sudden reach makes the harm worse.",
+      "dialogue": "Viewer: What did Eduardo contribute at this stage?\nPartner: A way to turn individual votes into a ranking.\nViewer: And the site went viral almost immediately.\nPartner: Which also meant the students lost control of who saw their pictures.",
+      "phrases": [
+        [
+          "go viral",
+          "мгновенно разойтись по сети",
+          "The video went viral before the team had time to respond."
+        ],
+        [
+          "without permission",
+          "без разрешения",
+          "Someone posted a group photo without permission."
+        ]
+      ],
+      "variants": {
+        "B1": {
+          "text": "Back in his room, Mark writes angry things about Erica online. He then uses photos of students to make a site called Facemash. Visitors choose between two photos. Eduardo gives him a way to rank the results. So many people visit that the Harvard network has problems.",
+          "translation": "Вернувшись в комнату, Марк пишет в интернете злые вещи об Эрике. Затем он использует фотографии студенток, чтобы создать сайт Facemash. Посетители выбирают одну из двух фотографий. Эдуардо подсказывает, как составить рейтинг. Посетителей оказывается так много, что в сети Гарварда начинаются сбои.",
+          "listening": "What do people do on Facemash? How does Eduardo help?",
+          "answer": "They choose between two photos. Eduardo gives Mark a way to rank the results.",
+          "discussion": "Which person in this part of the film would you want to hear from next?",
+          "model": "I would like to hear from one of the students in the photos. I want to know how she found out about the site.",
+          "dialogue": "Viewer: Is Facemash the same site as Facebook?\nPartner: No. Here people choose between photos.\nViewer: Did the students agree to be in the pictures on this site?\nPartner: Mark put their photos online without asking."
+        },
+        "C1": {
+          "text": "The cross-cutting makes Facemash feel like a burst of momentum. A personal grievance becomes a public spectacle as photos from student directories are fed into a ranking system, with Eduardo supplying the mathematical rule. The scene invites viewers to notice how easily speed and ingenuity can absorb their attention while the people being ranked have been denied a choice.",
+          "translation": "Параллельный монтаж передаёт стремительный разгон Facemash. Личная обида превращается в публичное зрелище: фотографии из студенческих справочников попадают в систему рейтинга, для которой Эдуардо даёт математическую формулу. Сцена показывает, как легко увлечься скоростью и изобретательностью и упустить из виду, что людей, которых оценивают, лишили выбора.",
+          "listening": "As the sequence alternates between Mark’s explanations and the spread of the site, what evidence of his technical skill do you hear? What evidence of impact do you see?",
+          "answer": "He can describe how the site comes together, and he recruits Eduardo for the ranking formula. The university network’s disruption shows the scale of the response.",
+          "discussion": "Does the fast montage encourage viewers to share Mark’s excitement? Explain how the same sequence can also invite criticism.",
+          "model": "The rhythm makes each technical step feel like progress. The premise of the site, and the absence of a chance for the people pictured to consent, give that excitement an uncomfortable edge.",
+          "dialogue": "Viewer: I found the sequence exciting before I considered its premise.\nPartner: The editing carries us along with Mark’s momentum.\nViewer: The people pictured get no part in that sense of achievement.\nPartner: Exactly. The question is whose experience the sequence foregrounds."
+        }
+      }
+    },
+    {
+      "title": "Harvard Connection и своё дело",
+      "cue": "Близнецы и Дивья приглашают Марка в клуб «Феникс». Затем Марк обсуждает новый сайт с Эдуардо.",
+      "text": "Cameron and Tyler Winklevoss, together with Divya Narendra, approach Mark about programming Harvard Connection. He agrees to help, then works on a separate site called TheFacebook. He brings in Eduardo to cover the first expenses in exchange for a stake. The film takes us into later depositions, where the question of what Mark agreed to becomes central to the dispute.",
+      "translation": "Кэмерон и Тайлер Уинклвосс вместе с Дивьей Нарендрой предлагают Марку заняться программированием Harvard Connection. Марк соглашается помочь, а затем работает над отдельным сайтом TheFacebook. Он привлекает Эдуардо, чтобы тот покрыл первые расходы в обмен на долю. Фильм переносит зрителя на более поздние допросы под присягой, где вопрос о том, на что согласился Марк, становится центральным для спора.",
+      "listening": "What role does the Harvard Connection team offer Mark? What does Mark ask Eduardo to bring to TheFacebook?",
+      "answer": "The team wants Mark as its programmer. Mark asks Eduardo to provide the initial funding.",
+      "discussion": "Why does it matter that Mark agreed to help before putting time into his own project?",
+      "model": "That agreement created an expectation. What Mark communicated after accepting the work matters alongside the similarities between the two sites.",
+      "dialogue": "Viewer: I keep mixing up the two proposals.\nPartner: Harvard Connection needs a programmer. TheFacebook needs someone to put up the money.\nViewer: So Mark is being recruited in one meeting and recruiting Eduardo in the other.\nPartner: Right. The two conversations give him very different responsibilities.",
+      "phrases": [
+        [
+          "bring someone on board",
+          "привлечь кого-то к работе",
+          "The founders brought a designer on board."
+        ],
+        [
+          "put up the money",
+          "предоставить деньги",
+          "Two friends put up the money for the first prototype."
+        ]
+      ],
+      "variants": {
+        "B1": {
+          "text": "The Winklevoss twins and Divya Narendra ask Mark to help build their website for Harvard students. Mark says he will help. He also starts working on his own site. He asks Eduardo for money to get it started. Eduardo agrees to become his business partner.",
+          "translation": "Близнецы Уинклвосс и Дивья Нарендра просят Марка помочь создать сайт для студентов Гарварда. Марк соглашается помочь. Одновременно он начинает работать над собственным сайтом. Он просит у Эдуардо денег на запуск. Эдуардо соглашается стать его деловым партнёром.",
+          "listening": "Who asks Mark to write code? Who gives him money for his own project?",
+          "answer": "The twins and Divya ask him to write code. Eduardo gives him money for his own project.",
+          "discussion": "What would you ask Mark before agreeing to work with him?",
+          "model": "I would ask if he has time for the project. I would also ask when I could see his first work.",
+          "dialogue": "Viewer: Are the twins working with Eduardo?\nPartner: No. The twins work with Divya.\nViewer: And Eduardo works with Mark on a different site.\nPartner: Yes. You can follow the story by keeping those two groups in mind."
+        },
+        "C1": {
+          "text": "The film places two invitations to collaborate side by side. The Harvard Connection team needs Mark’s technical labour, while Mark needs Eduardo’s capital and confidence to turn a separate proposal into a working site. Once lawyers revisit these encounters in sworn testimony, what looked like ordinary early-stage uncertainty becomes a dispute over commitments and what each party knew.",
+          "translation": "Фильм сопоставляет два предложения о сотрудничестве. Команде Harvard Connection нужны технические навыки Марка, а Марку нужны деньги и доверие Эдуардо, чтобы превратить отдельную задумку в работающий сайт. Когда юристы возвращаются к этим встречам во время допросов под присягой, обычная неопределённость на раннем этапе превращается в спор о договорённостях и о том, что знала каждая сторона.",
+          "listening": "In the proposal and later testimony, distinguish what the Harvard Connection team expected Mark to do from the role he chose for himself in TheFacebook.",
+          "answer": "They expected him to develop their site. In his own venture, he sets the direction, builds the product and asks Eduardo to fund the launch.",
+          "discussion": "What evidence would help distinguish an independently developed project from a breach of a prior commitment?",
+          "model": "Dated correspondence and early design notes would help establish what was shared and when. I would also want evidence of which commitments Mark understood himself to have accepted.",
+          "dialogue": "Viewer: Both proposals draw on a campus community.\nPartner: That alone leaves a lot of room for disagreement.\nViewer: So reconstructing the timeline matters as much as comparing features.\nPartner: And so does the difference between a stated intention and a commitment."
+        }
+      }
+    },
+    {
+      "title": "Запуск TheFacebook",
+      "cue": "Марк добавляет сведения об отношениях в профиль. Следите за первыми регистрациями и реакцией команды Harvard Connection.",
+      "text": "TheFacebook launches with profiles for Harvard students. Mark recognizes that relationship status makes the site useful for an everyday social question. Early users encourage other students to join, and the site begins expanding beyond Harvard. The launch also hardens the conflict with the Harvard Connection team, whose members believe Mark developed his project using an idea they shared with him.",
+      "translation": "TheFacebook запускается с профилями для студентов Гарварда. Марк замечает, что статус отношений помогает ответить на обычный вопрос из студенческой жизни. Первые пользователи зовут других студентов, и сайт начинает выходить за пределы Гарварда. Запуск также обостряет конфликт с командой Harvard Connection: её участники считают, что Марк воспользовался идеей, которой они с ним поделились.",
+      "listening": "Which question about another student leads Mark to see the value of relationship status? What happens to the site’s audience after launch?",
+      "answer": "A student wants to know whether someone is available to date. The site starts with Harvard students and then expands to other campuses.",
+      "discussion": "How could limiting access to Harvard have helped the site grow at first?",
+      "model": "A student was more likely to find familiar names there. That made it easier for the service to spread by word of mouth in a community that already existed.",
+      "dialogue": "Viewer: Why would the first users want to come back?\nPartner: Each new classmate gave them someone else to find.\nViewer: And putting relationship status on a profile gave them a reason to look.\nPartner: Exactly. The site made an old social question easier to answer.",
+      "phrases": [
+        [
+          "spread by word of mouth",
+          "стать известным благодаря личным рекомендациям",
+          "The service spread by word of mouth on campus."
+        ],
+        [
+          "take credit for",
+          "приписывать себе заслугу за что-либо",
+          "Several teams could take credit for the result."
+        ]
+      ],
+      "variants": {
+        "B1": {
+          "text": "TheFacebook opens to Harvard students. They can make profiles and see information about other people, including whether they are dating someone. News of the site spreads fast. The twins and Divya hear about it and believe Mark used their idea. The site soon reaches other colleges.",
+          "translation": "TheFacebook открывается для студентов Гарварда. Они могут создавать профили и узнавать информацию о других людях, например о том, встречаются ли те с кем-нибудь. О сайте быстро узнают. Близнецы и Дивья слышат о нём и считают, что Марк использовал их идею. Вскоре сайт появляется и в других университетах.",
+          "listening": "Who can join the site at first? How do the twins and Divya react?",
+          "answer": "Harvard students can join at first. The twins and Divya are angry and think Mark used their idea.",
+          "discussion": "Why would students tell their friends about this site?",
+          "model": "They could find out more about people they already knew. I think they would want their friends to join too.",
+          "dialogue": "Viewer: Why does Mark add information about dating?\nPartner: Students want to know if someone is in a relationship.\nViewer: And the first users are from Harvard.\nPartner: Yes. They already have people to look up."
+        },
+        "C1": {
+          "text": "The launch translates campus curiosity into a reason to return to the site. A relationship field turns information previously passed around in conversation into part of a profile. Harvard’s initial boundary gives users a crowd they already recognize. The same institutional boundary complicates the origin story, because Harvard Connection was also conceived around a restricted campus audience.",
+          "translation": "После запуска любопытство студентов становится причиной возвращаться на сайт. Поле со статусом отношений переносит в профиль сведения, которыми раньше делились в личных разговорах. Первоначальное ограничение Гарвардом даёт пользователям знакомый круг людей. Эта же граница усложняет спор о происхождении сайта, ведь Harvard Connection тоже задумывался для ограниченной университетской аудитории.",
+          "listening": "Listen for the practical social problem Mark spots. How is that concern different from what the Harvard Connection team argues about after the launch?",
+          "answer": "Mark spots the demand for information about whether someone is dating. The rival team argues over where the underlying concept came from and what Mark owed them.",
+          "discussion": "Which aspect of the launch best explains its momentum: recognizable users, limited access or useful profile details? Defend your choice.",
+          "model": "Recognizable users mattered most. A profile field only becomes compelling if it tells you something about a person you are already interested in finding.",
+          "dialogue": "Viewer: A campus boundary can make a site feel exclusive.\nPartner: It also means the names on the site are recognizable.\nViewer: That gives each new user a practical reason to invite someone.\nPartner: And it helps explain why the first community matters so much."
+        }
+      }
+    },
+    {
+      "title": "Ужин с Шоном Паркером",
+      "cue": "Ужин в Нью-Йорке: Шон Паркер встречается с Марком и Эдуардо и предлагает изменить название сайта.",
+      "text": "Sean Parker, who co-founded Napster, joins Mark and Eduardo for dinner. Eduardo has been looking for ways to pay for the growing site, including through advertising. Sean talks about what it could become if they give it room to grow, and he suggests shortening the name to Facebook. Mark warms to him. Eduardo hears an impressive pitch from someone whose role in the business is still unclear.",
+      "translation": "Шон Паркер, один из основателей Napster, встречается с Марком и Эдуардо за ужином. Эдуардо ищет способы оплачивать работу растущего сайта, в том числе за счёт рекламы. Шон говорит о том, во что сайт может превратиться, если дать ему время вырасти, и предлагает сократить название до Facebook. Марк проникается симпатией к Шону. Эдуардо слышит эффектное предложение от человека, чья роль в компании пока неясна.",
+      "listening": "Listen for what Sean thinks the site could become. Which small, concrete change does he also suggest?",
+      "answer": "Sean presents it as a business with enormous growth potential and suggests shortening the name to Facebook.",
+      "discussion": "Why might Sean’s confident pitch appeal to Mark more than it appeals to Eduardo?",
+      "model": "Mark wants the site to grow quickly and is drawn to Sean’s sense of scale. Eduardo has been dealing with the cost of running it, so he wants to know how the plans will work.",
+      "dialogue": "Viewer: I can understand why Sean’s pitch impressed Mark.\nPartner: He imagines a much bigger audience for the site.\nViewer: Eduardo still has to find money to keep it running.\nPartner: That is why they leave the same dinner with different impressions.",
+      "phrases": [
+        [
+          "make a pitch",
+          "представить своё предложение",
+          "She made a pitch for expanding into a new market."
+        ],
+        [
+          "get ahead of yourself",
+          "забегать вперёд",
+          "We should confirm the budget before we get ahead of ourselves."
+        ]
+      ],
+      "variants": {
+        "B1": {
+          "text": "Mark and Eduardo meet Sean Parker in New York. Sean helped start Napster. He likes their site and thinks it could become much bigger. He suggests a shorter name: Facebook. Mark likes Sean’s ideas, but Eduardo is less sure about him.",
+          "translation": "Марк и Эдуардо встречаются с Шоном Паркером в Нью-Йорке. Шон участвовал в создании Napster. Ему нравится их сайт, и он думает, что тот может стать намного крупнее. Он предлагает более короткое название: Facebook. Марку нравятся идеи Шона, а Эдуардо относится к нему с сомнением.",
+          "listening": "Which earlier company is Sean known for? What name does he suggest?",
+          "answer": "Sean is known for Napster. He suggests calling the site Facebook.",
+          "discussion": "Would Sean’s advice about the name make you trust his other ideas? Why?",
+          "model": "I would try the new name because it is simple. I would ask more questions before following his business advice.",
+          "dialogue": "Viewer: What does Sean change at this dinner?\nPartner: He suggests a shorter name and talks about a bigger future.\nViewer: Does Eduardo look excited?\nPartner: Mark seems more interested than Eduardo."
+        },
+        "C1": {
+          "text": "At dinner, Sean persuades by changing the scale of the conversation. Eduardo has been addressing the company’s immediate financial needs, while Sean invites Mark to imagine a business whose value depends on reaching a vast audience. The shorter name is the most concrete suggestion of the evening, and its simplicity makes Sean’s much larger claims feel within reach.",
+          "translation": "За ужином Шон убеждает собеседников, меняя масштаб разговора. Эдуардо занимается ближайшими финансовыми потребностями компании, а Шон предлагает Марку представить бизнес, ценность которого зависит от огромной аудитории. Сокращение названия — самый конкретный совет за вечер, и его простота делает более смелые заявления Шона правдоподобнее.",
+          "listening": "Which parts of Sean’s pitch are actionable immediately? What parts rely on predictions about the site’s future reach?",
+          "answer": "They can adopt the shorter name immediately. The strategy of prioritizing growth depends on attracting a much larger audience and finding a way to finance that growth.",
+          "discussion": "What makes Sean persuasive here, even before he can point to results for Facebook?",
+          "model": "He understands what Mark wants the company to become and gives that ambition a scale. The naming suggestion is a small decision that makes his authority feel tangible.",
+          "dialogue": "Viewer: Sean gets Mark to picture the business on a different scale.\nPartner: And that changes what seems urgent at the table.\nViewer: Eduardo’s concern about near-term money is still valid.\nPartner: It just has less force once Sean has framed the conversation around future value."
+        }
+      }
+    },
+    {
+      "title": "Калифорния и спор об авторстве",
+      "cue": "Команда начинает работать в доме в Пало-Альто. Найдите также гонку близнецов в Хенли и разговор после неё.",
+      "text": "As Mark’s team sets up in Palo Alto, Eduardo pursues business contacts on the East Coast. The film also follows the Winklevoss twins to a rowing race in Henley, where news of Facebook’s reach in Britain brings the old disagreement back into focus. The twins and Divya had tried to challenge Mark through letters and a university meeting. The expansion raises the stakes and pushes the twins toward legal action.",
+      "translation": "Пока команда Марка обустраивается в Пало-Альто, Эдуардо ищет деловые контакты на Восточном побережье. Фильм также показывает близнецов Уинклвосс на гребной гонке в Хенли, где новости об успехе Facebook в Британии снова напоминают о старом споре. Близнецы и Дивья уже пытались предъявить претензии Марку письмами и на встрече с руководством университета. Рост сайта повышает ставки и подталкивает близнецов к судебному разбирательству.",
+      "listening": "What does the conversation after the race tell the twins about Facebook’s growth? How does this affect their next step?",
+      "answer": "They learn that students at British universities already use it. That makes the dispute feel urgent and pushes them toward a lawsuit.",
+      "discussion": "What does the geographical distance between the teams tell you about the way the company is changing?",
+      "model": "The California team makes decisions together every day, while Eduardo tries to arrange business from the other coast. The news from Henley shows that users are also moving beyond the original campus network.",
+      "dialogue": "Viewer: The dispute started within Harvard.\nPartner: And now the twins hear about the site overseas.\nViewer: Their university meetings must feel far away by then.\nPartner: Right. They’re preparing to pursue a claim about a business with a wider reach.",
+      "phrases": [
+        [
+          "expand overseas",
+          "выйти на зарубежные рынки",
+          "The service expanded overseas after its second year."
+        ],
+        [
+          "pursue a claim",
+          "добиваться рассмотрения претензии",
+          "The partners chose to pursue a claim after the talks failed."
+        ]
+      ],
+      "variants": {
+        "B1": {
+          "text": "Mark and part of the team go to California to work on the site. Eduardo spends time in New York looking for business deals. In England, the twins take part in a rowing race. They hear that Facebook has reached British universities. They decide that the problem needs more than a letter or a meeting.",
+          "translation": "Марк и часть команды едут в Калифорнию работать над сайтом. Эдуардо проводит время в Нью-Йорке, где ищет деловых партнёров. В Англии близнецы участвуют в гребной гонке. Они узнают, что Facebook добрался до британских университетов. Они решают, что письмом или встречей проблему уже не решить.",
+          "listening": "Where does Mark’s team work that summer? What news do the twins hear in England?",
+          "answer": "Mark’s team works in California. The twins hear that Facebook has reached British universities.",
+          "discussion": "Why might hearing about Facebook in another country change the twins’ minds about what to do?",
+          "model": "They can see that the site is getting bigger. If they wait longer, it may be harder to reach an agreement.",
+          "dialogue": "Viewer: Why are we watching a rowing race?\nPartner: It shows the twins away from Harvard.\nViewer: But they still hear about Facebook.\nPartner: Yes. Now they know students in England are using it."
+        },
+        "C1": {
+          "text": "Expansion changes the significance of decisions that once seemed local to Harvard. Palo Alto becomes the company’s working centre, leaving Eduardo farther from the daily conversation. At Henley, word that Facebook has reached British universities turns a long-running grievance for the twins into an increasingly urgent legal question. Both strands show how growth rearranges the relationships around a business.",
+          "translation": "Расширение меняет значение решений, которые прежде казались внутренним делом Гарварда. Пало-Альто становится рабочим центром компании, и Эдуардо оказывается дальше от повседневных обсуждений. В Хенли новость о том, что Facebook добрался до британских университетов, превращает давнюю претензию близнецов во всё более срочный правовой вопрос. Обе линии показывают, как рост меняет отношения вокруг компании.",
+          "listening": "Trace what the twins learn after the race. What makes their reaction more urgent than their earlier appeal to Harvard?",
+          "answer": "The site now has users abroad, so the potential value of the project is clearer and the conflict no longer stays within Harvard’s social world.",
+          "discussion": "How do the movements to California and Henley help the film show that expansion can redistribute influence?",
+          "model": "California concentrates the daily contact that gives Sean influence and that Eduardo lacks. Henley shows the twins realizing that the opportunity they claim to have lost has grown beyond the setting in which they first recognized it.",
+          "dialogue": "Viewer: The rowing sequence feels removed from the California story.\nPartner: It gives the rivals their own view of the company’s growth.\nViewer: From England they can see how quickly the opportunity has changed.\nPartner: And the next decision they make reflects that change."
+        }
+      }
+    },
+    {
+      "title": "Замороженный счёт и новые инвестиции",
+      "cue": "Эдуардо и Марк спорят по телефону о счёте компании. Следите за новостью об инвестициях и приглашением подписать документы.",
+      "text": "Eduardo freezes the company’s account to force a response from Mark, who sees the decision as a threat to keeping the site running. Sean’s connections help bring in Peter Thiel as an investor, giving the business a new source of funding. Eduardo welcomes the news and signs papers for the restructured company. The friendly tone of the signing obscures how much control the new paperwork could give others over his stake.",
+      "translation": "Эдуардо замораживает счёт компании, чтобы добиться реакции Марка, а тот видит в этом угрозу работе сайта. Связи Шона помогают привлечь инвестора Питера Тиля, и компания получает новый источник финансирования. Эдуардо рад этой новости и подписывает документы о реорганизации компании. Дружелюбная атмосфера при подписании скрывает, насколько сильно эти документы могут повлиять на способность Эдуардо сохранить свою долю.",
+      "listening": "What is Eduardo trying to achieve by freezing the account? What news changes the direction of the phone conversation?",
+      "answer": "He wants Mark to take his concerns seriously. Mark tells him that the company has secured investment from Peter Thiel.",
+      "discussion": "Why can the same bank decision feel justified to Eduardo and alarming to Mark?",
+      "model": "Eduardo uses the account to get attention after feeling shut out. Mark sees a sudden loss of access to money the site needs to operate.",
+      "dialogue": "Viewer: Eduardo still has control of the account.\nPartner: And he uses it to force a response.\nViewer: New funding changes how much leverage that gives him.\nPartner: It also makes the terms of the new deal important.",
+      "phrases": [
+        [
+          "freeze an account",
+          "заморозить счёт",
+          "The bank froze the account until it verified the payment."
+        ],
+        [
+          "secure funding",
+          "привлечь финансирование",
+          "The company secured funding to hire its first engineers."
+        ]
+      ],
+      "variants": {
+        "B1": {
+          "text": "Eduardo is angry that he is far from the work in California. To get Mark’s attention, he stops the team from using the company’s bank account. Mark is furious. The company also gets money from investor Peter Thiel. Eduardo hears the news and is asked to sign new papers. He thinks the company is doing well and signs them.",
+          "translation": "Эдуардо злится, что оказался вдали от работы в Калифорнии. Чтобы привлечь внимание Марка, он закрывает команде доступ к банковскому счёту компании. Марк в ярости. Компания также получает деньги от инвестора Питера Тиля. Эдуардо узнаёт об этом, и его просят подписать новые документы. Он радуется успеху компании и подписывает их.",
+          "listening": "What does Eduardo do with the bank account? Who offers money to the company?",
+          "answer": "Eduardo freezes the account. Peter Thiel offers money to the company.",
+          "discussion": "What would you want to know before signing the new papers?",
+          "model": "I would ask what the new investor gets. I would also ask what will happen to my part of the company.",
+          "dialogue": "Viewer: Why does Eduardo stop the team from spending money?\nPartner: He is angry and wants Mark to listen.\nViewer: Then Mark tells him about an investor.\nPartner: Yes. The company now has a new place to get money."
+        },
+        "C1": {
+          "text": "Eduardo uses his authority over the bank account to compel a conversation he has struggled to get. Mark reads the freeze as an operational threat. As outside investment becomes available through Sean’s connections, Eduardo’s financial leverage weakens. The subsequent signing plays on a divergence between what the participants seem to celebrate and what the new corporate structure will allow.",
+          "translation": "Эдуардо пользуется контролем над банковским счётом, чтобы добиться разговора, которого долго не мог добиться. Марк воспринимает заморозку как угрозу работе компании. Когда благодаря связям Шона появляются внешние инвестиции, финансовое влияние Эдуардо ослабевает. Сцена подписания строится на разнице между тем, что участники, кажется, празднуют, и тем, что позволит новая структура компании.",
+          "listening": "How do Mark and Eduardo characterize the significance of the account freeze? What changes once an investor enters the picture?",
+          "answer": "Eduardo is asserting his role and demanding attention. Mark focuses on the risk to operations. The investor offers capital beyond Eduardo’s control and leads to a set of new company documents.",
+          "discussion": "How does the signing scene dramatize the difference between formal authority and trust among founders?",
+          "model": "The paperwork determines what each person can later do, while the mood encourages Eduardo to proceed as if the old partnership still defines those powers. The two things have drifted apart.",
+          "dialogue": "Viewer: The account freeze seems powerful in the moment.\nPartner: It works as leverage only while the business depends on Eduardo’s funds.\nViewer: Once the investment comes in, the documentation matters more.\nPartner: And Eduardo’s trust leaves him poorly positioned to question it."
+        }
+      }
+    },
+    {
+      "title": "Доля Эдуардо и вечеринка",
+      "cue": "Эдуардо узнаёт о своей доле в офисе Facebook. В этой части фильма вечеринка Шона заканчивается появлением полиции.",
+      "text": "Eduardo arrives at Facebook’s office and learns that his stake has been drastically diluted. New shares have changed what percentage he owns, while the other central shareholders have kept their proportions in the film’s account of the confrontation. Eduardo demands an explanation from Mark and threatens legal action. At a separate party, Sean’s arrest puts his own position at risk.",
+      "translation": "Эдуардо приезжает в офис Facebook и узнаёт, что его долю резко размыли. Выпуск новых акций уменьшил процент компании, которым он владеет, тогда как доли других ключевых акционеров, по версии, показанной в фильме, сохранились. Эдуардо требует объяснений от Марка и грозит судом. На другой вечеринке Шона арестовывают, и его собственное положение оказывается под угрозой.",
+      "listening": "What surprises Eduardo about the new ownership figures? How does he respond to Mark?",
+      "answer": "He learns that his stake is now tiny while the other major holders have not had the same loss. He confronts Mark and threatens to sue.",
+      "discussion": "What details show that Eduardo is confronting a friend as well as a business partner?",
+      "model": "He wants Mark to acknowledge his role in the decision. The anger in the scene comes partly from his expectation that a friend would have told him what was happening.",
+      "dialogue": "Viewer: Can a person still own shares after their stake is diluted?\nPartner: Yes. Their shares can represent a much smaller percentage of the company.\nViewer: So what shocks Eduardo is who was affected.\nPartner: And how late he finds out about it.",
+      "phrases": [
+        [
+          "dilute a stake",
+          "уменьшить процентную долю при выпуске новых акций",
+          "The new share issue diluted her stake in the company."
+        ],
+        [
+          "hold someone responsible",
+          "считать кого-либо ответственным",
+          "The board held the director responsible for the decision."
+        ]
+      ],
+      "variants": {
+        "B1": {
+          "text": "Eduardo learns that his part of the company has become very small. He goes straight to Mark and demands an explanation. The two friends are now ready to fight over what happened. At a separate party, police find drugs and arrest Sean. He calls Mark for help; his future at Facebook is in doubt.",
+          "translation": "Эдуардо узнаёт, что его доля в компании стала очень маленькой. Он сразу идёт к Марку и требует объяснений. Друзья готовы бороться друг с другом из-за случившегося. На другой вечеринке полиция находит наркотики и арестовывает Шона. Он звонит Марку за помощью; его будущее в Facebook под вопросом.",
+          "listening": "What bad news does Eduardo get at the office? Who calls Mark after the party?",
+          "answer": "Eduardo learns that his share of the company is now very small. Sean calls Mark.",
+          "discussion": "What do you think hurts Eduardo most in the office scene?",
+          "model": "I think he feels hurt because his friend knew what was happening. The money is important, but he also feels pushed out.",
+          "dialogue": "Viewer: Why is Eduardo so angry?\nPartner: His part of the business has almost disappeared.\nViewer: He asks Mark to explain it.\nPartner: Yes. He expected his friend to protect his place in the company."
+        },
+        "C1": {
+          "text": "The confrontation turns abstract ownership figures into a personal reckoning. Eduardo realizes that the restructuring has reduced his percentage to a fraction of its previous size, with other central holdings protected in the film’s telling. Sean’s later arrest exposes a different source of vulnerability. Both men helped get Facebook to this point, and each discovers how precarious his place in the company has become.",
+          "translation": "Столкновение превращает абстрактные цифры о собственности в личное выяснение отношений. Эдуардо понимает, что реорганизация оставила ему лишь крошечную часть прежней процентной доли, тогда как другие ключевые пакеты, по версии фильма, были защищены. Последующий арест Шона показывает другой источник уязвимости. Оба помогли Facebook вырасти, и каждый обнаруживает, насколько ненадёжным стало его положение в компании.",
+          "listening": "In the office scene, what distinction makes the change in shareholding especially serious for Eduardo? What does he hold Mark responsible for?",
+          "answer": "The loss falls on Eduardo in a way it does not fall on the other major shareholders. He holds Mark responsible for allowing a structure that effectively pushes him out.",
+          "discussion": "Why does the film give Eduardo’s realization so much space immediately before showing Sean’s vulnerability?",
+          "model": "The scenes let us compare two forms of dependence on Mark. Eduardo expected loyalty from a longtime friend, while Sean’s access depended on his continuing value and credibility.",
+          "dialogue": "Viewer: Eduardo thought the new papers secured his position.\nPartner: The new figures reveal how little that expectation counted.\nViewer: His confrontation is about who had the power to decide.\nPartner: And whether friendship should have constrained how they used it."
+        }
+      }
+    },
+    {
+      "title": "Показания, соглашения и запрос в друзья",
+      "cue": "Последние сцены в комнате с юристами: Мэрилин говорит с Марком, затем он открывает профиль Эрики.",
+      "text": "The depositions have kept two disputes in view: the claims brought by the Winklevoss twins and Divya over the origins of the site, and Eduardo’s claim over his loss of ownership. Marylin urges Mark to consider a settlement. The end titles report that the cases were settled and that Eduardo regained public recognition as a co-founder. Alone, Mark sends Erica a friend request and keeps refreshing her page.",
+      "translation": "На протяжении фильма допросы под присягой показывают два спора: претензии близнецов Уинклвосс и Дивьи об истории создания сайта и претензию Эдуардо об утрате доли. Мэрилин советует Марку рассмотреть мировое соглашение. Финальные титры сообщают, что стороны заключили соглашения, а Эдуардо вновь публично признали сооснователем. Оставшись один, Марк отправляет Эрике запрос в друзья и продолжает обновлять её страницу.",
+      "listening": "What risk does Marylin describe if Mark faces a jury? After that conversation, what two actions does Mark take on Facebook?",
+      "answer": "She suggests that Mark could come across badly to a jury. He sends Erica a friend request and repeatedly refreshes the page.",
+      "discussion": "Why end with a friend request after telling us what happens to the lawsuits?",
+      "model": "A settlement can close a legal dispute. The unanswered request leaves Mark waiting on a personal decision he cannot make himself.",
+      "dialogue": "Viewer: The end titles settle the question of how the cases ended.\nPartner: And the last image leaves Erica’s response open.\nViewer: That brings me back to the bar at the beginning.\nPartner: Yes. This time Mark can only wait for her to act.",
+      "phrases": [
+        [
+          "reach a settlement",
+          "заключить мировое соглашение",
+          "Both sides reached a settlement after months of talks."
+        ],
+        [
+          "leave someone waiting",
+          "заставить кого-либо ждать",
+          "The unanswered message left him waiting all evening."
+        ]
+      ],
+      "variants": {
+        "B1": {
+          "text": "The film has shown people answering lawyers’ questions in two different cases. One case is about the idea for the site. The other is about Eduardo’s share. The lawyer Marylin thinks Mark should settle. After she leaves, Mark sends Erica a friend request and refreshes the page again and again. The end titles tell us how the cases ended.",
+          "translation": "Фильм показывал, как участники отвечают на вопросы юристов по двум разным делам. Одно дело касается идеи сайта, другое — доли Эдуардо. Юрист Мэрилин считает, что Марку стоит пойти на мировое соглашение. После её ухода Марк отправляет Эрике запрос в друзья и снова и снова обновляет страницу. Финальные титры сообщают, чем закончились дела.",
+          "listening": "What does Marylin advise Mark to do? Who receives his friend request?",
+          "answer": "She advises him to settle. He sends the request to Erica.",
+          "discussion": "How does the last scene remind you of the first one?",
+          "model": "Both scenes are about Mark and Erica. At the start they talk face to face. At the end, Mark is alone and waits for her online.",
+          "dialogue": "Viewer: Do we see Erica answer?\nPartner: We see Mark waiting and refreshing the page.\nViewer: So we leave him with a question.\nPartner: Yes. He has sent the request and now has to wait."
+        },
+        "C1": {
+          "text": "The depositions have offered competing accounts of who contributed what and what those contributions entitled them to. The end titles record the settlements and the restoration of Eduardo’s public credit as a co-founder. The final image leaves Mark seeking a response from Erica through a system he built. Clicking refresh turns an immense business success into a very ordinary experience of waiting for someone’s attention.",
+          "translation": "Допросы под присягой дают разные версии того, кто что внёс и на что вправе претендовать за свой вклад. Финальные титры сообщают о мировых соглашениях и о том, что Эдуардо снова публично признан сооснователем. В последнем кадре Марк ищет отклика от Эрики через систему, которую сам создал. Обновляя страницу, он переживает знакомое любому человеку ожидание чужого внимания, несмотря на огромный успех своего бизнеса.",
+          "listening": "What does Marylin suggest a jury might make of Mark as a person? How does the film move from that assessment to a question about Erica’s response?",
+          "answer": "Marylin tells him that personal impressions could influence a jury’s view. The film then shows him alone, sending Erica a request and refreshing the page without knowing how she will respond.",
+          "discussion": "How does the film’s return to Erica change your reading of the opening scene and the disputes that followed?",
+          "model": "The opening shows Mark struggling to pay attention to the person in front of him. The ending shows him entirely focused on whether that person will grant him her attention. Between the two scenes he has gained influence on a huge scale.",
+          "dialogue": "Viewer: The lawyers can put a value on a settlement.\nPartner: Nothing in the final request guarantees a response.\nViewer: The person he addressed at the start still gets to decide.\nPartner: That is what makes the repeated refresh so striking."
+        }
+      }
+    }
+  ]
+}
