@@ -243,6 +243,9 @@ function LibraryText({ resource, initiallyOpen }: { resource: Resource; initiall
 function MaterialContent({ resource, full = false }: { resource: Resource; full?: boolean }) {
   const [open, setOpen] = useState(false);
   const cues = lessonCues(resource.text);
+  if (resource.kind === 'reading' && resource.title === 'Разбор записи · Полная расшифровка') {
+    return <ReadableMaterial text={resource.text} language={resource.language} translation={resource.translation} paragraphTranslation />;
+  }
   if (!cues.length) return <><ReadableMaterial text={resource.text} language={resource.language} translation={resource.translation} dialogue={resource.kind === 'dialogue'} /><VoiceButtons text={resource.text} language={resource.language} /></>;
   const transcript = <LessonTranscript cues={cues} recordingKey={resource.text.match(/^Recording: (lesson-[a-z0-9-]+)$/m)?.[1] ?? resource.topicId ?? resource.id}
     language={resource.language} topicId={resource.topicId} full={full} />;

@@ -412,6 +412,12 @@ button:disabled { opacity: .52; cursor: default; }
 
 .readable-material { line-height: 1.75; }
 .readable-material .source-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.translated-paragraph { margin-block: .8rem 1.25rem; }
+.translated-paragraph > .source-text { margin-bottom: 0; }
+.paragraph-translation { border-inline-start: 2px solid var(--line); padding-inline-start: .75rem; }
+.paragraph-translation summary { cursor: pointer; width: fit-content; min-height: 2.75rem; align-content: center; color: var(--accent, inherit); }
+.paragraph-translation[open] summary { font-weight: 600; }
+.paragraph-translation p { margin-block: 0 .5rem; }
 .dialogue-line { margin-block: .75rem; padding: .8rem 1rem; border-radius: .9rem; background: #f0f4ef; }
 .dialogue-line.voice-1 { background: #e7f1f0; margin-inline-start: clamp(0rem, 4vw, 2rem); }
 .dialogue-line strong { display: block; font-size: .85em; margin-bottom: .1rem; }

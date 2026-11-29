@@ -98,9 +98,9 @@ export interface Study {
 }
 
 export type PracticeItem = Word | Topic | Resource;
-export type Page = 'today' | 'practice' | 'map' | 'materials' | 'schools' | 'resources' | 'progress' | 'account' | 'profile';
+export type Page = 'today' | 'practice' | 'map' | 'materials' | 'schools' | 'screen' | 'resources' | 'progress' | 'account' | 'profile';
 export const pages: Record<Page, string> = {
-  today: 'Сегодня', practice: 'Практика', map: 'Карта тем', materials: 'Материалы', schools: 'Школы и курсы', resources: 'Ресурсы', progress: 'Прогресс', account: 'Мои слова', profile: 'Профиль'
+  today: 'Сегодня', practice: 'Практика', map: 'Карта тем', materials: 'Материалы', schools: 'Школы и курсы', resources: 'Ресурсы', screen: 'Кино и сериалы', progress: 'Прогресс', account: 'Мои слова', profile: 'Профиль'
 };
 
 export const kinds: Record<MaterialKind, { label: string; action: string; prompt: string }> = {

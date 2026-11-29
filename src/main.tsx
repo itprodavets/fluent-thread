@@ -21,10 +21,11 @@ const MapPage = lazy(() => import('./components/Map').then(module => ({ default:
 const Materials = lazy(() => import('./components/Materials').then(module => ({ default: module.Materials })));
 const Schools = lazy(() => import('./components/SchoolDirectory').then(module => ({ default: module.SchoolDirectory })));
 const Resources = lazy(() => import('./components/Resources').then(module => ({ default: module.Resources })));
+const ScreenStudy = lazy(() => import('./components/ScreenStudy').then(module => ({ default: module.ScreenStudy })));
 const Profile = lazy(() => import('./components/Profile').then(module => ({ default: module.Profile })));
 const Account = lazy(() => import('./components/Account').then(module => ({ default: module.Account })));
 
-const screens = { today: Today, practice: Practice, map: MapPage, materials: Materials, schools: Schools, resources: Resources, progress: Progress, account: Account, profile: Profile };
+const screens = { today: Today, practice: Practice, map: MapPage, materials: Materials, schools: Schools, resources: Resources, screen: ScreenStudy, progress: Progress, account: Account, profile: Profile };
 function subscribe(listener: () => void) {
   window.addEventListener('hashchange', listener);
   return () => window.removeEventListener('hashchange', listener);
