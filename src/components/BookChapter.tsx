@@ -1,4 +1,10 @@
-import { lazy } from 'react';
+import { lazy, useMemo, useState } from 'react';
+import { useWorkspace } from '../context';
+import { gatsbyPhraseTopicId, saveBookPhrase } from '../domain/book-phrases';
+import type { BookPhrase } from '../domain/book-phrases';
+import { lessonReviewHash } from '../domain/lesson-review';
+import { selectLanguage } from '../domain/model';
+import { vocabularyPhraseKey } from '../domain/vocabulary-phrase';
 import { bookShelfHref, chapterNumerals, gatsbyBookHref, gatsbyChapterHref, gatsbyFilmHref } from '../domain/book-routes';
 import './book-reading.css';
 
@@ -12,7 +18,7 @@ type Chapter = {
     kind?: 'verse' | 'quote' | 'schedule' | 'heading' | 'list-item';
     cells?: string[];
     parts?: { text: string; italic?: boolean; bold?: boolean }[];
-    notes?: { term: string; meaning: string; explanation: string }[];
+    notes?: BookPhrase[];
   }[];
 };
 
@@ -55,6 +61,24 @@ export function BookChapter({ number }: { number: number }) {
 }
 
 function ChapterReader({ chapter, number }: { chapter: Chapter; number: number }) {
+  const { study, update, notify } = useWorkspace();
+  const [saving, setSaving] = useState('');
+  const savedPhrases = useMemo(() => {
+    const links = new Set(study.topics.find(topic => topic.id === gatsbyPhraseTopicId)?.links);
+    return new Map(study.words.filter(word => word.language === 'en' && links.has(word.id))
+      .map(word => [vocabularyPhraseKey('en', word.title, word.meaning), word.vocabularyLevel]));
+  }, [study.topics, study.words]);
+
+  async function save(phrase: BookPhrase, paragraph: string, level: 'active' | 'passive') {
+    if (saving) return;
+    setSaving(vocabularyPhraseKey('en', phrase.term, phrase.meaning));
+    try {
+      if (await update(current => saveBookPhrase(current, phrase, paragraph, level))) {
+        notify(level === 'active' ? 'Фраза сохранена в активный словарь.' : 'Фраза сохранена в пассивный словарь.');
+      }
+    } finally { setSaving(''); }
+  }
+
   return <div className="book-chapter">
     <a className="book-back" href={gatsbyBookHref}>← Оглавление</a>
     <header className="book-header">
@@ -62,6 +86,11 @@ function ChapterReader({ chapter, number }: { chapter: Chapter; number: number }
       <h2>Глава {chapterNumerals[number - 1]}</h2>
       <div className="book-links">
         <a className="button" href={gatsbyFilmHref}>Разбор экранизации 2013 года →</a>
+        {savedPhrases.size > 0 && <a className="button" href={lessonReviewHash} onClick={async event => {
+          if (study.language === 'en') return;
+          event.preventDefault();
+          if (await update(current => selectLanguage(current, 'en'))) location.hash = lessonReviewHash;
+        }}>Повторить сегодня</a>}
         <a href={chapter.source} target="_blank" rel="noreferrer">Оригинал в Standard Ebooks ↗</a>
       </div>
       {chapter.translation && <p className="sub">{chapter.translation}</p>}
@@ -83,10 +112,22 @@ function ChapterReader({ chapter, number }: { chapter: Chapter; number: number }
           </details>
           {!!paragraph.notes?.length && <details className="book-disclosure">
             <summary>Разбор фраз</summary>
-            <dl>{paragraph.notes.map(note => <div key={note.term}>
-              <dt lang="en">{note.term}</dt>
-              <dd><strong>{note.meaning}</strong><p>{note.explanation}</p></dd>
-            </div>)}</dl>
+            <dl>{paragraph.notes.map(note => {
+              const key = vocabularyPhraseKey('en', note.term, note.meaning);
+              const level = savedPhrases.get(key);
+              return <div key={key}>
+                <dt lang="en">{note.term}</dt>
+                <dd>
+                  <strong>{note.meaning}</strong><p>{note.explanation}</p>
+                  <div className="book-phrase-actions" role="group" aria-label={'Сохранить: ' + note.term}>
+                    <button type="button" aria-pressed={level === 'active'} disabled={!!saving}
+                      onClick={() => void save(note, paragraph.en, 'active')}>В активный</button>
+                    <button type="button" aria-pressed={level === 'passive'} disabled={!!saving}
+                      onClick={() => void save(note, paragraph.en, 'passive')}>В пассивный</button>
+                  </div>
+                </dd>
+              </div>;
+            })}</dl>
           </details>}
         </div>
         {paragraph.breakAfter && <hr className="book-break" />}

@@ -46,3 +46,5 @@
 .book-paragraph[data-style="verse"] :is(.book-prose, .book-disclosure > p) { white-space: pre-line; }
 .book-paragraph[data-style="schedule"] > .book-prose { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; }
 .book-paragraph[data-style="schedule"] > .book-prose span:last-child { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.book-phrase-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.book-phrase-actions button[aria-pressed="true"] { background: #e1efe5; font-weight: 680; }

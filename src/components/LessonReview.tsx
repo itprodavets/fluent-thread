@@ -2,7 +2,7 @@ import { materialRecallContent } from '../domain/material-review';
 import { useEffect, useRef, useState } from 'react';
 import { useWorkspace } from '../context';
 import { assessTeacherPhrase } from '../domain/lesson-practice';
-import { lessonReviewDue, lessonReviewQueue } from '../domain/lesson-review';
+import { lessonReviewQueue, lessonWordReviewDue } from '../domain/lesson-review';
 import type { Topic, Word } from '../domain/model';
 import { stopSpeaking } from '../domain/voice.js';
 import { Heading, VoiceButtons, SourceLink } from './common';
@@ -33,7 +33,7 @@ function ReviewCard({ word, topics, refresh }: { word: Word; topics: Topic[]; re
     const now = Date.now();
     try {
       if (await update(current => {
-        const due = lessonReviewDue(current.results[word.id]);
+        const due = lessonWordReviewDue(current, word.id);
         return due !== undefined && due <= now ? assessTeacherPhrase(current, word, result, now) : current;
       })) refresh(now);
     } finally { setSaving(false); }

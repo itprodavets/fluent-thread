@@ -1,11 +1,17 @@
 import { materialReviewDue, reviewResources } from './material-review.ts';
 import type { PracticeResult, Study, Topic, Word } from './model';
 import { dialogueMistakes } from './dialogue-mistakes.ts';
+import { gatsbyPhraseTopicId } from './book-phrases.ts';
 
 export const lessonReviewHash = '#today/review';
 
-export function lessonReviewDue(result?: PracticeResult) {
-  return materialReviewDue(result);
+export function lessonReviewDue(result?: PracticeResult, enrolled = false) {
+  return materialReviewDue(result) ?? (enrolled ? 0 : undefined);
+}
+
+export function lessonWordReviewDue(study: Study, wordId: string) {
+  return lessonReviewDue(study.results[wordId],
+    study.topics.some(topic => topic.id === gatsbyPhraseTopicId && topic.language === study.language && topic.links.includes(wordId)));
 }
 
 export function lessonReviewQueue(study: Study, now: number) {
@@ -24,7 +30,7 @@ export function lessonReviewQueue(study: Study, now: number) {
   for (const word of study.words) {
     const topics = topicsByWord.get(word.id);
     if (word.language !== study.language || !topics || !word.meaning.trim()) continue;
-    const at = lessonReviewDue(study.results[word.id]);
+    const at = lessonReviewDue(study.results[word.id], topics.some(topic => topic.id === gatsbyPhraseTopicId));
     if (at === undefined || !Number.isFinite(at)) continue;
     if (at <= now) due.push({ word, topics, at });
     else if (nextAt === undefined || at < nextAt) nextAt = at;
