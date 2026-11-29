@@ -42,14 +42,14 @@ export function LessonTranscript({ cues, language, topicId, recordingKey, full =
     </div>}
     <p className="sub">Расшифровка и перевод смысла. Роли указаны там, где их можно определить; автоматическое распознавание иногда смешивает голоса. Сомнительные участки отмечены в пояснениях.</p>
     {error ? <p role="status">Не удалось загрузить расшифровку.</p> : !load ? <p lang={language}>{chapter.label}</p>
-      : !chapterLines ? <p role="status">Загружаем расшифровку…</p> : chapterLines.length ? <ol aria-label={full ? "Полная расшифровка" : "Расшифровка фрагмента"} className={full ? "transcript-lines full-transcript" : "transcript-lines"} ref={pane}>
+      : !chapterLines ? <p role="status">Загружаем расшифровку…</p> : chapterLines.length ? <ol aria-label={full ? "Полная расшифровка" : "Расшифровка фрагмента"} className={full ? "transcript-lines reading-paper full-transcript" : "transcript-lines reading-paper"} ref={pane}>
       {chapterLines.map((line, index) => <li key={line.start + '-' + index}>
         <div className="transcript-line">
           <time className="transcript-time">{recordingTime(line.start)}</time>
           <div className="transcript-text">
             <p lang="en">{line.teacher && <strong className="transcript-speaker">{line.teacher === true ? 'Bruce' : line.teacher}: </strong>}{line.en}</p>
             <div className="transcript-actions">
-              <details><summary>Перевод</summary><p lang="ru">{line.ru}</p></details>
+              <details className="reading-translation"><summary>Перевод</summary><p lang="ru">{line.ru}</p></details>
               <button type="button" onClick={() => open(line)}>В словарь</button>
             </div>
           </div>

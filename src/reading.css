@@ -1,0 +1,147 @@
+:root {
+  --reading-paper: #faf5ea;
+  --reading-paper-line: #e5d7bf;
+  --reading-ink: #32291f;
+  --reading-font: Georgia, "Times New Roman", serif;
+  --reading-translation: #ecf4ee;
+  --reading-translation-line: #9ebca8;
+  --reading-note: #f7eddb;
+  --reading-note-line: #c6a36f;
+  --reading-task: #f2f5f7;
+  --reading-task-line: #d8e1e6;
+  --reading-inset: clamp(12px, 3vw, 24px);
+}
+
+.reading-paper {
+  min-width: 0;
+  padding: var(--reading-inset);
+  border: 1px solid var(--reading-paper-line);
+  border-radius: 14px;
+  background: var(--reading-paper);
+  color: var(--reading-ink);
+}
+
+:is(.book-prose, .film-prose, .readable-passage > .source-text, .translated-paragraph > .source-text) {
+  max-inline-size: 64ch;
+  font: clamp(18px, 2.1vw, 23px)/1.7 var(--reading-font);
+  color: var(--reading-ink);
+  overflow-wrap: anywhere;
+}
+
+.readable-passage { display: grid; gap: 1.15rem; }
+
+.source-reference {
+  max-inline-size: 68ch;
+  font: 1.125rem/1.65 var(--reading-font);
+  overflow-wrap: anywhere;
+}
+
+.source-reference:not(.word-examples .source-reference) {
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: var(--reading-paper);
+  color: var(--reading-ink);
+}
+.readable-material > .sub { margin-block-end: 8px; }
+.readable-passage > :is(.source-text, .translated-paragraph),
+.reading-dialogue > :is(.source-text, .dialogue-line) { margin: 0; }
+
+.reading-translation,
+.readable-passage .paragraph-translation {
+  margin-block-start: 6px;
+  padding-inline: 12px;
+  border-inline-start: 2px solid var(--reading-translation-line);
+  border-radius: 0 8px 8px 0;
+  background: var(--reading-translation);
+  color: #294638;
+}
+
+.readable-passage .paragraph-translation { max-inline-size: 70ch; }
+:is(.reading-translation, .paragraph-translation, .reading-note) p { line-height: 1.6; }
+.readable-passage .paragraph-translation[open] { padding-block-end: 6px; }
+
+.reading-dialogue { display: grid; gap: 10px; }
+.reading-dialogue .source-text,
+.film-dialogue p,
+.transcript-text > p,
+.skill-partner-line { font: 1.125rem/1.55 var(--reading-font); overflow-wrap: anywhere; }
+
+.reading-dialogue .dialogue-line,
+.film-dialogue li,
+.skill-partner-line {
+  min-width: 0;
+  padding: 10px 13px;
+  border: 1px solid var(--reading-paper-line);
+  border-radius: 10px;
+  background: var(--reading-paper);
+  color: var(--reading-ink);
+}
+
+.reading-dialogue .voice-1 {
+  margin-inline-start: clamp(8px, 3vw, 24px);
+  border-color: var(--reading-translation-line);
+  background: var(--reading-translation);
+}
+
+.reading-dialogue .dialogue-line > strong,
+.transcript-speaker { color: #27604a; font-family: system-ui, sans-serif; }
+
+.transcript-lines.reading-paper { padding: 0 10px; }
+.transcript-text .reading-translation { margin-block-start: 0; }
+.transcript-text .reading-translation > summary { padding-block: 4px; }
+
+.reading-task {
+  padding: var(--reading-inset);
+  border: 1px solid var(--reading-task-line);
+  border-radius: 12px;
+  background: var(--reading-task);
+  overflow-wrap: anywhere;
+}
+
+.lesson-grammar-exercise.reading-task { margin-inline-start: 0; }
+.lesson-grammar-exercise.reading-task + .reading-task { margin-block-start: 8px; }
+.film-study .film-reveal.reading-translation { background: var(--reading-translation); border-color: var(--reading-translation-line); }
+
+.reading-note,
+.film-phrases > div,
+.lesson-recall-answer,
+.word-examples > div {
+  padding: 10px 13px;
+  border-inline-start: 2px solid var(--reading-note-line);
+  border-radius: 0 8px 8px 0;
+  background: var(--reading-note);
+  color: var(--reading-ink);
+  overflow-wrap: anywhere;
+}
+
+:is(.book-disclosure, .film-phrases) dt,
+.lesson-recall-answer > p:first-child strong[lang] {
+  font: 700 1.14rem/1.45 var(--reading-font);
+}
+
+.film-phrases dd p,
+.word-examples .source-text,
+.lesson-recall-answer > p[lang] {
+  font: italic 1.05rem/1.6 var(--reading-font);
+  color: #503f2d;
+}
+
+.word-examples > div,
+.phrase-imitation .reference { background: var(--reading-paper); }
+
+.vocabulary-term > :is(button, label) [lang],
+.vocabulary-term > button[lang],
+.recall-word,
+.phrase-imitation .reference h2 {
+  font: 700 clamp(18px, 2vw, 24px)/1.35 var(--reading-font);
+}
+
+.vocabulary-context > p { line-height: 1.65; }
+.vocabulary-term > button { min-height: 44px; }
+.vocabulary-term > small { color: var(--muted); }
+
+@media (max-width: 460px) {
+  .transcript-lines .transcript-line { flex-direction: column; gap: 3px; }
+  .vocabulary-row .vocabulary-term { flex-wrap: wrap; gap: 4px 12px; }
+  .vocabulary-row .vocabulary-term > small { white-space: normal; }
+}

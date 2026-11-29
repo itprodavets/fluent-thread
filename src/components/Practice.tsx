@@ -110,7 +110,7 @@ function PracticeCard({ item, next, mode, options, score }: {
         <p className="kicker">{expected ? 'Ответ и контекст' : resource?.kind === 'exercise' ? 'Ответ для сравнения' : resource ? 'Исходный материал' : 'Пример для сравнения'}</p>
         {word ? <><h2 lang={item.language}>{word.title}</h2><WordExamplesList word={word} glossary={glossary} /></>
           : reference && <SourceText text={reference} language={item.language} glossary={glossary} />}
-        {resource?.translation && <Fold title="Перевод на русский"><p className="source-text" lang="ru">{resource.translation}</p></Fold>}
+        {resource?.translation && <Fold className="reading-translation" title="Перевод на русский"><p className="source-text" lang="ru">{resource.translation}</p></Fold>}
         {resource?.url && <SourceLink url={resource.url} />}
         {!word && !reference && !resource?.url && <p>Можно добавить пример ответа в карточке материала.</p>}
         {materials.slice(0, -1).map(material => <Fold key={material.text} title={material.format}><SourceText text={material.text} language={item.language} glossary={glossary} /></Fold>)}

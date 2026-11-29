@@ -246,7 +246,7 @@ function MaterialContent({ resource, full = false }: { resource: Resource; full?
   if (resource.kind === 'reading' && resource.title === 'Разбор записи · Полная расшифровка') {
     return <ReadableMaterial text={resource.text} language={resource.language} translation={resource.translation} paragraphTranslation />;
   }
-  if (!cues.length) return <><ReadableMaterial text={resource.text} language={resource.language} translation={resource.translation} dialogue={resource.kind === 'dialogue'} /><VoiceButtons text={resource.text} language={resource.language} /></>;
+  if (!cues.length) return <><ReadableMaterial text={resource.text} language={resource.language} translation={resource.translation} dialogue={resource.kind === 'dialogue'} exercise={resource.kind === 'exercise'} /><VoiceButtons text={resource.text} language={resource.language} /></>;
   const transcript = <LessonTranscript cues={cues} recordingKey={resource.text.match(/^Recording: (lesson-[a-z0-9-]+)$/m)?.[1] ?? resource.topicId ?? resource.id}
     language={resource.language} topicId={resource.topicId} full={full} />;
   if (full) return transcript;

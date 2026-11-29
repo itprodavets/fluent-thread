@@ -4,8 +4,8 @@ import { normalize } from '../domain/model';
 import { GlossaryText } from './Glossary';
 import { Fold } from './common';
 
-export function ReadableMaterial({ text, language, translation, dialogue, paragraphTranslation, notes = [] }: {
-  text: string; language: string; translation?: string; dialogue?: boolean; paragraphTranslation?: boolean; notes?: [string, string][];
+export function ReadableMaterial({ text, language, translation, dialogue, paragraphTranslation, exercise, notes = [] }: {
+  text: string; language: string; translation?: string; dialogue?: boolean; paragraphTranslation?: boolean; exercise?: boolean; notes?: [string, string][];
 }) {
   const { active } = useWorkspace();
   const [selection, setSelection] = useState<{ text: string; meaning?: string }>();
@@ -28,7 +28,8 @@ export function ReadableMaterial({ text, language, translation, dialogue, paragr
   }
   return <div className="readable-material">
     <p className="sub">{aligned ? 'Открывай перевод под нужным абзацем.' : 'Нажми на подчёркнутую фразу или выдели текст, чтобы посмотреть перевод из словаря.'}</p>
-    <div onPointerUp={event => translateSelection(event.currentTarget)} onKeyUp={event => translateSelection(event.currentTarget)} onContextMenu={event => translateSelection(event.currentTarget)}>
+    <div className={dialogue ? "reading-dialogue" : exercise ? "reading-task" : "reading-paper readable-passage"}
+      onPointerUp={event => translateSelection(event.currentTarget)} onKeyUp={event => translateSelection(event.currentTarget)} onContextMenu={event => translateSelection(event.currentTarget)}>
       {lines.map((line, i) => {
         const turn = dialogue ? /^([^:\n]{1,45}):\s*(.+)$/s.exec(line) : null;
         if (!turn && !aligned) return <GlossaryText key={i} text={line} language={language} glossary={glossary} />;
@@ -51,6 +52,6 @@ export function ReadableMaterial({ text, language, translation, dialogue, paragr
       <p>{selection.meaning ?? 'Перевода этого фрагмента пока нет в словаре.'}</p>
       <button type="button" onClick={() => setSelection(undefined)}>Закрыть перевод</button>
     </div>}
-    {translation && !aligned && <Fold title="Перевод материала"><p className="source-text" lang="ru">{translation}</p></Fold>}
+    {translation && !aligned && <Fold className="reading-translation" title="Перевод материала"><p className="source-text" lang="ru">{translation}</p></Fold>}
   </div>;
 }

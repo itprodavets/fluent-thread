@@ -115,7 +115,7 @@ export function LessonVocabulary({ topicId }: { topicId: string }) {
 }
 
 function GrammarExercise({ exercise }: { exercise: Resource }) {
-  return <Fold className="lesson-grammar-exercise" title={exercise.title.replace(/^Грамматика ·\s*/, '')}>
+  return <Fold className="lesson-grammar-exercise reading-task" title={exercise.title.replace(/^Грамматика ·\s*/, '')}>
     <p className="source-text" lang={exercise.language}>{exercise.prompt}</p>
     <label>Твой ответ<textarea rows={3} lang={exercise.language} /></label>
     <Fold title="Ответ для самопроверки"><p className="source-text" lang={exercise.language}>{exercise.answer}</p></Fold>
@@ -134,12 +134,12 @@ export function LessonPractice({ resources, topicId, openPhrases }: { resources:
         const cards = teacherPhraseCards(material.text).map(card => ({ ...card, topicId }));
         return <div key={material.id}>
           {!!cards.length && <PhraseRecall cards={cards} language={material.language} />}
-          <Fold title="Читать все фразы с переводом"><p className="source-text">{material.text}</p></Fold>
+          <Fold className="reading-note" title="Читать все фразы с переводом"><p className="source-text">{material.text}</p></Fold>
         </div>;
       })}
     </Fold>}
     {!!grammar.length && <Fold title="Правила и примеры">
-      {grammar.map(material => <div key={material.id}><p className="source-text">{material.text}</p><MaterialReview resource={material} /></div>)}
+      {grammar.map(material => <div className="reading-note" key={material.id}><p className="source-text">{material.text}</p><MaterialReview resource={material} /></div>)}
     </Fold>}
     {!!exercises.length && <Fold title={`Упражнения по грамматике · ${exercises.length}`}>
       {exercises.map(exercise => <GrammarExercise key={exercise.id} exercise={exercise} />)}

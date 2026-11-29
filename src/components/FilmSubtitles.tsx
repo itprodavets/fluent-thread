@@ -75,10 +75,10 @@ export function FilmSubtitles({ film }: { film: FilmGuide }) {
     {!!english.length && <>
       <label>Найти слово или фразу <input type="search" value={search} onChange={event => { setSearch(event.target.value); move(0); }} /></label>
       {cue ? <>
-        <div className="film-cue" key={cue.start + ':' + position}>
+        <div className="film-cue reading-paper" key={cue.start + ':' + position}>
           <p className="film-cue-time"><time>{subtitleTime(cue.start)}</time> · {position + 1} из {cues.length} {query ? 'совпадений' : 'реплик'}</p>
           <p className="film-prose source-text" lang="en">{cue.text}</p>
-          {translation && <details className="film-reveal"><summary>Показать перевод</summary><p className="source-text" lang="ru">{translation}</p></details>}
+          {translation && <details className="film-reveal reading-translation"><summary>Показать перевод</summary><p className="source-text" lang="ru">{translation}</p></details>}
           {russian.length > 0 && !translation && <p className="sub">Русские субтитры без реплики на этом таймкоде.</p>}
         </div>
         <div className="film-pagination" aria-label="Переход между репликами">

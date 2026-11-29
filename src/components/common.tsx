@@ -29,7 +29,7 @@ export function VoiceButtons({ text, language }: { text: string; language: strin
 }
 
 export function SourceText({ text, language, glossary }: { text: string; language: string; glossary?: Glossary }) {
-  return <><GlossaryText text={text} language={language} glossary={glossary} /><VoiceButtons text={text} language={language} /></>;
+  return <><GlossaryText className="source-text source-reference" text={text} language={language} glossary={glossary} /><VoiceButtons text={text} language={language} /></>;
 }
 
 export function SourceLink({ url }: { url: string }) {

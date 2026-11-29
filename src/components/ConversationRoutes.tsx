@@ -1,7 +1,8 @@
 import { starterRoutes } from '../domain/starter-routes';
 import { useState } from 'react';
 import { useWorkspace } from '../context';
-import { Fold, SourceText, copyText } from './common';
+import { Fold, VoiceButtons, copyText } from './common';
+import { ReadableMaterial } from './ReadableMaterial';
 
 import { conversationRoutePrompt, parseConversationRoute } from '../domain/conversation-route';
 import type { ConversationRoute, ConversationStep } from '../domain/conversation-route';
@@ -97,7 +98,7 @@ export function ConversationRoutes() {
       </ol>
       <article className="resource" key={step.id}>
         <h3 lang={route.language}>{step.title}</h3>
-        <Fold title="Открыть диалог" open><SourceText text={step.dialogue} language={route.language} /></Fold>
+        <Fold title="Открыть диалог" open><ReadableMaterial text={step.dialogue} language={route.language} dialogue /><VoiceButtons text={step.dialogue} language={route.language} /></Fold>
         {route.steps.indexOf(step) < route.steps.length - 1 && <button type="button" onClick={() => selectStep(route.steps[route.steps.indexOf(step) + 1].id)}>Следующее событие →</button>}
       </article>
     </>}
