@@ -163,6 +163,7 @@
   .mobile-section-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
   .mobile-section-actions > button { flex: 1 1 auto; }
   .mobile-shortcut-status { margin-bottom: 12px; color: var(--muted); font-size: .875rem; }
+  .mobile-shortcut-transfer { width: 100%; margin-bottom: 14px; }
   .mobile-section-group h3 { margin: 0 0 6px 2px; color: var(--muted); font-size: .8125rem; }
   .mobile-section-group :is(ul, ol) {
     margin: 0;
