@@ -18,21 +18,25 @@ export function ScreenStudy() {
     }
     setBusy(true);
     try {
-      const packet = parseChatPackage(JSON.stringify({
+      const packets = gatsby.chapters.map(chapter => parseChatPackage(JSON.stringify({
         format: 'fluent-thread', version: 1, language: 'en',
         topic: { title: topic, prompt: 'Retell the scene and explain what each person wanted.' },
-        words: gatsby.chapters.flatMap(chapter => chapter.phrases.map(([title, meaning, example]) => ({ title, meaning, example }))),
-        materials: gatsby.chapters.flatMap(chapter => [
+        words: chapter.phrases.map(([title, meaning, example]) => ({ title, meaning, example })),
+        materials: [
           { kind: 'dialogue', title: chapter.title + ' · B2', text: chapter.dialogue },
           { kind: 'exercise', title: chapter.title + ' · Понимание на слух', prompt: chapter.listening, answer: chapter.answer },
           { kind: 'exercise', title: chapter.title + ' · Обсуждение', prompt: chapter.discussion, answer: chapter.model }
-        ])
-      }));
+        ]
+      })));
       let id = '';
       const saved = await update(current => {
-        const result = applyChatPackage(current, packet);
-        id = result.topic.id;
-        return selectLanguage(result.next, 'en');
+        let next = current;
+        for (const packet of packets) {
+          const result = applyChatPackage(next, packet, id || undefined);
+          id = result.topic.id;
+          next = result.next;
+        }
+        return selectLanguage(next, 'en');
       });
       if (saved) location.hash = '#materials/lesson/' + encodeURIComponent(id);
     } catch {
