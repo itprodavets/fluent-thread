@@ -1,0 +1,37 @@
+.book-chapter { display: grid; gap: clamp(16px, 4vw, 30px); max-width: 52rem; min-width: 0; }
+.book-back, .book-links { color: var(--mint); }
+.book-back { justify-self: start; display: inline-flex; align-items: center; min-height: 44px; }
+.book-header { display: grid; gap: 8px; }
+.book-header h1 { font: 600 clamp(32px, 7vw, 58px)/1.08 Georgia, "Times New Roman", serif; letter-spacing: -.035em; }
+.book-header h2 { font-size: clamp(19px, 3vw, 24px); }
+.book-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: 6px; }
+.book-links > a { min-width: 0; overflow-wrap: anywhere; }
+.book-text {
+  display: grid;
+  gap: clamp(16px, 2.75vw, 24px);
+  min-width: 0;
+  padding: clamp(15px, 4vw, 40px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--panel);
+}
+.book-paragraph { display: grid; gap: 5px; min-width: 0; }
+.book-prose { max-width: 66ch; font: clamp(18px, 2.7vw, 23px)/1.66 Georgia, "Times New Roman", serif; }
+.book-paragraph-tools { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 3px 16px; }
+.book-disclosure { min-width: 0; max-width: 100%; }
+.book-disclosure[open] { flex: 1 1 100%; }
+.book-disclosure summary { min-height: 44px; padding: 10px 2px; font-size: .9rem; font-weight: 620; color: var(--mint); }
+.book-disclosure > p, .book-disclosure dl {
+  max-width: 72ch;
+  margin: 0 0 4px;
+  padding: 11px 14px;
+  border-inline-start: 2px solid #a7c6b2;
+  border-radius: 0 8px 8px 0;
+  background: #eff5ef;
+  overflow-wrap: anywhere;
+}
+.book-disclosure dl { display: grid; gap: 14px; }
+.book-disclosure dt { font-weight: 680; }
+.book-disclosure dd { margin-inline-start: 0; }
+.book-disclosure dd p { margin-top: 3px; }
+.book-break { margin: 16px 0 0; border: 0; border-top: 1px solid var(--line); }
