@@ -1,44 +1,59 @@
-import { useState } from 'react';
-import gatsby from '../../materials/en/screen/the-great-gatsby-2013/guide.json';
+import { useEffect, useRef, useState } from 'react';
 import { useWorkspace } from '../context';
-import { applyChatPackage, parseChatPackage } from '../domain/chat-package.js';
+import { materialLessonHref } from '../domain/material-route';
 import { selectLanguage } from '../domain/model';
-import { Heading } from './common';
+import { addFilmPractice, filmDialogueTitle, filmLevels, filmText, filmTopic } from '../domain/screen-study';
+import type { FilmGuide, FilmLevel } from '../domain/screen-study';
+import { FilmSubtitles } from './FilmSubtitles';
+import './screen-study.css';
 
-const topic = 'The Great Gatsby (2013) · английский по сценам';
+const guides = import.meta.glob<FilmGuide>('../../materials/en/screen/*/guide.json', { eager: true, import: 'default' });
+const films = Object.entries(guides).map(([path, guide]) => ({ id: path.split('/').at(-2)!, ...guide }))
+  .sort((a, b) => Number(b.id === 'the-great-gatsby-2013') - Number(a.id === 'the-great-gatsby-2013') || a.title.localeCompare(b.title));
+
+const levelNames: Record<FilmLevel, string> = { B1: 'Основной смысл', B2: 'Детали речи', C1: 'Подтекст и оттенки' };
+const paragraphs = (text: string) => text.trim().split(/\r?\n\s*\r?\n/);
 
 export function ScreenStudy() {
   const { study, update, notify } = useWorkspace();
+  const [film, setFilm] = useState(films[0]);
+  const [level, setLevel] = useState<FilmLevel>('B2');
+  const [mode, setMode] = useState<'scenes' | 'subtitles'>('scenes');
+  const [position, setPosition] = useState(0);
   const [busy, setBusy] = useState(false);
-  const imported = study.topics.find(entry => entry.language === 'en' && entry.title === topic);
+  const sceneHeading = useRef<HTMLHeadingElement>(null);
+  const focusScene = useRef(false);
+  useEffect(() => {
+    if (!focusScene.current) return;
+    focusScene.current = false;
+    sceneHeading.current?.focus();
+  }, [position]);
+
+  function moveScene(index: number) {
+    focusScene.current = true;
+    setPosition(index);
+  }
+  const chapter = film.chapters[position];
+  const version = filmText(chapter, level);
+  const en = paragraphs(version.text);
+  const ru = paragraphs(version.translation);
+  const storedTopic = study.topics.find(entry => entry.language === 'en' && entry.title === filmTopic(film).title);
+  const imported = !!storedTopic && film.chapters.every(entry => study.resources.some(resource => resource.topicId === storedTopic.id
+    && resource.kind === 'dialogue' && resource.title === filmDialogueTitle(entry, level)));
+
   async function openPractice() {
-    if (imported) {
-      if (await update(current => selectLanguage(current, 'en'))) location.hash = '#materials/lesson/' + encodeURIComponent(imported.id);
-      return;
-    }
     setBusy(true);
     try {
-      const packets = gatsby.chapters.map(chapter => parseChatPackage(JSON.stringify({
-        format: 'fluent-thread', version: 1, language: 'en',
-        topic: { title: topic, prompt: 'Retell the scene and explain what each person wanted.' },
-        words: chapter.phrases.map(([title, meaning, example]) => ({ title, meaning, example })),
-        materials: [
-          { kind: 'dialogue', title: chapter.title + ' · B2', text: chapter.dialogue },
-          { kind: 'exercise', title: chapter.title + ' · Понимание на слух', prompt: chapter.listening, answer: chapter.answer },
-          { kind: 'exercise', title: chapter.title + ' · Обсуждение', prompt: chapter.discussion, answer: chapter.model }
-        ]
-      })));
-      let id = '';
+      let href = '';
       const saved = await update(current => {
-        let next = current;
-        for (const packet of packets) {
-          const result = applyChatPackage(next, packet, id || undefined);
-          id = result.topic.id;
-          next = result.next;
-        }
+        const { next, topicId } = addFilmPractice(current, film, level);
+        if (!topicId) return current;
+        const dialogue = next.resources.find(resource => resource.topicId === topicId && resource.kind === 'dialogue'
+          && resource.title === filmDialogueTitle(chapter, level));
+        href = materialLessonHref(topicId, dialogue?.id);
         return selectLanguage(next, 'en');
       });
-      if (saved) location.hash = '#materials/lesson/' + encodeURIComponent(id);
+      if (saved && href) location.hash = href;
     } catch {
       notify('Не удалось сохранить практику. Попробуй ещё раз.');
     } finally {
@@ -46,38 +61,95 @@ export function ScreenStudy() {
     }
   }
 
-  return <>
-    <Heading title="Кино и сериалы" detail="Смотри на английском, проверяй, что понял, и обсуждай сцены своими словами." />
-    <article className="resource">
-      <h2>{gatsby.title} ({gatsby.year})</h2>
-      <p className="sub">Фильм · {gatsby.level} · {gatsby.chapters.length} частей · есть спойлеры</p>
-      <p>{gatsby.description}</p>
-      <p>Найди сцену по ориентиру. Посмотри сначала без субтитров, ответь вслух, затем пересмотри сложный обмен репликами с английскими субтитрами и сверь ответ.</p>
-      <div className="actions">
-        <button type="button" className="primary" onClick={openPractice} disabled={busy}>{imported ? 'Открыть сохранённую практику' : 'Добавить фразы и упражнения для повторения'}</button>
-        <a href={gatsby.book} target="_blank" rel="noreferrer">Роман Фицджеральда ↗</a>
-      </div>
-    </article>
-    <section aria-label="Разбор фильма по сценам">
-      {gatsby.chapters.map((chapter, index) => <details className="resource fold" key={chapter.title}>
-        <summary>{index + 1}. {chapter.title}</summary>
-        <p className="sub">{chapter.cue}</p>
-        <h3>Понимание на слух</h3>
-        <p lang="en">{chapter.listening}</p>
-        <details className="fold"><summary>Сверить ответ</summary><p lang="en">{chapter.answer}</p></details>
-        <details className="fold"><summary>Прочитать пересказ</summary>
-          <p lang="en">{chapter.text}</p>
-          <details className="paragraph-translation"><summary>Показать перевод</summary><p lang="ru">{chapter.translation}</p></details>
-        </details>
-        <h3>Фразы для своей речи</h3>
-        <ul>{chapter.phrases.map(([phrase, translation, example]) => <li key={phrase}>
-          <strong lang="en">{phrase}</strong> — {translation}. <span lang="en">{example}</span>
-        </li>)}</ul>
-        <h3>Обсуждение</h3>
-        <p lang="en">{chapter.discussion}</p>
-        <details className="fold"><summary>Показать пример ответа</summary><p lang="en">{chapter.model}</p></details>
-        <details className="fold"><summary>Авторский учебный диалог</summary><p className="source-text" lang="en">{chapter.dialogue}</p></details>
-      </details>)}
+  return <div className="film-study">
+    <header className="film-heading">
+      <h1>Кино и сериалы</h1>
+      <p>Смотри на английском, проверяй понимание и обсуждай сцены.</p>
+    </header>
+    <section aria-label="Фильмы" className="film-catalog">
+      {films.map(entry => <button type="button" className="film-choice" key={entry.id} aria-pressed={entry.id === film.id}
+        onClick={() => { setFilm(entry); if (entry.id !== film.id) { setPosition(0); setMode('scenes'); } }}>
+        <strong lang="en">{entry.title}</strong>
+        <span>{entry.year} · {entry.chapters.length} сцен</span>
+      </button>)}
     </section>
-  </>;
+    <section className="film-controls" aria-label="Настройки занятия">
+      <div className="film-title">
+        <h2 lang="en">{film.title}</h2>
+        <p>{film.description}</p>
+      </div>
+      <div className="film-switches">
+        <div className="film-switch-group" role="group" aria-label="Режим">
+          <button type="button" aria-pressed={mode === 'scenes'} onClick={() => setMode('scenes')}>По сценам</button>
+          <button type="button" aria-pressed={mode === 'subtitles'} onClick={() => setMode('subtitles')}>По репликам</button>
+        </div>
+        {mode === 'scenes' && <div className="film-level">
+          <div className="film-switch-group" role="group" aria-label="Уровень английского">
+            {filmLevels.map(value => <button type="button" key={value} aria-pressed={value === level} onClick={() => setLevel(value)}>{value}</button>)}
+          </div>
+          <p className="sub">{levelNames[level]}</p>
+        </div>}
+      </div>
+    </section>
+
+    <div hidden={mode !== 'subtitles'}><FilmSubtitles key={film.id} film={film} /></div>
+    {mode === 'scenes' && <div className="film-scene-layout">
+      <aside className="film-outline">
+        <label>Сцена
+          <select value={position} onChange={event => setPosition(Number(event.currentTarget.value))}>
+            {film.chapters.map((entry, index) => <option key={entry.title} value={index}>{index + 1}. {entry.title}</option>)}
+          </select>
+        </label>
+        <p className="sub">В разборе есть спойлеры.</p>
+        {(film.book || film.source) && <a href={film.book ?? film.source} target="_blank" rel="noreferrer">{film.book ? 'Роман Фицджеральда ↗' : 'Страница фильма ↗'}</a>}
+      </aside>
+      <article className="film-reader" aria-labelledby="film-scene-title" key={film.id + ':' + position + ':' + level}>
+        <header className="film-scene-heading">
+          <p className="film-section-meta">Сцена {position + 1} из {film.chapters.length} <span>{level}</span></p>
+          <h2 id="film-scene-title" tabIndex={-1} ref={sceneHeading}>{chapter.title}</h2>
+          <p className="sub">{chapter.cue}</p>
+        </header>
+        <section className="film-reading" aria-label="Текст для чтения">
+          <h3>Пересказ</h3>
+          {en.map((paragraph, index) => <div className="film-paragraph" key={index}>
+            <p className="film-prose" lang="en">{paragraph}</p>
+            {ru.length === en.length && <details className="film-reveal"><summary>Показать перевод</summary><p lang="ru">{ru[index]}</p></details>}
+          </div>)}
+          {ru.length !== en.length && <details className="film-reveal"><summary>Показать перевод</summary>{ru.map((value, index) => <p lang="ru" key={index}>{value}</p>)}</details>}
+        </section>
+        <section aria-label="Понимание на слух" className="film-activity">
+          <h3>Понимание на слух</h3>
+          <p lang="en">{version.listening}</p>
+          <details className="film-reveal"><summary>Сверить ответ</summary><p lang="en">{version.answer}</p></details>
+        </section>
+        <section className="film-activity" aria-label="Полезные фразы">
+          <h3>Полезные фразы</h3>
+          <dl className="film-phrases">{chapter.phrases.map(([phrase, translation, example]) => <div key={phrase}>
+            <dt lang="en">{phrase}</dt>
+            <dd>{translation}<p lang="en">{example}</p></dd>
+          </div>)}</dl>
+        </section>
+        <section className="film-activity" aria-label="Обсуждение">
+          <h3>Обсуждение</h3>
+          <p lang="en">{version.discussion}</p>
+          <details className="film-reveal"><summary>Показать пример ответа</summary><p lang="en">{version.model}</p></details>
+          <details className="film-reveal"><summary>Открыть учебный диалог</summary>
+            <ul className="film-dialogue" lang="en">{version.dialogue.split(/\r?\n/).filter(Boolean).map((line, index) => {
+              const separator = line.indexOf(':');
+              return <li key={index}>{separator > 0 && <strong>{line.slice(0, separator)}</strong>}<p>{line.slice(separator + 1).trim()}</p></li>;
+            })}</ul>
+          </details>
+        </section>
+        <footer className="film-scene-footer">
+          <button type="button" className="primary" disabled={busy} onClick={openPractice}>
+            {imported ? 'Открыть упражнения ' + level : 'Добавить упражнения ' + level + ' в профиль'}
+          </button>
+          <div className="film-pagination" aria-label="Переход между сценами">
+            <button type="button" disabled={position === 0} onClick={() => moveScene(position - 1)}>← Предыдущая</button>
+            <button type="button" disabled={position + 1 >= film.chapters.length} onClick={() => moveScene(position + 1)}>Следующая →</button>
+          </div>
+        </footer>
+      </article>
+    </div>}
+  </div>;
 }

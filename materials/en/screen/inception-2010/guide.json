@@ -1,0 +1,266 @@
+{
+  "id": "inception-2010",
+  "title": "Inception",
+  "year": 2010,
+  "level": "B1–C1",
+  "description": "Восемь эпизодов от первой встречи с Сайто до финального кадра. Разбираем английскую речь, правила общих снов и мотивы героев. Есть спойлеры.",
+  "source": "https://www.warnerbros.com/movies/inception",
+  "chapters": [
+    {
+      "title": "Провал задания и предложение Сайто",
+      "cue": "Кобб на берегу, разговор с пожилым Сайто, затем попытка выкрасть секрет и новая сделка.",
+      "text": "The film first shows Cobb being brought before an elderly man, then jumps to an earlier encounter with a younger Saito. Cobb and his partners enter Saito’s dreams to steal confidential information. Saito catches on, and the job fails. Even so, he hires Cobb for the reverse operation: to plant an idea in someone’s mind. In exchange, he offers to clear the way for Cobb to go home to his children.",
+      "translation": "В начале фильма Кобба приводят к пожилому человеку. Затем действие переносится к более ранней встрече с молодым Сайто. Кобб и его напарники проникают в сны Сайто, чтобы выкрасть конфиденциальные сведения. Сайто догадывается об обмане, и задание проваливается. Тем не менее он нанимает Кобба для противоположной задачи: внедрить идею в чужое сознание. Взамен он обещает помочь Коббу вернуться домой к детям.",
+      "listening": "Listen to the offer after the failed job. What does Saito want Cobb to do, and what does he promise in return?",
+      "answer": "Saito wants Cobb to plant an idea in another person’s mind. He promises to make it possible for Cobb to return home to his children.",
+      "discussion": "What makes Saito’s offer persuasive even though the assignment sounds much harder than the first one?",
+      "model": "Saito knows what Cobb wants most. The chance to see his children gives Cobb a reason to accept a job he would normally turn down.",
+      "phrases": [["catch on", "догадаться, понять, что происходит", "The guest caught on when the same waiter appeared twice."], ["in exchange", "взамен", "She offered her help and asked for nothing in exchange."]],
+      "dialogue": "Viewer: Why does Saito make an offer after the job goes wrong?\nPartner: The attempt shows him what Cobb’s team can do.\nViewer: What can Saito give Cobb in exchange?\nPartner: A chance to go home without being arrested.",
+      "variants": {
+        "B1": {
+          "text": "At the start, Cobb meets an old man. Soon we see Cobb with Saito, who is much younger here. Cobb tries to steal a secret from Saito while they are dreaming. The job goes wrong. Saito then offers Cobb a different job. He wants Cobb to put an idea into someone’s mind and offers to help him see his children again.",
+          "translation": "В начале Кобб встречает пожилого человека. Вскоре мы видим Кобба рядом с Сайто, который здесь гораздо моложе. Кобб пытается украсть секрет Сайто, пока они спят. Задание проваливается. Тогда Сайто предлагает Коббу другую работу. Он хочет, чтобы Кобб внушил кому-то идею, и обещает помочь ему снова увидеть детей.",
+          "listening": "Who offers Cobb a new job? Who does Cobb want to see again?",
+          "answer": "Saito offers him the job. Cobb wants to see his children again.",
+          "discussion": "Why does Cobb want to go home? Answer in two short sentences.",
+          "model": "His children are at home. He wants to be with them again.",
+          "dialogue": "Viewer: Does Cobb finish the first job?\nPartner: No, it goes wrong.\nViewer: Who gives him another chance?\nPartner: Saito does."
+        },
+        "C1": {
+          "text": "The opening encounter with an aged Saito withholds its place in the timeline. The failed extraction that follows establishes the rules by showing Cobb lose control of a deception. Saito then turns a contest of skill into a negotiation. He asks for an idea to be planted so convincingly that the target will claim it as his own, and offers Cobb a way past the legal obstacle keeping him from his family.",
+          "translation": "Во вступительной сцене с постаревшим Сайто фильм пока не даёт понять, где она находится в хронологии. Следующая за ней неудачная попытка извлечения раскрывает правила через ситуацию, в которой Кобб теряет контроль над собственной уловкой. Затем Сайто превращает состязание в мастерстве в переговоры. Он просит внедрить идею так убедительно, чтобы её адресат счёл её своей, и обещает Коббу устранить юридическое препятствие, мешающее ему вернуться к семье.",
+          "listening": "How does Saito’s bargaining position change between the failed extraction and the offer? Identify the source of his leverage.",
+          "answer": "He goes from being the target to setting the terms. His leverage comes from his ability to help Cobb return to the United States and reunite with his children.",
+          "discussion": "What is gained by opening with aged Saito before the audience understands where the encounter belongs?",
+          "model": "The scene gives the audience a reference point it cannot yet interpret. When the film returns to it, viewers have to revise their assumptions about time and identify the source of Saito’s apparent age.",
+          "dialogue": "Viewer: Saito seems to have lost nothing by spotting the deception. What does he gain?\nPartner: He gains a firsthand sense of who might be able to carry out a more ambitious assignment.\nViewer: So why would Cobb take the risk?\nPartner: Saito can offer something an ordinary client cannot."
+        }
+      }
+    },
+    {
+      "title": "Ариадна учится строить сны",
+      "cue": "Майлз знакомит Кобба с Ариадной. Кафе, складывающийся Париж и первые уроки об устройстве сна.",
+      "text": "Miles introduces Cobb to Ariadne, an architecture student. In a shared dream, she discovers that she can reshape a street, while the people inside the dream come from the subconscious. They grow hostile when she changes their surroundings. One figure is especially dangerous: Mal, a projection of Cobb’s late wife. Arthur explains why dreamers carry personal objects called totems. Cobb uses a top that can keep spinning in a dream but eventually falls in the waking world.",
+      "translation": "Майлз знакомит Кобба с Ариадной, студенткой архитектурного факультета. В общем сне она обнаруживает, что может менять облик улицы, а люди вокруг возникают из подсознания. Они становятся враждебными, когда она меняет их окружение. Одна фигура особенно опасна: Мал, проекция покойной жены Кобба. Артур объясняет, зачем участники общих снов носят с собой личные предметы, которые называют тотемами. Кобб пользуется волчком, который во сне может крутиться без остановки, а наяву в конце концов падает.",
+      "listening": "Which parts of the dream can Ariadne design? What does Arthur say a totem helps its owner work out?",
+      "answer": "Ariadne can design the physical setting. A totem helps its owner work out whether they are in a dream.",
+      "discussion": "Why is Ariadne’s first lesson also a warning about working with Cobb?",
+      "model": "She learns what an architect can control and sees the limits of that control. Cobb’s memories can interfere with the design and put his teammates at risk.",
+      "phrases": [["reshape a place", "изменить облик места", "The new tram line reshaped the neighborhood."], ["put someone at risk", "подвергнуть кого-либо риску", "Ignoring the weather forecast put the crew at risk."]],
+      "dialogue": "Viewer: Ariadne can change the street. Can she control everyone on it?\nPartner: The people come from the subconscious, so they react on their own.\nViewer: Does that explain why Mal appears?\nPartner: Yes. Mal’s presence tells Ariadne something about Cobb.",
+      "variants": {
+        "B1": {
+          "text": "Ariadne studies architecture. Cobb takes her into a shared dream in Paris. She can change the buildings, but the people in the dream get angry. A woman called Mal attacks her. Mal was Cobb’s wife, and the woman in the dream comes from his mind. Arthur explains that a small personal object can help Ariadne know when she is dreaming.",
+          "translation": "Ариадна изучает архитектуру. Кобб берёт её в общий сон, в котором они оказываются в Париже. Она может менять здания, но люди во сне начинают злиться. Женщина по имени Мал нападает на неё. Мал была женой Кобба, а женщина во сне возникает в его сознании. Артур объясняет, что небольшой личный предмет помогает Ариадне понять, когда она спит.",
+          "listening": "What is Ariadne learning to build? What does Arthur call the small object?",
+          "answer": "She is learning to build places inside dreams. Arthur calls the small object a totem.",
+          "discussion": "Would you like to change a street in a dream? What would you change?",
+          "model": "I would make the street wider. I would add trees and a place to sit.",
+          "dialogue": "Viewer: Can Ariadne move the buildings?\nPartner: Yes, she can.\nViewer: Why are people looking at her?\nPartner: They see that something has changed."
+        },
+        "C1": {
+          "text": "Ariadne discovers that dream architecture separates control over the setting from control over its inhabitants. The folded Paris street makes the first kind of power visible. The crowd’s hostility exposes the second kind’s limits. Mal is a particularly personal intrusion, and her appearance gives Ariadne reason to question whether Cobb’s past can be kept outside the operation.",
+          "translation": "Ариадна обнаруживает, что в архитектуре сна возможность управлять пространством не даёт власти над его обитателями. Сложившаяся пополам парижская улица показывает, как далеко простирается первая возможность. Враждебность толпы обнаруживает пределы второй. Появление Мал связано с личным прошлым Кобба, и у Ариадны возникает вопрос, удастся ли ему оградить задание от этого прошлого.",
+          "listening": "Listen for the distinction between the architect’s contribution and the role of the subconscious. Which part of the lesson foreshadows trouble for the team?",
+          "answer": "The architect shapes the space. The subconscious fills it with projections that can react independently. Mal’s attack foreshadows the danger Cobb’s own projections will pose.",
+          "discussion": "How does the Paris scene turn an explanation of the rules into a test of Ariadne’s judgment?",
+          "model": "Ariadne tests what she can change, then has to interpret the reactions her changes provoke. Recognizing the source of the threat is as important to the assignment as designing a convincing space.",
+          "dialogue": "Viewer: The folded street makes Ariadne look all-powerful for a moment.\nPartner: The crowd quickly qualifies that impression.\nViewer: And Mal raises a different kind of problem.\nPartner: Her presence suggests that the mission depends on what Cobb can keep from surfacing."
+        }
+      }
+    },
+    {
+      "title": "План для Роберта Фишера",
+      "cue": "Сбор команды, разговор о компании Фишеров, подготовка трёх уровней и посадка в самолёт.",
+      "text": "Saito wants Robert Fischer to break up the business he is about to inherit. The team builds a story around Robert’s strained relationship with his father. Eames can take on another person’s appearance inside a dream, and Yusuf prepares the strong sedative needed to hold three dream levels together. Time stretches at each level, so the team plans a series of kicks, sudden jolts timed to bring the sleepers back up. They begin on Fischer’s flight to Los Angeles.",
+      "translation": "Сайто хочет, чтобы Роберт Фишер разделил компанию, которая вот-вот достанется ему по наследству. Команда выстраивает историю вокруг непростых отношений Роберта с отцом. Имс умеет принимать во сне чужой облик, а Юсуф готовит сильное снотворное для трёх вложенных уровней сна. На каждом уровне время растягивается, поэтому команда планирует серию «выбросов» — резких толчков, которые должны в нужный момент поднять спящих на уровень выше. Операция начинается на рейсе Фишера в Лос-Анджелес.",
+      "listening": "What decision must Fischer reach? Listen for why the team designs an emotional story to lead him there.",
+      "answer": "Fischer must decide to break up his father’s company. The team wants that decision to feel personal, so they connect it to the approval Fischer has always wanted from his father.",
+      "discussion": "Explain why the team needs Fischer to think the idea is his. Use a reason and a consequence.",
+      "model": "If Fischer feels that someone is pressuring him, he may resist. If he connects the decision to his own feelings about his father, he is more likely to act on it.",
+      "phrases": [["take on someone’s appearance", "принять чей-либо облик", "In the story, a spirit takes on the appearance of a friend."], ["act on an idea", "воплотить идею в жизнь", "She wrote down the idea and acted on it the following morning."]],
+      "dialogue": "Viewer: Why are they studying Fischer’s relationship with his father?\nPartner: It gives him a personal reason to make the decision they want.\nViewer: Who helps make the story believable inside the dream?\nPartner: Eames can appear as someone Fischer already knows.",
+      "variants": {
+        "B1": {
+          "text": "Robert Fischer will soon own his father’s company. Saito wants him to split it into smaller businesses. Cobb’s team wants Robert to feel that the choice is his. They make a plan for three dreams, one inside another. Yusuf makes the medicine that helps them stay asleep. The team starts the job on the same plane as Robert.",
+          "translation": "Скоро Роберт Фишер станет владельцем компании отца. Сайто хочет, чтобы он разделил её на несколько небольших компаний. Команда Кобба хочет, чтобы Роберт считал это своим решением. Они планируют три сна, каждый внутри предыдущего. Юсуф готовит средство, которое помогает им оставаться во сне. Команда начинает задание в самолёте, где летит Роберт.",
+          "listening": "Whose company is it at first? How many dream levels does the team plan?",
+          "answer": "It is Robert’s father’s company. The team plans three levels.",
+          "discussion": "Why do they need Robert on the same plane?",
+          "model": "They need to enter his dreams while he is asleep. The long flight gives them time for the job.",
+          "dialogue": "Viewer: Does Robert know what the team wants?\nPartner: No. They want him to make the choice himself.\nViewer: Where do they start?\nPartner: On the plane."
+        },
+        "C1": {
+          "text": "The team translates a corporate objective into a family story. Breaking up the company would serve Saito’s interests, but for Fischer it must feel like a step out of his father’s shadow. The technical plan has a different constraint: the stronger sedation enables nested dreams, and the increasing time difference between levels makes a coordinated exit essential.",
+          "translation": "Команда превращает корпоративную цель в семейную историю. Раздел компании выгоден Сайто, а для Фишера должен стать способом выйти из тени отца. У технической стороны плана свои ограничения: более сильное снотворное позволяет погружаться в сны внутри снов, а разница в ходе времени между уровнями требует согласованного выхода.",
+          "listening": "Which proposal concerns Fischer’s motive, and which concerns the logistics of leaving the dreams? Summarize each in a sentence.",
+          "answer": "The psychological proposal is to make independence from his father feel emotionally meaningful to Fischer. The logistical proposal is to stabilize three levels with sedation and time the kicks across them.",
+          "discussion": "What assumptions about Fischer does the plan rely on? Distinguish what the team knows from what it predicts.",
+          "model": "The team has evidence of a strained relationship. It has to predict that Fischer will interpret a sign of his father’s approval as permission to choose an independent future.",
+          "dialogue": "Viewer: Saito talks about market power. Would that argument persuade Fischer?\nPartner: The team assumes a private motive will have more force for him.\nViewer: What turns that assumption into a plan?\nPartner: They design a story in which independence fulfils a wish Fischer already has."
+        }
+      }
+    },
+    {
+      "title": "Дождливый город и ловушка лимба",
+      "cue": "Первый уровень сна, нападение на команду, ранение Сайто и погоня за фургоном.",
+      "text": "On the first level, the team takes Fischer in a rain-soaked city. Armed projections from his trained subconscious fight back, and Saito is badly wounded. Cobb explains that under this much sedation, dying can send them into limbo, an unstructured dream space where they could lose track of reality. Yusuf stays awake within the first dream to drive the van while the others go down to the next level.",
+      "translation": "На первом уровне команда захватывает Фишера в залитом дождём городе. Вооружённые проекции его натренированного подсознания дают отпор, и Сайто получает тяжёлое ранение. Кобб объясняет, что под таким сильным снотворным смерть может отправить их в лимб — лишённое заданной структуры пространство сна, где можно потерять связь с реальностью. Юсуф остаётся в сознании на первом уровне и ведёт фургон, пока остальные спускаются на следующий.",
+      "listening": "How did the team underestimate Fischer? Why can they no longer use death in the dream as a way to wake up?",
+      "answer": "They did not know Fischer had been trained to defend his mind. The sedative is so strong that dying can send a sleeper into limbo instead of waking them.",
+      "discussion": "How would you explain the team’s situation to someone who missed the discussion in the warehouse?",
+      "model": "Fischer’s defenses surprised the team, and Saito is seriously hurt. They have to keep going because the strong sedative makes dying in the dream a route into limbo.",
+      "phrases": [["fight back", "дать отпор", "The losing team fought back in the second half."], ["lose track of time", "потерять счёт времени", "We lost track of time while we were talking."]],
+      "dialogue": "Viewer: Why are there armed people everywhere?\nPartner: Fischer’s subconscious has been trained to fight back.\nViewer: Can the team simply wake up after the attack?\nPartner: The sedative makes that much harder than they thought.",
+      "variants": {
+        "B1": {
+          "text": "The first dream takes place in a city in heavy rain. The team thinks it can take Fischer easily, but people from his dream attack. Saito is shot. If he dies here, he may go to a deeper place called limbo. Yusuf drives a van while the others fall asleep inside it.",
+          "translation": "Первый сон происходит в городе под сильным дождём. Команда думает, что легко захватит Фишера, но люди из его сна нападают. Сайто получает огнестрельное ранение. Если он умрёт здесь, то может попасть глубже, в место под названием лимб. Юсуф ведёт фургон, а остальные засыпают внутри.",
+          "listening": "Who gets hurt? Who drives the van?",
+          "answer": "Saito gets hurt. Yusuf drives the van.",
+          "discussion": "Why is the first dream more dangerous than the team expected?",
+          "model": "The people in the dream attack them. Saito gets hurt, and the team cannot wake up easily.",
+          "dialogue": "Viewer: Is Saito all right?\nPartner: No, he is badly hurt.\nViewer: Who stays in the first dream with the van?\nPartner: Yusuf stays to drive."
+        },
+        "C1": {
+          "text": "The ambush exposes two blind spots in the plan. Fischer’s subconscious has been trained to repel intruders, and most of the team have just discovered that the sedative changes the consequence of dying. Saito’s wound makes the second risk immediate. From this point, the crew must improvise an exit while still attempting to finish the assignment.",
+          "translation": "Засада выявляет два просчёта. Подсознание Фишера обучено отражать вторжения, а большинство участников команды только теперь узнают, что снотворное меняет последствия смерти во сне. Ранение Сайто делает вторую угрозу непосредственной. Теперь группе приходится на ходу искать способ выбраться и при этом пытаться выполнить задание.",
+          "listening": "Separate the information the team lacked about Fischer from the information Cobb and Yusuf had about the sedative. Why does the distinction matter?",
+          "answer": "Fischer’s defensive training comes as a surprise. Cobb and Yusuf already knew the sedation made death a route into limbo. The distinction matters because part of the danger was foreseeable and could have been disclosed.",
+          "discussion": "How does the warehouse conversation change your assessment of Cobb as a leader? Support your answer with a specific omission.",
+          "model": "His determination is understandable, but the team agreed to the job without knowing a condition that could trap them in limbo. Withholding that information undermines their ability to make an informed choice.",
+          "dialogue": "Viewer: Were the defenses and the limbo risk equally unexpected?\nPartner: From the crew’s perspective they both come as shocks. Cobb and Yusuf knew about the second.\nViewer: Does surviving the attack resolve either problem?\nPartner: Saito’s wound means the risk of limbo is still present."
+        }
+      }
+    },
+    {
+      "title": "Отель и подмена союзника",
+      "cue": "Второй уровень, Кобб объясняет Фишеру, что тот спит, а Артур готовит выход из отеля.",
+      "text": "Inside the hotel dream, Cobb tells Fischer that he is asleep and presents himself as part of Fischer’s own dream security. Fischer begins to suspect Browning, his godfather and adviser, and agrees to go deeper with the team. Arthur remains in the hotel to organize the kick. As the van falls on the level above, the hotel loses gravity and Arthur has to find another way to jolt the sleepers.",
+      "translation": "Во сне в отеле Кобб говорит Фишеру, что тот спит, и выдаёт себя за сотрудника службы безопасности его собственного подсознания. Фишер начинает подозревать своего крёстного и советника Браунинга и соглашается спуститься глубже вместе с командой. Артур остаётся в отеле, чтобы организовать «выброс». Когда фургон на уровне выше падает, в отеле пропадает гравитация, и Артуру приходится искать другой способ создать толчок.",
+      "listening": "Which part of Cobb’s explanation is true? What false impression does he give Fischer about his own role?",
+      "answer": "It is true that Fischer is dreaming. Cobb falsely presents himself as a part of Fischer’s defenses and gains his trust.",
+      "discussion": "Why is admitting that Fischer is dreaming an effective part of the deception?",
+      "model": "Fischer can recognize that the place is a dream. Once Cobb tells him something he can confirm, it is easier for Fischer to believe Cobb’s account of who is protecting him.",
+      "phrases": [["gain someone’s trust", "завоевать чьё-либо доверие", "The translator gained the witness’s trust by listening carefully."], ["go along with a plan", "согласиться на план", "He went along with the plan after reading the details."]],
+      "dialogue": "Viewer: Why would Cobb tell Fischer that he’s dreaming?\nPartner: Fischer can see enough to believe that part.\nViewer: How does Cobb use it to gain his trust?\nPartner: He makes Fischer think they are on the same side.",
+      "variants": {
+        "B1": {
+          "text": "The second dream takes place in a hotel. Cobb tells Fischer that they are in a dream. He says he is there to protect Fischer, so Fischer agrees to go with him. Arthur stays at the hotel. When the van starts to fall in the first dream, the sleepers in the hotel begin to float.",
+          "translation": "Второй сон происходит в отеле. Кобб говорит Фишеру, что они во сне. Он уверяет Фишера, что защищает его, и тот соглашается пойти с ним. Артур остаётся в отеле. Когда фургон в первом сне начинает падать, спящие в отеле начинают парить в воздухе.",
+          "listening": "What does Cobb tell Fischer about the hotel? Who stays there when the others go deeper?",
+          "answer": "Cobb says the hotel is part of a dream. Arthur stays there.",
+          "discussion": "Why does Fischer go with Cobb?",
+          "model": "He thinks Cobb is there to help him. He follows him because he feels safer that way.",
+          "dialogue": "Viewer: Is this a real hotel?\nPartner: The hotel is part of the second dream.\nViewer: Who has to help the sleepers there?\nPartner: Arthur does."
+        },
+        "C1": {
+          "text": "Cobb uses a selective disclosure to gain Fischer’s cooperation. He confirms that Fischer is dreaming, then offers a false account of who is protecting him and who can be trusted. The hotel sequence also makes the levels physically interdependent: the van’s fall removes ordinary gravity one level below, forcing Arthur to adapt the wake-up plan.",
+          "translation": "Кобб добивается сотрудничества Фишера, открывая лишь часть правды. Он подтверждает, что Фишер спит, а затем вводит его в заблуждение насчёт того, кто его защищает и кому можно доверять. В отеле также становится видна физическая связь между уровнями: падение фургона убирает привычную гравитацию на уровень ниже и вынуждает Артура изменить план пробуждения.",
+          "listening": "What does Fischer believe he is investigating by going deeper? Compare that aim with the one the team is actually pursuing.",
+          "answer": "Fischer believes he is trying to uncover Browning’s motives. The team uses that belief to lead Fischer deeper into a scenario built to change his own thinking.",
+          "discussion": "How does the sequence make voluntary cooperation possible in a setting controlled by someone else?",
+          "model": "Fischer still makes choices, but he makes them from premises Cobb has supplied. The appearance of cooperation gives the manipulation more force because Fischer feels he is gathering his own evidence.",
+          "dialogue": "Viewer: Cobb tells the truth about the dream. Why call it deception?\nPartner: He uses the truth to lend credibility to a false account of his role.\nViewer: How does that change Fischer’s behavior?\nPartner: Fischer now follows a plan he thinks will answer his own questions."
+        }
+      }
+    },
+    {
+      "title": "Снежная крепость и срыв плана",
+      "cue": "Третий уровень, попытка открыть хранилище, нападение Мал на Фишера и решение Ариадны.",
+      "text": "The third level is a snow-covered fortress. Fischer is meant to reach a vault and discover a message that gives him a new interpretation of his father’s wishes. Before he gets inside, Cobb’s projection of Mal shoots him. Ariadne proposes going into limbo to bring Fischer back. The mission now depends on the people left at each level keeping the route back open.",
+      "translation": "На третьем уровне команда оказывается в заснеженной крепости. Фишер должен добраться до хранилища и найти послание, которое изменит его представление о желаниях отца. Прежде чем Фишер успевает войти, проекция Мал, созданная подсознанием Кобба, стреляет в него. Ариадна предлагает спуститься в лимб и вернуть Фишера. Теперь успех зависит от того, смогут ли оставшиеся на каждом уровне участники сохранить путь назад.",
+      "listening": "Who stops Fischer before he reaches the vault? What does Ariadne propose when the original plan fails?",
+      "answer": "Cobb’s projection of Mal shoots Fischer. Ariadne proposes entering limbo with Cobb to recover him.",
+      "discussion": "Why is the shooting a turning point for both the assignment and Cobb’s relationship with Ariadne?",
+      "model": "The shooting makes it clear that Cobb can no longer handle Mal alone. Ariadne has to intervene if they are going to save Fischer and finish the job.",
+      "phrases": [["keep a route open", "сохранять возможность пройти или вернуться", "The rescue crew kept a route open through the snow."], ["intervene in time", "успеть вмешаться", "The referee intervened in time to calm both players down."]],
+      "dialogue": "Viewer: Did Fischer get to see what was inside the vault?\nPartner: Mal shoots him before he can reach it.\nViewer: What can Ariadne do now?\nPartner: She suggests following him into limbo and bringing him back.",
+      "variants": {
+        "B1": {
+          "text": "The third dream is in the mountains. Fischer needs to enter a room with a locked door. Before he gets there, Mal shoots him. Ariadne and Cobb go deeper to find him. Eames stays in the snowy dream to help bring Fischer back.",
+          "translation": "Третий сон происходит в горах. Фишеру нужно войти в комнату с запертой дверью. Прежде чем он добирается туда, Мал стреляет в него. Ариадна и Кобб спускаются глубже, чтобы его найти. Имс остаётся на уровне с заснеженными горами, чтобы помочь вернуть Фишера.",
+          "listening": "Where is the third dream? Who goes deeper with Cobb?",
+          "answer": "It is in the snowy mountains. Ariadne goes deeper with Cobb.",
+          "discussion": "Tell a friend what goes wrong in the mountains. Use before and after.",
+          "model": "Mal shoots Fischer before he enters the locked room. After that, Ariadne and Cobb go to look for him.",
+          "dialogue": "Viewer: Where does Fischer need to go?\nPartner: Into the locked room.\nViewer: Does he get there in time?\nPartner: No. Mal gets there first."
+        },
+        "C1": {
+          "text": "The fortress gives the plan a clear physical objective, but the decisive obstacle comes from Cobb’s subconscious. Mal’s intervention makes Fischer’s task and Cobb’s unresolved past impossible to disentangle. Ariadne’s proposal to pursue Fischer into limbo adds a recovery attempt to a sequence already governed by tightly timed kicks.",
+          "translation": "Крепость задаёт плану конкретную цель, но решающее препятствие возникает в подсознании Кобба. После вмешательства Мал задание Фишера и незавершённая история Кобба оказываются неразрывно связаны. Предложение Ариадны отправиться за Фишером в лимб добавляет спасательную операцию к последовательности событий, в которой «выбросы» и без того рассчитаны по времени.",
+          "listening": "What outcome does Cobb initially seem prepared to accept after Fischer is shot? What alternative does Ariadne identify?",
+          "answer": "Cobb treats the mission as effectively lost. Ariadne identifies a possibility he has set aside: find Fischer in limbo and bring him back in time to reach the vault.",
+          "discussion": "How does Ariadne’s response here develop the role she first played while training in Paris?",
+          "model": "In Paris, she tests Cobb’s rules and notices their limits. At the fortress, she applies the same questioning attitude to a crisis and sees an option Cobb can no longer see clearly.",
+          "dialogue": "Viewer: What makes Ariadne’s proposal a gamble?\nPartner: Rescuing Fischer would still leave them with a narrow window to get out.\nViewer: And what makes the gamble worthwhile to her?\nPartner: The apparent failure is reversible while Fischer can still be reached."
+        }
+      }
+    },
+    {
+      "title": "Лимб и признание Кобба",
+      "cue": "Город, построенный Коббом и Мал, разговор об их прошлом и возвращение Фишера к хранилищу.",
+      "text": "In limbo, Cobb and Ariadne enter the city that Cobb and Mal built long ago. Cobb admits he planted the idea that Mal’s world was unreal so she would agree to leave limbo. The belief stayed with her after they woke, and she later died by suicide because she expected to wake up again. Cobb finally lets go of his projection of Mal. Ariadne gets Fischer back to the fortress, where an encounter with a dream version of his father gives him the sense that he can choose his own path.",
+      "translation": "В лимбе Кобб и Ариадна попадают в город, который Кобб и Мал когда-то построили. Кобб признаётся, что внушил Мал мысль о нереальности её мира, чтобы она согласилась покинуть лимб. Убеждение сохранилось и после их пробуждения. Позже Мал покончила с собой, полагая, что снова проснётся. Кобб наконец отпускает свою проекцию Мал. Ариадна возвращает Фишера в крепость, где встреча с образом отца во сне помогает ему поверить, что он может выбрать свой путь.",
+      "listening": "Why did Cobb first plant the idea in Mal’s mind? What does Fischer come to believe about his own future after opening the vault?",
+      "answer": "Cobb wanted Mal to leave limbo with him, but the idea survived their return. Fischer comes to believe his father wanted him to become his own person.",
+      "discussion": "Compare the effects of the idea planted in Mal with the idea planted in Fischer. What is similar about how each person experiences it?",
+      "model": "Both people experience the ideas as their own. Mal’s certainty lasts beyond the dream with tragic consequences. Fischer’s interpretation of his father’s wishes gives him a reason to change his future.",
+      "phrases": [["live up to someone’s expectations", "оправдать чьи-либо ожидания", "He was always trying to live up to his mentor’s expectations."], ["let go of a memory", "отпустить воспоминание", "She could cherish the friendship and still let go of the memory of their last argument."]],
+      "dialogue": "Viewer: Why does Cobb blame himself for what happened to Mal?\nPartner: He put an idea in her mind to get her out of limbo, and it stayed with her.\nViewer: Does Fischer also believe something the team designed for him?\nPartner: Yes. The vault gives him a reason to see his father’s wishes differently.",
+      "variants": {
+        "B1": {
+          "text": "Cobb and Ariadne find a city in limbo. Cobb once lived there with Mal. He made her believe that the city was a dream so that they could leave. When she woke up, she still believed the world around her was a dream. Ariadne helps Fischer return to the fortress. There, Fischer sees his father in the dream and feels ready to make his own choices.",
+          "translation": "Кобб и Ариадна находят в лимбе город. Когда-то Кобб жил там с Мал. Он убедил её, что город был сном, чтобы они могли уйти. Проснувшись, она продолжала считать мир вокруг себя сном. Ариадна помогает Фишеру вернуться в крепость. Там Фишер видит отца во сне и чувствует, что готов принимать собственные решения.",
+          "listening": "Who built the city with Cobb? Who does Fischer see inside the vault?",
+          "answer": "Cobb built the city with Mal. Fischer sees his father inside the vault in the dream.",
+          "discussion": "Why does Cobb feel sad when he sees Mal in the city?",
+          "model": "He misses his wife. He also feels bad about what happened after they left the city.",
+          "dialogue": "Viewer: Did Cobb live in this city before?\nPartner: Yes. He lived there with Mal.\nViewer: Does Fischer stay there?\nPartner: Ariadne helps him get back to the fortress."
+        },
+        "C1": {
+          "text": "Cobb’s confession pairs an earlier act of inception with the one the team is attempting now. His intervention in limbo originally had a practical aim, but the resulting conviction persisted after Mal woke and ultimately contributed to her death. In the vault, Fischer likewise arrives at a conviction from an experience arranged by others. He interprets the scene and the childhood keepsake as signs that his father wanted him to lead an independent life.",
+          "translation": "Признание Кобба связывает прежнее внедрение идеи с тем, которое команда пытается осуществить сейчас. Вмешательство в лимбе изначально преследовало практическую цель, но внушённая уверенность сохранилась после пробуждения Мал и стала одной из причин её гибели. В хранилище Фишер тоже приходит к убеждению благодаря тому, что для него устроили другие. Встречу и памятную вещь из детства он воспринимает как знаки того, что отец хотел для него самостоятельной жизни.",
+          "listening": "Distinguish what Cobb admits doing to Mal from what he accepts about the figure he is speaking to in limbo. Why are both admissions important?",
+          "answer": "Cobb admits planting the doubt that persisted after Mal woke. He then accepts that his projection cannot capture who Mal was. The first admission faces his responsibility, and the second allows him to leave the projection behind.",
+          "discussion": "How does Fischer’s emotional experience complicate a simple judgment of the operation?",
+          "model": "Fischer’s relief feels real to him, and the team exploits that possibility to get a corporate result. The sequence leaves room to acknowledge his relief while questioning who decided what should bring it about.",
+          "dialogue": "Viewer: Who supplies the meaning of the object Fischer finds?\nPartner: The team arranges for him to find it, but Fischer draws on his own history to give it meaning.\nViewer: Does that make the change authentic?\nPartner: His response is genuine, even though the circumstances were engineered."
+        }
+      }
+    },
+    {
+      "title": "Возвращение домой и последний кадр",
+      "cue": "Выход с уровней сна, повтор сцены с постаревшим Сайто, самолёт, дом Кобба и волчок.",
+      "text": "The fortress blast, the elevator jolt and the van hitting the water form a chain of kicks that brings most of the team back through the dream levels. Cobb stays behind to find Saito, who has aged in limbo, and reminds him of their agreement. On the plane, Saito wakes and makes a call, and Cobb is allowed through immigration. At home, Cobb spins his top but walks away to greet his children. The top wobbles, and the film cuts away before we see whether it falls.",
+      "translation": "Взрыв в крепости, толчок лифта и удар фургона о воду образуют цепочку «выбросов», благодаря которой большинство участников возвращается через уровни сна. Кобб остаётся, чтобы найти Сайто, постаревшего в лимбе, и напоминает ему об их договорённости. В самолёте Сайто просыпается и делает звонок, после которого Кобб проходит паспортный контроль. Дома Кобб запускает волчок, но уходит к детям. Волчок начинает покачиваться, и фильм обрывается до того, как мы успеваем увидеть, упал ли он.",
+      "listening": "Listen to Cobb’s conversation with Saito. What does Cobb help him remember? In the final scene, what do we see the top do before the cut?",
+      "answer": "Cobb helps Saito remember their agreement and that the place where they are meeting is a dream. The top is still spinning when the film cuts, though it has begun to wobble.",
+      "discussion": "How would the ending change if the film showed the top stopping? Use one detail from the final scene to support your interpretation.",
+      "model": "A clear stop would make the question about the dream easier to settle. The actual cut keeps that question open and makes Cobb’s decision to turn toward the children stand out.",
+      "phrases": [["hold up your end of the deal", "выполнить свою часть сделки", "I’ve paid the deposit. Now it’s your turn to hold up your end of the deal."], ["leave a question open", "оставить вопрос открытым", "The last chapter leaves the question of the witness’s motive open."]],
+      "dialogue": "Viewer: Did you see the top fall?\nPartner: I saw it wobble. The shot ends a moment later.\nViewer: Did Cobb wait for an answer?\nPartner: He walked over to his children while it was still spinning.",
+      "variants": {
+        "B1": {
+          "text": "Cobb finds Saito in limbo. Saito looks very old there. They wake up on the plane, and Saito makes a phone call. Cobb goes home and sees his children. He starts his top spinning and walks over to them. In the real world, the top should fall. We see it shake, but the film ends while it is still spinning.",
+          "translation": "Кобб находит Сайто в лимбе. Там Сайто выглядит очень старым. Они просыпаются в самолёте, и Сайто кому-то звонит. Кобб возвращается домой и видит детей. Он запускает волчок и подходит к ним. В реальном мире волчок должен упасть. Мы видим, как он покачивается, но фильм заканчивается, пока он ещё крутится.",
+          "listening": "Who makes a phone call on the plane? Who does Cobb see at home?",
+          "answer": "Saito makes the call. Cobb sees his children at home.",
+          "discussion": "Do you think Cobb is awake at the end? Use I think or I’m not sure and give a reason.",
+          "model": "I think he is awake because the top starts to shake. I’m not sure because the film ends before it falls.",
+          "dialogue": "Viewer: Is the top still moving?\nPartner: Yes, it is.\nViewer: Where does Cobb go?\nPartner: He goes to his children."
+        },
+        "C1": {
+          "text": "The return to aged Saito places the opening scene at the far end of Cobb’s search. Their recognition of one another leads back to the plane and Saito’s call. At home, the film stages one last test, then divides Cobb’s attention from the viewer’s. He leaves the top spinning to join his children, while the camera stays with the object long enough to register a wobble and cuts before it resolves the question.",
+          "translation": "Возвращение к постаревшему Сайто показывает, что вступительная сцена происходила в самом конце поисков Кобба. Герои узнают друг друга, после чего действие возвращается в самолёт, где Сайто делает звонок. Дома фильм даёт последнюю возможность проверить реальность, а затем внимание Кобба и зрителя расходится. Кобб оставляет волчок крутиться и идёт к детям. Камера задерживается на волчке, даёт увидеть его покачивание и обрывает кадр прежде, чем вопрос разрешается.",
+          "listening": "What does the conversation in limbo add to our understanding of the opening? What sound or visual detail at home invites an inference without settling it?",
+          "answer": "The conversation places the opening encounter near the end of Cobb’s search and explains Saito’s age within the dream. The visible wobble suggests the top may be slowing, but the cut withholds its final state.",
+          "discussion": "Distinguish an interpretation of the final shot’s purpose from a claim about whether Cobb is awake.",
+          "model": "The shot can direct our attention to Cobb’s choice to prioritize the reunion while preserving uncertainty about its setting. Those two claims use different evidence: his movement toward the children is visible, while the top’s final state is withheld.",
+          "dialogue": "Viewer: Why would the camera stay with the top when Cobb walks away?\nPartner: The viewer still wants a definite answer. Cobb has turned his attention elsewhere.\nViewer: Does his reaction give us evidence that he is awake?\nPartner: It tells us what he chooses to attend to in that moment."
+        }
+      }
+    }
+  ]
+}

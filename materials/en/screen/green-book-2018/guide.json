@@ -1,0 +1,324 @@
+{
+  "id": "green-book-2018",
+  "title": "Green Book",
+  "year": 2018,
+  "description": "Девять эпизодов от закрытия клуба в Нью-Йорке до рождественского ужина. Разбираем на английском, как меняются отношения Тони и Дона и как расовая сегрегация определяет их маршрут по США 1962 года.",
+  "source": "https://www.universalpicturesathome.com/movies/green-book",
+  "chapters": [
+    {
+      "title": "Нью-Йорк и собеседование",
+      "cue": "Ночной клуб «Копакабана», сцена со стаканами дома и собеседование в квартире над Карнеги-холлом.",
+      "text": "Tony Lip works as a bouncer at the Copacabana. When the club closes for renovations, he needs a way to get his family through the gap. At home, he throws away two glasses used by Black workers, exposing a prejudice that will matter on his next job. Pianist Don Shirley interviews Tony for a concert tour that requires someone who can drive and deal with trouble.",
+      "translation": "Тони Лип работает вышибалой в «Копакабане». Когда клуб закрывается на ремонт, ему нужно на что-то содержать семью. Дома он выбрасывает два стакана, из которых пили чернокожие рабочие. Эта сцена показывает предубеждение, которое сыграет роль на его новой работе. Пианист Дон Ширли приглашает Тони на собеседование перед концертным туром. Ему нужен человек, который умеет водить машину и справляться с неприятностями.",
+      "listening": "At the interview, listen for the duties Don talks about. What does Tony resist, and what does he seem confident he can handle?",
+      "answer": "Tony objects to personal service such as taking care of Don's clothes. Driving and dealing with trouble are responsibilities he feels equipped to handle.",
+      "discussion": "How does the film set up a difficult working relationship before the men leave New York? Cite a detail from home and one from the interview.",
+      "model": "The glasses show what Tony brings to the interview in the way of prejudice. The interview adds a different source of tension, because Tony and Don have to work out where driving ends and personal service begins.",
+      "phrases": [
+        ["close for renovations", "закрыться на ремонт", "The theater will close for renovations after the final show."],
+        ["draw the line at something", "отказаться переходить определённую границу", "I can do weekend shifts, but I draw the line at working every Sunday."]
+      ],
+      "dialogue": "Viewer: Why does that interview feel like a negotiation?\nPartner: Tony is willing to drive, but he draws the line at some of the extra duties.\nViewer: Don seems to expect him to be ready for emergencies as well.\nPartner: And that is precisely where Tony has experience.",
+      "variants": {
+        "B1": {
+          "text": "Tony works at a nightclub in New York. The club closes for repairs, so he looks for another job. At home, Tony throws away two glasses after two Black workers drink from them. Then he meets Don Shirley, a pianist who needs a driver for a long trip.",
+          "translation": "Тони работает в ночном клубе в Нью-Йорке. Клуб закрывается на ремонт, поэтому он ищет другую работу. Дома Тони выбрасывает два стакана после того, как из них пьют двое чернокожих рабочих. Потом он знакомится с пианистом Доном Ширли, которому нужен водитель для долгой поездки.",
+          "listening": "Listen to the job interview. Who will drive, and what will the other man do on the tour?",
+          "answer": "Tony will drive. Don will play the piano at concerts.",
+          "discussion": "What does Tony need, and what does Don need? Give two short answers.",
+          "model": "Tony needs a job because the club is closed. Don needs someone to drive him to his concerts.",
+          "dialogue": "A: Why is Tony looking for work?\nB: His nightclub is closed for repairs.\nA: What job does Don have for him?\nB: Don needs a driver for his tour."
+        },
+        "C1": {
+          "text": "The early scenes establish Tony's practical authority in the nightclub and show how readily prejudice informs his behavior at home. Losing his regular income sends him into an interview where the balance of power is different. Don can set the terms as an employer, yet the demands of touring mean he needs someone able to act independently under pressure.",
+          "translation": "В первых сценах видно, что в ночном клубе Тони умеет держать ситуацию под контролем, а дома запросто действует под влиянием предубеждений. Потеряв привычный заработок, он приходит на собеседование, где власть распределяется иначе. Дон как работодатель может задавать условия, но на гастролях ему нужен человек, способный действовать самостоятельно в напряжённых ситуациях.",
+          "listening": "In the interview, identify one moment when Don frames the job and one when Tony pushes back. Use phrasing or delivery to explain how each man asserts authority.",
+          "answer": "Don describes the work as including personal duties, which establishes his authority to define the role. Tony rejects those duties with direct, informal language, drawing on confidence in the skills for which he knows he was recommended.",
+          "discussion": "What does the juxtaposition of the glasses and the interview ask the audience to notice? Distinguish the viewer's knowledge from Don's.",
+          "model": "The audience has already seen Tony enact a prejudice in private. Don can assess the way Tony speaks and negotiates, while the audience can also recognize the assumptions he may carry into a workplace where a Black man has the power to hire him.",
+          "dialogue": "Viewer: What does the film gain by showing the glasses before the interview?\nPartner: Tony arrives with a history the audience can see and Don has no direct access to.\nViewer: Does that settle how we should read Tony's bargaining?\nPartner: It gives us a second context for it. He is defending a professional boundary while entering a working relationship that will test his assumptions."
+        }
+      }
+    },
+    {
+      "title": "Выезд и «Зелёная книга»",
+      "cue": "Звонок с предложением работы, прощание с Долорес и отправление двух машин на гастроли.",
+      "text": "Don hires Tony and checks with Tony's wife, Dolores, before taking him away from home for weeks. Tony promises to write. Before the departure, he receives the Green Book, a guide to businesses that serve Black travelers. The same itinerary now presents two very different problems: Tony is trying to get home by Christmas Eve, while Don has to think about where he will be allowed to stop along the way.",
+      "translation": "Дон нанимает Тони и спрашивает его жену Долорес, согласна ли она отпустить мужа на несколько недель. Тони обещает писать. Перед отъездом ему дают «Зелёную книгу», справочник заведений, обслуживающих чернокожих путешественников. Один и тот же маршрут ставит перед героями разные задачи. Тони хочет вернуться к сочельнику, а Дону приходится думать, где ему вообще позволят остановиться по дороге.",
+      "listening": "Listen for the terms of the trip and Tony's promise at home. Then explain why the tour itinerary and the Green Book serve different purposes.",
+      "answer": "Tony will be away for weeks, plans to be home on Christmas Eve and promises to write. The itinerary tells the musicians where to perform. The Green Book lists places that will serve Black travelers.",
+      "discussion": "What does the need for a separate guidebook tell you about the way the tour has to be planned?",
+      "model": "The concert schedule lists where Don is wanted as a performer. The travel guide helps the group plan for ordinary needs, such as finding accommodation, in places where he may be turned away.",
+      "phrases": [
+        ["set off", "отправиться в путь", "We set off before sunrise to avoid the traffic."],
+        ["be turned away", "получить отказ при входе или обращении", "Several guests were turned away because the hall was full."]
+      ],
+      "dialogue": "Traveler: Is this the book with the concert dates?\nPartner: The dates are in the itinerary. This book tells us where we can stop overnight.\nTraveler: Should we check it before we set off?\nPartner: Yes. We need to know where we can stay after each show.",
+      "variants": {
+        "B1": {
+          "text": "Tony agrees to take the job. Before he leaves, he tells Dolores he will send letters. He wants to be home on Christmas Eve. He also gets a book that lists places where Black travelers can stay or eat.",
+          "translation": "Тони соглашается на работу. Перед отъездом он говорит Долорес, что будет писать ей письма. Он хочет вернуться домой к сочельнику. Ему также дают книгу со списком мест, где чернокожие путешественники могут остановиться или поесть.",
+          "listening": "What does Tony promise Dolores before he leaves? What is the travel book for?",
+          "answer": "He promises to write to her. The book helps Black travelers find places that will serve them.",
+          "discussion": "Why is a list of hotels useful to Don? Answer with because.",
+          "model": "The list is useful because some hotels will not give him a room.",
+          "dialogue": "A: When does Tony want to be home?\nB: On Christmas Eve.\nA: How will he stay in touch with Dolores?\nB: He will send her letters."
+        },
+        "C1": {
+          "text": "Before the first concert, the film gives the travelers two documents with different kinds of authority. The itinerary is a record of professional obligations. The Green Book is a practical response to racial segregation, spelling out where basic services can be obtained. Don's ability to secure engagements in prestigious rooms coexists with his lack of control over the simplest decisions between them.",
+          "translation": "До первого концерта у путешественников появляются два документа с разными функциями. Гастрольный график фиксирует профессиональные обязательства. «Зелёная книга» отвечает на практические вопросы, возникающие из-за расовой сегрегации, и указывает, где можно получить элементарные услуги. Дон может выступать на престижных площадках, но в дороге даже самые простые решения часто зависят не от него.",
+          "listening": "Identify a commitment made in the family farewell and a practical constraint introduced at departure. Explain what each leads you to expect from the rest of the film.",
+          "answer": "The promise to write gives the film a way to show what Tony can tell Dolores about life on the road. The need for the guidebook signals that the pianist's professional standing may bring him invitations without granting him equal access offstage.",
+          "discussion": "How does the familiar setup of a road movie change once you see the Green Book?",
+          "model": "A road trip can suggest freedom to improvise. The guide reveals whose freedom is assumed and whose depends on advance research, so the route becomes part of the film's argument about access.",
+          "dialogue": "Viewer: Is the guidebook mainly there to establish the period?\nPartner: It also changes what a detour could mean. A stop that seems routine to Tony may need advance planning for Don.\nViewer: So the risks of improvising fall unevenly.\nPartner: Exactly. The setting makes an apparently shared journey unequal from the start."
+        }
+      }
+    },
+    {
+      "title": "Первые концерты и спор о рояле",
+      "cue": "Тони впервые слышит, как играет трио, а на одной из следующих площадок требует заменить рояль.",
+      "text": "Tony begins to understand the job when he hears Don play. His admiration grows even as the two men irritate each other in the car. At a later venue, Tony finds a neglected piano in place of the Steinway specified in the contract. He insists that the venue provide the right instrument, taking Don's professional requirements seriously.",
+      "translation": "Тони начинает лучше понимать свою работу, когда слышит игру Дона. Он всё больше восхищается пианистом, хотя в машине они по-прежнему раздражают друг друга. На одной из следующих площадок вместо указанного в договоре рояля Steinway Тони обнаруживает запущенный инструмент. Тони настаивает на замене и серьёзно относится к профессиональным требованиям Дона.",
+      "listening": "In the scene with the stage manager, what reason does Tony give for replacing the piano? How does the manager's response change the mood?",
+      "answer": "Tony says the contract requires a Steinway, and the piano provided is in poor condition. The manager dismisses the requirement and responds with a racist remark, escalating the confrontation.",
+      "discussion": "Is Tony enforcing an agreement, defending Don, or doing both? Use what he notices about the instrument and what he says to the manager.",
+      "model": "He starts by pointing to the agreement and the condition of the piano. As the manager treats the requirement as unimportant, Tony's insistence also becomes a defense of Don's right to be treated as a professional.",
+      "phrases": [
+        ["stick to the agreement", "соблюдать договорённость", "We agreed on a rehearsal, and I'd like us to stick to the agreement."],
+        ["take someone seriously", "относиться к кому-либо всерьёз", "The organizer finally took the musicians seriously after hearing their concerns."]
+      ],
+      "dialogue": "Viewer: Why does Tony check the piano himself?\nPartner: He wants to make sure the venue has stuck to the agreement.\nViewer: When does it become personal?\nPartner: When the manager treats Don's requirements as though they do not count.",
+      "variants": {
+        "B1": {
+          "text": "Tony hears Don play and is surprised by how good he is. At another concert hall, Tony checks the piano. It is dirty and it is the wrong kind. Tony asks the man in charge to get a Steinway for Don.",
+          "translation": "Тони слышит игру Дона и удивляется, как хорошо тот играет. В другом концертном зале Тони проверяет рояль. Он грязный и совсем не той марки. Тони просит ответственного найти для Дона рояль Steinway.",
+          "listening": "Listen for the name of the piano Tony asks for. Is the first piano in good condition?",
+          "answer": "Tony asks for a Steinway. The first piano is dirty and has rubbish inside.",
+          "discussion": "Tell someone at the concert hall what is wrong and what you need.",
+          "model": "This piano is dirty. We need a clean Steinway for tonight's concert.",
+          "dialogue": "A: Is the piano ready for Don?\nB: No. There is rubbish inside it.\nA: What kind of piano does he need?\nB: He needs a Steinway."
+        },
+        "C1": {
+          "text": "The film gives Tony an extended chance to listen before asking him to defend the conditions under which Don performs. When the venue supplies a shabby substitute for the promised Steinway, the dispute exposes who is expected to absorb the cost of other people's indifference. Tony refuses to treat an explicit requirement as a concession the venue is free to grant or withhold.",
+          "translation": "Сначала фильм даёт Тони время вслушаться в игру Дона, а затем ставит его в ситуацию, где нужно отстоять условия этого выступления. Когда вместо обещанного Steinway площадка предоставляет захудалый рояль, спор обнажает, на кого перекладывают последствия чужого безразличия. Тони отказывается воспринимать чётко оговорённое требование как одолжение, которое площадка вольна оказать или не оказать.",
+          "listening": "Track the progression from a contractual objection to an openly hostile exchange. What does the stage manager's language reveal about why he believes the substitute should be acceptable?",
+          "answer": "Tony initially specifies what the venue agreed to provide. The stage manager shifts the exchange away from the contract by invoking a racial stereotype to suggest that the performer's particular needs can be disregarded.",
+          "discussion": "What does the later ad hoc performance at the Orange Bird add to our understanding of Tony's insistence on a Steinway here?",
+          "model": "Don's willingness to play a modest instrument when he chooses makes the earlier dispute easier to read. In a contracted engagement, the venue owes him what it agreed to provide. At the Orange Bird, he is free to decide for himself whether and how to play.",
+          "dialogue": "Viewer: If Don can play superbly on a battered piano, why press the point here?\nPartner: Being able to adapt doesn't relieve the venue of its obligations.\nViewer: Then the instrument says something about his standing.\nPartner: Yes. He should be able to expect a stated condition to be honored without sending someone to fight for it."
+        }
+      }
+    },
+    {
+      "title": "Мотели, ужин и правила для гостей",
+      "cue": "Курица в машине, столкновение в баре в Луисвилле и разговор у двери в особняке.",
+      "text": "As the tour moves south, Tony sees that the places where he and Don can stay are often different. Sharing fried chicken in the car briefly brings them closer, although Tony's assumptions about what Don should like get in the way. In Louisville, Tony helps Don get out of a bar where a group of white men have attacked him. At an elegant engagement, a host praises Don's playing and then directs him to an outdoor toilet. Don chooses to return to his motel during the break.",
+      "translation": "По мере продвижения на юг Тони видит, что они с Доном часто могут остановиться только в разных местах. Жареная курица в машине ненадолго сближает их, хотя Тони мешают его представления о том, что должно нравиться Дону. В Луисвилле Тони помогает Дону выбраться из бара, где на пианиста напали белые посетители. После выступления на изысканном приёме хозяин хвалит игру Дона и направляет его в уличный туалет. Дон решает в перерыве вернуться в свой мотель.",
+      "listening": "What does Tony assume when he offers Don food? Later, listen to how the host offers directions. Where is he sending Don, and how does Don respond?",
+      "answer": "Tony assumes Don must already like fried chicken because he is Black. The host directs Don to an outdoor toilet. Don declines and says he can use the facilities at his motel.",
+      "discussion": "How can a gesture seem friendly to the person making it while making the other person uncomfortable?",
+      "model": "Tony means to share something he enjoys, but he assumes he knows Don's tastes without asking. At the reception, polite language makes a discriminatory rule sound like ordinary hospitality.",
+      "phrases": [
+        ["make an assumption", "сделать предположение", "I made an assumption about what she wanted before asking her."],
+        ["draw attention to something", "обратить внимание на что-либо", "The delay drew attention to a problem everyone had avoided."]
+      ],
+      "dialogue": "Viewer: The host sounds polite. Why is the exchange so uncomfortable?\nPartner: His words draw attention away from the rule he is enforcing.\nViewer: How does Don respond?\nPartner: He names another option and requires the host to wait.",
+      "variants": {
+        "B1": {
+          "text": "Tony buys fried chicken and offers some to Don. Tony thinks he knows what Don likes, but he is wrong to guess. Later, a man at a large house tells Don to use a toilet outside. Don goes back to his motel during the break.",
+          "translation": "Тони покупает жареную курицу и предлагает Дону попробовать. Тони считает, что знает вкусы Дона, но зря судит за него. Позже хозяин большого дома просит Дона воспользоваться туалетом на улице. В перерыве Дон возвращается в свой мотель.",
+          "listening": "Listen to the conversation at the house. Where is the toilet the man offers Don? Where does Don go instead?",
+          "answer": "The toilet is outside. Don goes back to his motel.",
+          "discussion": "How does Don solve the problem at the house? Use first and then if you need them.",
+          "model": "First he says he does not want to use the toilet outside. Then he goes to his motel.",
+          "dialogue": "A: Does Don use the toilet outside?\nB: No. He goes back to his motel.\nA: Does the concert stop?\nB: The people at the house have to wait for him."
+        },
+        "C1": {
+          "text": "The journey south places breezy familiarity and formal courtesy side by side. In the car, Tony treats a racial stereotype as evidence that he already knows Don's tastes. Later, the host's polished manner presents discriminatory access to a restroom as a routine arrangement. Don's decision to return to the motel forces the host to acknowledge the inconvenience his own rule creates.",
+          "translation": "В путешествии на юг непринуждённая фамильярность соседствует с официальной учтивостью. В машине Тони опирается на расовый стереотип, будто тот позволяет судить о вкусах Дона. Позже безупречные манеры хозяина подают дискриминационное ограничение доступа к туалету как заведённый порядок. Возвращаясь в мотель, Дон вынуждает хозяина считаться с неудобством, которое создаёт его собственное правило.",
+          "listening": "How does the host's tone frame the outdoor toilet as an ordinary option? Listen to the sequence of Don's response and explain how he resists that framing while remaining composed.",
+          "answer": "The host offers directions in the tone of a helpful guide. Don declines the proposed arrangement and explains the practical cost of using his motel instead, making the host choose whether to let the engagement pause.",
+          "discussion": "How do the two scenes expose different forms of the confidence people feel in defining what is appropriate for Don?",
+          "model": "In the car, the confidence is personal and expressed as an assumption about taste. At the house, the host draws on his power to regulate access. Both men speak as if Don's own judgment can be taken for granted or overridden, but the second encounter carries an institutional penalty.",
+          "dialogue": "Viewer: Why spend so much time on the host's polite delivery?\nPartner: It shows how discrimination can be administered without a raised voice.\nViewer: Does Don's composure make his objection less clear?\nPartner: His alternative makes it very clear. The gathering must now accommodate the delay produced by its own rule."
+        }
+      }
+    },
+    {
+      "title": "Письма Долорес и доверие",
+      "cue": "Дон читает черновик письма Тони и помогает ему рассказать Долорес о своих чувствах.",
+      "text": "Tony's first letters home are full of food, roads and practical news. When Don reads one of Tony's drafts, he asks what Tony actually wants Dolores to know. Tony admits that he misses her, and Don helps him put that feeling into words. The arrangement changes their usual roles, because here Tony is the one asking for a skill he lacks.",
+      "translation": "Первые письма Тони домой полны рассказов о еде, дорогах и бытовых делах. Прочитав один из черновиков, Дон спрашивает, что именно Тони хочет сказать Долорес. Тони признаётся, что скучает, и Дон помогает ему выразить это словами. Их привычные роли меняются. Теперь Тони нуждается в умении, которым владеет Дон.",
+      "listening": "Compare the details Don reads aloud with Tony's explanation of why he is writing. How does the aim of the letter change when Tony answers Don?",
+      "answer": "The draft reports ordinary things Tony has done. His answer reveals that he wants Dolores to know he misses her. The revised approach makes that feeling the focus of the letter.",
+      "discussion": "Rewrite a plain travel update as something specific and affectionate. Use an image from a place you know and explain whom it makes you think of.",
+      "model": "I passed the little bakery just as the lights came on. I thought of how you always wake up before me and leave a cup on the table.",
+      "phrases": [
+        ["put a feeling into words", "выразить чувство словами", "It took me a while to put my gratitude into words."],
+        ["read something aloud", "прочитать что-либо вслух", "Try reading the note aloud before you send it."]
+      ],
+      "dialogue": "Writer: I've told her where we ate and how far we drove.\nFriend: What were you hoping she'd feel when she read it?\nWriter: I want her to know I think about her every day.\nFriend: Start with a moment when that happened and put the feeling into words.",
+      "variants": {
+        "B1": {
+          "text": "Tony writes to his wife, Dolores, from the road. He often writes about meals and the trip. Don asks Tony what he really wants to say. Tony misses his wife, and Don helps him write about that.",
+          "translation": "Тони пишет жене Долорес с дороги. Он часто рассказывает о еде и поездке. Дон спрашивает Тони, что тот на самом деле хочет сказать. Тони скучает по жене, и Дон помогает ему об этом написать.",
+          "listening": "What kind of things does Tony write about at first? What feeling does he want to share?",
+          "answer": "At first he writes about everyday things such as food. He wants to tell Dolores that he misses her.",
+          "discussion": "Write two sentences to someone at home. Tell them what you did and why you thought of them.",
+          "model": "I had coffee near the station this morning. It made me think of our Sunday walks.",
+          "dialogue": "A: What should I write about?\nB: Start with how you feel.\nA: I miss her, especially in the evenings.\nB: Then tell her that in your letter."
+        },
+        "C1": {
+          "text": "Tony's drafts offer a stream of logistical detail that lets him keep an emotionally demanding conversation at a comfortable distance. By asking what those details are meant to convey, Don shifts the task from reporting to address. His help can be read as a lesson in finding language that makes an affection Tony already feels intelligible to the person who will receive the letter.",
+          "translation": "Черновики Тони полны бытовых подробностей, позволяющих ему держаться на безопасном расстоянии от разговора о чувствах. Вопрос Дона о том, что Тони хочет передать, превращает обычный отчёт в обращение к близкому человеку. Помощь Дона можно понять как урок, на котором Тони учится выражать уже знакомое ему чувство так, чтобы его услышала получательница письма.",
+          "listening": "Notice where Don stops responding to wording and starts asking about intention. How does Tony's register shift when he admits what the letter is for?",
+          "answer": "Don moves from reacting to the details of the draft to asking what Tony wants to communicate. Tony's answer is hesitant and still colloquial, but it is more direct about his feelings than anything in the report he has written.",
+          "discussion": "When does help with a letter preserve the writer's voice, and when might it displace it? Use a moment from the film to make the distinction.",
+          "model": "Don preserves Tony's intention by asking him to name the feeling before offering language. The polished phrasing could still make the letter sound unlike Tony. The later moment when Tony writes independently suggests that he has taken up the principle and can make it sound like himself.",
+          "dialogue": "Writer: If someone helps me shape the language, is the letter still mine?\nReader: That partly depends on where the substance comes from. What do you want the other person to know?\nWriter: That I remember ordinary things we do together.\nReader: Then a memory only you would think to include will give the letter its voice."
+        }
+      }
+    },
+    {
+      "title": "Остановка в Миссисипи и разговор под дождём",
+      "cue": "Полицейские останавливают машину ночью, затем Тони и Дон спорят под дождём.",
+      "text": "Police stop the car in Mississippi after dark. One officer insults Tony, who punches him, and both travelers land in jail. A phone call to Attorney General Robert Kennedy secures their release. Tony sees the call as a successful escape, while Don is embarrassed to have had to make it. Their argument afterward reveals how little Tony understands about Don's isolation.",
+      "translation": "После наступления темноты полиция останавливает машину в Миссисипи. Один из полицейских оскорбляет Тони, Тони бьёт его, и оба путешественника оказываются в тюрьме. Звонок генеральному прокурору Роберту Кеннеди помогает им выйти на свободу. Тони рад, что они выбрались, а Дон чувствует унижение из-за того, что ему пришлось просить о помощи. В последующей ссоре становится ясно, как мало Тони понимает об одиночестве Дона.",
+      "listening": "What causes the arrest, how do the men get out, and why do they react differently to the release? Listen for the moment their argument moves beyond the police stop.",
+      "answer": "The police question Don's presence after dark, and Tony hits an officer after an insult. Don calls Robert Kennedy. Tony focuses on their release, while Don resents having to use a personal connection. The dispute grows into a conversation about Don feeling shut out of different social circles.",
+      "discussion": "Explain why helping to solve an immediate problem can leave the underlying problem untouched. Use the arrest or its aftermath.",
+      "model": "The call gets both men out, but it also shows that Don had to reach someone powerful to obtain help. Tony celebrates the outcome before considering what making the call cost Don.",
+      "phrases": [
+        ["call in a favor", "попросить об одолжении, воспользовавшись знакомством", "I had to call in a favor to get an appointment that afternoon."],
+        ["feel out of place", "чувствовать себя не в своей тарелке", "Even after years in the city, he sometimes felt out of place."]
+      ],
+      "dialogue": "Viewer: Why is Tony pleased when they get back in the car?\nPartner: As he sees it, they are out of jail and can get on with the trip.\nViewer: Why is Don still angry?\nPartner: Getting out meant calling in a favor, and the call does nothing to change what was done to them.",
+      "variants": {
+        "B1": {
+          "text": "The police stop Tony and Don at night. The officer says Black people cannot be in the town after dark. He insults Tony, and Tony hits him. Both men spend time in jail. Don calls someone who can help them get out. Afterward, Tony and Don argue, and Don talks about feeling alone.",
+          "translation": "Полиция останавливает Тони и Дона ночью. Полицейский говорит, что чернокожим нельзя находиться в городе после наступления темноты. Он оскорбляет Тони, и Тони бьёт его. Оба попадают в тюрьму. Дон звонит человеку, который может помочь им выйти. После этого Тони и Дон ссорятся, и Дон говорит, что чувствует себя одиноким.",
+          "listening": "Who hits the officer? Who makes the phone call? How does Don feel after they get out?",
+          "answer": "Tony hits the officer. Don makes the call. Don is still upset after they get out.",
+          "discussion": "Why does Tony think the problem is over? Why is Don still upset?",
+          "model": "Tony is happy because they are free. Don is still upset because he had to ask for help.",
+          "dialogue": "A: How did they get out of jail?\nB: Don made a phone call.\nA: Did both men feel better afterward?\nB: Tony felt better, but Don was still upset."
+        },
+        "C1": {
+          "text": "The Mississippi stop shows how local authority can turn compulsory racial separation into immediate personal danger. Tony responds to an insult with the kind of force he has relied on at work, and Don has to use an exceptional political connection to reverse the consequences. Once they are back on the road, Don challenges Tony's confidence that he can explain what it means to belong to a racial or social group.",
+          "translation": "Остановка в Миссисипи показывает, как местная власть превращает принудительную расовую сегрегацию в непосредственную угрозу. Тони отвечает на оскорбление силой, на которую привык полагаться на работе, а Дону приходится задействовать связи на самом высоком уровне, чтобы исправить последствия. Когда они снова в дороге, Дон ставит под сомнение уверенность Тони в том, что тот знает, что значит принадлежать к той или иной расовой или социальной группе.",
+          "listening": "Distinguish the officer's reason for challenging Don's presence from the immediate trigger for the arrest. In the exchange after their release, what is Tony claiming to understand, and how does Don contest that claim?",
+          "answer": "The officer challenges Don's presence after dark under a racial exclusion rule. Tony's punch precipitates the arrest. Later, Tony speaks as if he can judge Don's relationship to Black identity from his own social experience. Don describes how he feels excluded from groups Tony assumes are straightforward to belong to.",
+          "discussion": "What does the film suggest about the difference between getting an exception and having a right? Use Don's access to Kennedy and his reaction afterward.",
+          "model": "An exception depends on who will take your call. A right should be available without an influential ally. Don's reaction makes sense if he hears the need for that call as evidence of how precarious his position remains.",
+          "dialogue": "Viewer: Why does Tony's relief fail to settle the dispute?\nPartner: For Tony, the emergency is over. For Don, the means of escape has exposed how little ordinary protection he can count on.\nViewer: Does that explain why the discussion turns to belonging?\nPartner: It gives the turn a context. Tony assumes a shared journey has given him authority to speak about an experience Don still faces on his own."
+        }
+      }
+    },
+    {
+      "title": "Бирмингем и отказ выступать",
+      "cue": "Последний концерт тура, отказ в обслуживании в зале ресторана и уход Дона и Тони.",
+      "text": "At the final venue in Birmingham, the manager expects Don to perform but will not let him dine in the room where the other guests eat. The manager suggests alternatives, while Don makes equal access to the dining room a condition of playing. Tony backs Don, and they leave together without giving the scheduled performance.",
+      "translation": "На последней площадке в Бирмингеме управляющий ждёт от Дона выступления, но не разрешает ему поужинать в зале вместе с остальными гостями. Управляющий предлагает другие варианты, а Дон говорит, что выступит только в том случае, если сможет поесть в общем зале. Тони поддерживает Дона, и они уходят, не дав запланированного концерта.",
+      "listening": "What does the manager offer, and what does Don insist on? Listen for the moment when the conversation turns from dinner to whether there will be a concert.",
+      "answer": "The manager suggests that Don eat elsewhere. Don wants to eat in the same room as the other guests and makes that the condition for performing. Tony supports the decision to walk out.",
+      "discussion": "Why does finding Don another place to eat fail to address his objection?",
+      "model": "Another place would solve the problem of getting a meal. Don's objection concerns the venue's willingness to hire him as an entertainer while excluding him from the dining room.",
+      "phrases": [
+        ["make something a condition of something", "сделать что-либо условием чего-либо", "The band made a sound check a condition of performing."],
+        ["back someone up", "поддержать кого-либо", "When I explained why the plan was unfair, my colleague backed me up."]
+      ],
+      "dialogue": "Viewer: Didn't the manager offer to arrange dinner somewhere else?\nPartner: Yes. Don wants to be served where the other guests are served.\nViewer: Is Tony willing to back him up?\nPartner: He is, even though leaving means missing the last show.",
+      "variants": {
+        "B1": {
+          "text": "Don is due to give his last concert in Birmingham. He asks to eat in the dining room, but the manager says he cannot eat there. Don says he will play only if he can eat with the other guests. Tony supports him, and they leave.",
+          "translation": "Дону предстоит дать последний концерт в Бирмингеме. Он хочет поесть в общем зале, но управляющий говорит, что ему там есть нельзя. Дон отвечает, что будет играть только если сможет поесть вместе с остальными гостями. Тони поддерживает его, и они уходят.",
+          "listening": "Where does Don want to eat? Does he give the concert at this venue?",
+          "answer": "He wants to eat in the same room as the other guests. He leaves without playing there.",
+          "discussion": "Explain Don's decision in one or two sentences. Use if.",
+          "model": "Don says he will play if he can eat in the dining room. The manager says no, so Don leaves.",
+          "dialogue": "A: Did Don eat with the other guests?\nB: No. The manager would not let him.\nA: What did Tony do?\nB: He left with Don."
+        },
+        "C1": {
+          "text": "The Birmingham engagement forces the conflict between Don's professional value and his treatment as a guest into an explicit negotiation. The manager recasts exclusion as a problem that can be solved by feeding Don out of sight or elsewhere. Don ties the service the venue wants from him to the access it denies him, and Tony accepts the risk of losing the engagement rather than making Don absorb the cost alone.",
+          "translation": "На концерте в Бирмингеме противоречие между ценностью Дона как артиста и отношением к нему как к гостю становится предметом открытых переговоров. Управляющий пытается представить отказ как проблему, которую можно решить, если накормить Дона в другом помещении или за пределами заведения. Дон ставит выступление, которого от него ждут, в зависимость от доступа, в котором ему отказывают. Тони принимает риск срыва концерта и разделяет с Доном последствия этого решения.",
+          "listening": "Trace how the manager reframes the refusal as a logistical matter. What does Don do to make the underlying issue part of the negotiation, and when does Tony make his position clear?",
+          "answer": "The manager focuses on where food can be provided. Don defines the issue as being served alongside everyone else and makes a performance conditional on it. Tony's decision to leave with him shows that he accepts the consequences of that condition.",
+          "discussion": "Why does the argument about the dining room carry more leverage than the earlier argument about the outdoor toilet?",
+          "model": "At the house, the host can retain the rule and wait for Don to return. In Birmingham, Don links the rule directly to whether the concert goes ahead. The manager is now asked to bear a consequence that he cannot transfer to Don as a delay.",
+          "dialogue": "Viewer: Why keep offering alternatives once Don says where he wants to eat?\nPartner: The manager is trying to solve the part of the dispute that leaves his rule intact.\nViewer: How does Don change the terms?\nPartner: He makes the performance conditional on access to the same space, so the manager has to decide what keeping the rule will cost."
+        }
+      }
+    },
+    {
+      "title": "«Оранжевая птица» и музыка по собственному выбору",
+      "cue": "Тони и Дон ужинают в заведении Orange Bird, а Дон садится за рояль и играет с местными музыкантами.",
+      "text": "After leaving the formal venue, Tony and Don eat at the Orange Bird. Don chooses to play a demanding classical piece on the bar's worn piano, then joins the local musicians. Tony gets to see him play for listeners who have gathered around the music itself. The unplanned performance gives Don room to decide what to play and how to share it.",
+      "translation": "Покинув концертную площадку, Тони и Дон ужинают в заведении Orange Bird. Дон играет сложную классическую пьесу на потрёпанном пианино, а затем присоединяется к местным музыкантам. Тони видит, как Дон играет для людей, собравшихся послушать саму музыку. На этом незапланированном выступлении Дон сам решает, что и как сыграть.",
+      "listening": "Listen to the exchange at the bar and to what follows. How do the two parts of Don's performance differ, and how does the room respond?",
+      "answer": "Don is encouraged to show what he can do. He starts with a classical solo and later plays with the band in a lively blues number. The listeners pay close attention to the solo and respond enthusiastically to the music.",
+      "discussion": "How does the rough piano at the Orange Bird change the meaning of the earlier Steinway scene?",
+      "model": "Don can do remarkable things on either instrument. At the scheduled concert, the Steinway represents a promise that the venue should honor. Here he chooses to make music on the instrument that happens to be in the room.",
+      "phrases": [
+        ["join in", "присоединиться", "A few guests joined in when the band began the chorus."],
+        ["on your own terms", "на своих условиях", "She agreed to return to the stage on her own terms."]
+      ],
+      "dialogue": "Viewer: I thought Don needed a Steinway to give a concert.\nPartner: That was the venue's obligation. Here he chooses to sit down at the piano himself.\nViewer: And when the band joins in, they find a different sound.\nPartner: He gets to set the terms and then share the stage.",
+      "variants": {
+        "B1": {
+          "text": "Tony and Don go to a small bar for dinner. There is a piano in the room. Don sits down and plays a piece by himself. Then he plays with the other musicians. The people in the bar enjoy the music.",
+          "translation": "Тони и Дон заходят поужинать в небольшой бар. Там стоит пианино. Дон садится и сначала играет один. Потом он играет вместе с другими музыкантами. Посетителям бара нравится музыка.",
+          "listening": "Listen to the music and the people in the room. Does Don play alone first or with the band first?",
+          "answer": "He plays alone first. Then he plays with the band. The people clap for him.",
+          "discussion": "Which part would you rather hear, the piano alone or the whole band? Give one reason.",
+          "model": "I would rather hear the whole band because I like the sound of the instruments together.",
+          "dialogue": "A: Is this the concert they planned?\nB: No. They came to the bar to eat.\nA: Does Don play anyway?\nB: Yes. He plays alone and then with the band."
+        },
+        "C1": {
+          "text": "At the Orange Bird, the film replaces a contracted performance with a spontaneous exchange between a musician, a band and a room of listeners. Don moves from a technically demanding classical solo to collective blues playing without surrendering either part of his musical range. The change of setting matters because the decision to perform belongs to him, even though the instrument is less impressive than the ones he has been promised elsewhere.",
+          "translation": "В Orange Bird запланированное по договору выступление сменяется спонтанным общением между музыкантом, группой и слушателями. Дон переходит от технически сложного классического соло к совместной игре блюза, показывая обе стороны своего мастерства. Перемена места важна потому, что решение выступить принадлежит ему самому, хотя инструмент уступает тем, которые ему обещали на других площадках.",
+          "listening": "Follow who initiates each stage of the exchange at the Orange Bird. How do the applause and the change in the sound signal a different relationship between performer and audience?",
+          "answer": "The bar exchange invites Don to demonstrate his ability. He chooses a solo, the audience rewards it with applause, and the band joins him for a shared number. The changes let you hear spectators become active participants in the room's response.",
+          "discussion": "How does the sequence of the two musical styles complicate the assumptions about Don raised earlier in the film?",
+          "model": "The solo displays a classical tradition he has claimed as part of his musical life, while the band number shows how freely he can collaborate in another idiom. Because the performances occur in sequence, the film gives the audience little reason to define his musical identity by a single style.",
+          "dialogue": "Viewer: Does the blues number tell us who Don really is?\nPartner: It tells us something he can do when he is free to choose. The solo immediately before it belongs to the same musician.\nViewer: Then why end the scene with the group?\nPartner: The band gives the scene an audible form of participation. We can hear the difference between being watched and making something with others."
+        }
+      }
+    },
+    {
+      "title": "Дорога домой и рождественский ужин",
+      "cue": "Снегопад на обратном пути, возвращение Тони домой и появление Дона на ужине в сочельник.",
+      "text": "On the way north, another officer pulls them over, this time to help with a flat tire. Tony becomes too tired to keep driving, so Don takes the wheel and gets him home on Christmas Eve. Don first turns down Tony's invitation to dinner. After going home alone, he changes his mind and joins the family. Dolores thanks him for the help with the letters.",
+      "translation": "На пути на север их снова останавливает полицейский, на этот раз чтобы помочь со спущенным колесом. Тони слишком устал, чтобы продолжать путь, и Дон садится за руль и отвозит его домой к сочельнику. Сначала Дон отклоняет приглашение Тони на ужин. Вернувшись в пустую квартиру, он меняет решение и приходит к семье Тони. Долорес благодарит его за помощь с письмами.",
+      "listening": "Why does the officer stop the car this time? Who drives the final stretch? At dinner, listen for what Dolores thanks Don for.",
+      "answer": "The officer sees a flat tire and offers help. Don drives when Tony can no longer stay alert. Dolores thanks Don for helping Tony write to her.",
+      "discussion": "Find two ways the ending returns to things set up before the trip. What changes in each case?",
+      "model": "At first, Tony is hired to drive Don, and in the snow Don drives Tony home. Tony also promised to write to Dolores. Her thanks at dinner let Don know that his role in keeping that promise was understood.",
+      "phrases": [
+        ["take the wheel", "сесть за руль", "I'll take the wheel while you get some rest."],
+        ["take someone up on an invitation", "принять чьё-либо приглашение", "She decided to take us up on our invitation to dinner."]
+      ],
+      "dialogue": "Viewer: Why do you think they show Don alone before the dinner?\nPartner: It gives him a chance to decide whether to take Tony up on the invitation.\nViewer: And what does Dolores's greeting add?\nPartner: She recognizes the part he played in the letters, even though the family never saw the work that went into them.",
+      "variants": {
+        "B1": {
+          "text": "On the way back to New York, it snows. A police officer helps Tony and Don with a flat tire. Tony gets very tired, so Don drives him home. Tony asks Don to come to dinner. Don says no at first, but later he comes and the family welcomes him.",
+          "translation": "На обратном пути в Нью-Йорк идёт снег. Полицейский помогает Тони и Дону со спущенным колесом. Тони сильно устал, поэтому Дон отвозит его домой. Тони приглашает Дона на ужин. Сначала Дон отказывается, но потом приходит, и семья тепло его встречает.",
+          "listening": "Who drives Tony home? Listen to the invitation and then watch what Don decides to do.",
+          "answer": "Don drives Tony home. Don first says no to dinner, then changes his mind and visits Tony's family.",
+          "discussion": "Tell the end of the story in three sentences. Use first, then and finally.",
+          "model": "First, a police officer helps them with the car. Then Don drives Tony home. Finally, Don goes to dinner with Tony's family.",
+          "dialogue": "A: Did Tony get home for dinner?\nB: Yes. Don drove when Tony was tired.\nA: Did Don eat with the family?\nB: Yes. He changed his mind and came later."
+        },
+        "C1": {
+          "text": "The snowbound return repeats familiar situations while redistributing the work of getting home. A police stop becomes a moment of roadside assistance, and the pianist takes over from his driver. The final invitation also gives Don time to decide how close he wants to come. Dolores's thanks for the letters acknowledges that Don has already influenced life in the household before he arrives at the door.",
+          "translation": "На заснеженной дороге домой повторяются знакомые ситуации, но герои иначе распределяют ответственность за возвращение. Остановка полицией оборачивается помощью на дороге, а пианист сменяет водителя. Последнее приглашение оставляет Дону время решить, готов ли он сблизиться с семьёй Тони. Благодарность Долорес за письма даёт понять, что Дон уже повлиял на жизнь семьи, хотя только теперь приходит к ним в гости.",
+          "listening": "Compare the opening of the police encounter in the snow with the earlier stop in Mississippi. What changes once the officer explains his purpose? Listen for the quiet reference to the letters in the family scene.",
+          "answer": "The earlier encounter makes a similar interruption feel threatening at first. Here the officer identifies a safety problem and helps, so the characters' and viewers' expectations have to adjust. Dolores's private thanks recognizes the help Don gave Tony with his letters.",
+          "discussion": "How does the final dinner answer the Birmingham scene through an ordinary social gesture? Describe the connection using where people are invited to sit.",
+          "model": "Birmingham draws a boundary around who is allowed at the table, even when the venue depends on Don's work. At Christmas, the family makes room for him at the table. The invitation has force because the film has already shown what the small act of sharing a meal can withhold or offer.",
+          "dialogue": "Viewer: Why is the final scene built around a seat at a table?\nPartner: The earlier dining room shows how a seat can mark who is allowed to belong. Here the invitation extends a place in the family gathering.\nViewer: And why does Dolores mention the letters quietly?\nPartner: She names a connection that already exists between them before anyone needs to explain it to the room."
+        }
+      }
+    }
+  ]
+}

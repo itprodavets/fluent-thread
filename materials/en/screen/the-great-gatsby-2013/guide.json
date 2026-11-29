@@ -26,7 +26,27 @@
           "I tried to keep my distance from the argument."
         ]
       ],
-      "dialogue": "Viewer: Why does Nick tell the story years later?\nPartner: He can finally see the pattern, but time can also change a memory.\nViewer: So, in retrospect, he understands more and may remember less accurately.\nPartner: Exactly. Listen for the difference between what he saw and what he concluded."
+      "dialogue": "Viewer: Why does Nick tell the story years later?\nPartner: He can finally see the pattern, but time can also change a memory.\nViewer: So, in retrospect, he understands more and may remember less accurately.\nPartner: Exactly. Listen for the difference between what he saw and what he concluded.",
+      "variants": {
+        "B1": {
+          "text": "Nick Carraway is talking to a doctor. The doctor asks him to write about Gatsby. Nick begins with the summer of 1922.\n\nThat summer, Nick moves east to work in finance. He rents a small house next to Gatsby's huge home. He lives near very rich people and soon meets some of them.",
+          "translation": "Ник Каррауэй разговаривает с врачом. Врач предлагает ему написать о Гэтсби. Ник начинает рассказ с лета 1922 года.\n\nТем летом Ник переезжает на восток, чтобы работать в сфере финансов. Он снимает маленький дом по соседству с огромным особняком Гэтсби. Ник живёт рядом с очень богатыми людьми и вскоре знакомится с некоторыми из них.",
+          "listening": "What does the doctor ask Nick to do? What year does Nick start his story with?",
+          "answer": "The doctor asks Nick to write about Gatsby. Nick starts with the summer of 1922.",
+          "discussion": "How different are the two houses? Describe them, then say which one you'd choose to live in.",
+          "model": "Nick's house is small. Gatsby's house is huge. I'd choose Nick's house because I'd like somewhere quiet.",
+          "dialogue": "Viewer: When did Nick move east?\nPartner: In the summer of 1922.\nViewer: Did he live in Gatsby's house?\nPartner: No, he rented the small house next door."
+        },
+        "C1": {
+          "text": "The consultation frames everything that follows as an act of recollection. At the doctor's suggestion, Nick commits the story to paper. By the time he describes his arrival in 1922, we have already met the man who lived through its aftermath.\n\nNick's move east is initially a professional decision. His modest rental gives him an unusual vantage point from which to observe the wealthy. He can see their lives at close quarters while retaining some distance from their social circle. Whether that distance makes him a more discerning observer is a question the film leaves open.",
+          "translation": "Беседа с врачом задаёт рамку всему дальнейшему повествованию: перед нами воспоминания Ника. По совету врача он записывает свою историю. К тому моменту, когда Ник рассказывает о своём приезде в 1922 году, мы уже видели, как он переживает последствия тех событий.\n\nПоначалу Ник переезжает на восток ради работы. Скромный дом, который он снимает, позволяет ему наблюдать за богатыми с необычной позиции. Он видит их жизнь вблизи, но сохраняет некоторую дистанцию по отношению к их кругу. Помогает ли эта дистанция Нику лучше понимать окружающих, фильм оставляет открытым вопросом.",
+          "listening": "Listen to the transition from the consultation to 1922. Which details belong to Nick's experience at the time, and what does the later Nick add by deciding where to begin the story?",
+          "answer": "The younger Nick moves east for work and rents a house beside Gatsby's estate. The older Nick places those details inside a story he is writing about Gatsby, so the coincidence of their living next door takes on significance in retrospect.",
+          "discussion": "How does the opening shape your trust in Nick? Identify one thing his perspective helps him see and one thing it could obscure.",
+          "model": "Nick's proximity gives him access to details Gatsby's other acquaintances might overlook. His decision to revisit events through the lens of Gatsby's fate could also lead him to give early encounters more significance than they seemed to have at the time.",
+          "dialogue": "Viewer: Does Nick's distance from the group make him an impartial witness?\nPartner: It gives him room to observe, although his affection for Gatsby may still influence the account.\nViewer: So he can recognize patterns he missed while he was living through it?\nPartner: Yes, and the same hindsight might tempt him to see a pattern in events that once felt disconnected."
+        }
+      }
     },
     {
       "title": "Ужин у Бьюкененов и поездка в город",
@@ -49,7 +69,27 @@
           "The pause gave away how nervous he was."
         ]
       ],
-      "dialogue": "Viewer: Everyone was smiling when the phone rang. What changed?\nPartner: The mood did. They were trying to keep up appearances, but the call gave them away.\nViewer: Which detail gave them away for you?\nPartner: The way the conversation stopped and nobody wanted to explain why."
+      "dialogue": "Viewer: Everyone was smiling when the phone rang. What changed?\nPartner: The mood did. They were trying to keep up appearances, but the call gave them away.\nViewer: Which detail gave them away for you?\nPartner: The way the conversation stopped and nobody wanted to explain why.",
+      "variants": {
+        "B1": {
+          "text": "Nick has dinner with his cousin Daisy and her husband, Tom. The phone rings during the meal. Jordan helps Nick understand why the call makes everyone uncomfortable. Tom is seeing another woman.\n\nHer name is Myrtle. She is married to George Wilson, who runs a garage. Tom meets Myrtle near the garage and takes Nick with them into the city.",
+          "translation": "Ник ужинает со своей двоюродной сестрой Дейзи и её мужем Томом. Во время ужина звонит телефон. Джордан помогает Нику понять, почему всем становится неловко. Том встречается с другой женщиной.\n\nЕё зовут Миртл. Она замужем за Джорджем Уилсоном, у которого есть автомастерская. Том встречается с Миртл возле мастерской и берёт Ника с собой в город.",
+          "listening": "What interrupts dinner? Who explains to Nick what is going on?",
+          "answer": "The phone rings during dinner. Jordan lets Nick know that Tom is seeing another woman.",
+          "discussion": "Describe the dinner just before and just after the call. What changes?",
+          "model": "At first people are talking over dinner. After the call, things get quiet for a moment. Nick can see that the others are uncomfortable.",
+          "dialogue": "Viewer: Why did everyone go quiet?\nPartner: It happened when the phone rang.\nViewer: Did Nick know why the call was a problem?\nPartner: Jordan helped him understand."
+        },
+        "C1": {
+          "text": "The phone call interrupts a dinner whose apparent ease depends on everyone knowing which subjects to avoid. Jordan's aside gives Nick enough information to make sense of the interruption. It also reveals how much knowledge can circulate within a group without being acknowledged in a shared conversation.\n\nWhen Tom takes Nick into the city and introduces him to Myrtle, that arrangement becomes visible from another angle. George's garage and the Buchanans' dining room are worlds apart, yet Tom moves freely between them. The ease with which he does so suggests that the costs of maintaining the affair fall unevenly on those involved.",
+          "translation": "Телефонный звонок прерывает ужин, непринуждённость которого держится на том, что все знают, каких тем следует избегать. Тихое замечание Джордан помогает Нику понять, почему звонок прервал беседу. Оно также показывает, как многое может быть известно в компании и при этом оставаться за рамками общего разговора.\n\nКогда Том берёт Ника с собой в город и знакомит его с Миртл, ситуация открывается с другой стороны. Автомастерскую Джорджа и столовую Бьюкененов разделяет пропасть, но Том свободно перемещается между этими мирами. Лёгкость, с которой он это делает, даёт понять, что последствия романа ложатся на его участников неравномерно.",
+          "listening": "Compare Jordan's aside with the conversation around the table. What does she make clear to Nick, and what is he still left to infer about the people in the room?",
+          "answer": "Jordan makes Tom's affair clear to Nick. He still has to infer how each person feels about it and why the people around the table avoid discussing it openly.",
+          "discussion": "Who has the most freedom to speak openly in the dinner or city scenes? Use one exchange to explain how social position shapes that freedom.",
+          "model": "Tom can leave the table to answer the call while the others are left to manage the embarrassment it causes. Jordan's decision to speak to Nick privately suggests that the guests have considerably less freedom to name what is going on.",
+          "dialogue": "Viewer: Why does Jordan explain the call quietly?\nPartner: She can tell Nick what he needs to know without forcing the others to respond.\nViewer: Would saying it aloud change anything about the affair?\nPartner: It would change who has to account for it, at least for a moment."
+        }
+      }
     },
     {
       "title": "Вечеринка и знакомство с Гэтсби",
@@ -72,7 +112,27 @@
           "I heard the same rumor, but I'd take it with a grain of salt."
         ]
       ],
-      "dialogue": "Viewer: Apparently, the host has a dangerous past.\nPartner: I'd take that with a grain of salt. Have you actually met him?\nViewer: I have now. He comes across as surprisingly calm.\nPartner: Put your own impression first, then mention what others claim."
+      "dialogue": "Viewer: Apparently, the host has a dangerous past.\nPartner: I'd take that with a grain of salt. Have you actually met him?\nViewer: I have now. He comes across as surprisingly calm.\nPartner: Put your own impression first, then mention what others claim.",
+      "variants": {
+        "B1": {
+          "text": "Nick gets an invitation to a party at Gatsby's house. The guests tell him stories about Gatsby, but many of them have never met him. Nick wants to find the host and say hello.\n\nNick starts talking to a man at the party. The man is friendly and calm. When Nick says he hasn't met Gatsby yet, the man introduces himself. He is Gatsby.",
+          "translation": "Ник получает приглашение на вечеринку в доме Гэтсби. Гости рассказывают ему истории о Гэтсби, хотя многие из них никогда с ним не встречались. Ник хочет найти хозяина и поздороваться.\n\nНик заводит разговор с незнакомцем. Тот говорит дружелюбно и спокойно. Когда Ник говорит, что ещё не видел Гэтсби, собеседник представляется. Это и есть Гэтсби.",
+          "listening": "What are the guests talking about? When does Nick find out who the man is?",
+          "answer": "The guests tell stories about Gatsby. Nick finds out who the man is when the man introduces himself.",
+          "discussion": "Imagine you are Nick after the party. Tell a friend one thing you heard and one thing you saw yourself.",
+          "model": "Someone said Gatsby had a dangerous past. I don't know if that's true. I spoke to him at the party, and he seemed friendly.",
+          "dialogue": "Viewer: Do the guests know Gatsby well?\nPartner: Many of them have never met him.\nViewer: What is he like when Nick talks to him?\nPartner: He seems much calmer than Nick expected."
+        },
+        "C1": {
+          "text": "Gatsby's guests produce a portrait of their host by repeating stories whose origins are difficult to trace. Speculation becomes part of the party itself, inviting newcomers to participate before they have any basis for judging the claims. The less the guests know firsthand, the more freely they seem to elaborate on what they have heard.\n\nNick's first encounter with Gatsby briefly interrupts that process. Because he is unaware of the man's identity, he responds to a courteous stranger with little reason to perform deference. The later introduction reframes the whole exchange, leaving Nick to reconcile an attentive conversational partner with the figure the party has collectively invented.",
+          "translation": "Гости Гэтсби рисуют портрет хозяина, пересказывая истории, происхождение которых трудно установить. Домыслы становятся частью самой вечеринки: новички включаются в разговор, ещё не имея возможности оценить, насколько правдивы эти истории. Чем меньше гости знают из первых рук, тем свободнее, кажется, они дополняют услышанное.\n\nПервая встреча Ника с Гэтсби на время прерывает этот процесс. Не зная, кто перед ним, Ник общается с обходительным незнакомцем и не видит причин проявлять особое почтение. Когда собеседник представляется, весь разговор предстаёт в ином свете, и Нику приходится сопоставить внимательного собеседника с образом, который сообща придумали гости.",
+          "listening": "Listen for how the guests attribute their stories. Which cues tell you whether a speaker is vouching for a claim or passing it along? What changes when Gatsby identifies himself?",
+          "answer": "Guesses and references to what others have said signal that the guests are passing stories along. Gatsby's introduction gives Nick one piece of information directly from the person concerned and changes how Nick interprets their conversation.",
+          "discussion": "Does the reveal make Gatsby seem more trustworthy or more practiced at managing impressions? Defend a qualified reading using one detail from the encounter.",
+          "model": "His attentiveness seems genuine because Nick has given him little reason to impress him. Even so, his composure during the delayed introduction suggests that Gatsby knows how much impact a well-timed reveal can have.",
+          "dialogue": "Viewer: Several guests repeat the same claim. Does that make it more credible?\nPartner: Only if they heard it independently. They could all be repeating one person's story.\nViewer: Then Gatsby's introduction gives us a firmer basis for judging his manners.\nPartner: His manners, yes. We still know remarkably little about his past."
+        }
+      }
     },
     {
       "title": "Прошлое Гэтсби и просьба к Нику",
@@ -95,7 +155,27 @@
           "He got a mutual friend to arrange the meeting."
         ]
       ],
-      "dialogue": "Neighbor: Would you feel comfortable arranging a short meeting?\nFriend: Maybe. Are you asking me to keep anything from her?\nNeighbor: I don't want to put you on the spot. If it feels awkward, I'll ask her myself.\nFriend: In that case, I'd prefer you to speak to her directly."
+      "dialogue": "Neighbor: Would you feel comfortable arranging a short meeting?\nFriend: Maybe. Are you asking me to keep anything from her?\nNeighbor: I don't want to put you on the spot. If it feels awkward, I'll ask her myself.\nFriend: In that case, I'd prefer you to speak to her directly.",
+      "variants": {
+        "B1": {
+          "text": "On the way to New York, Gatsby tells Nick about his life. At lunch, Nick meets a man Gatsby works with. Later, Jordan tells Nick something new about Gatsby and Daisy.\n\nGatsby and Daisy knew each other before she married Tom. Gatsby wants to see her again. He asks Jordan to tell Nick about his plan. Nick can invite Daisy to his house for tea, and Gatsby can visit too.",
+          "translation": "По дороге в Нью-Йорк Гэтсби рассказывает Нику о своей жизни. За обедом Ник знакомится с человеком, с которым Гэтсби работает. Позже Джордан рассказывает Нику кое-что новое о Гэтсби и Дейзи.\n\nГэтсби и Дейзи были знакомы ещё до того, как она вышла замуж за Тома. Гэтсби хочет снова увидеться с ней. Он просит Джордан рассказать Нику о своём плане. Ник может пригласить Дейзи к себе на чай, а Гэтсби тоже зайдёт в гости.",
+          "listening": "Who tells Nick about Daisy and Gatsby's past? What does Gatsby want Nick to do?",
+          "answer": "Jordan tells him about their past. Gatsby wants Nick to invite Daisy to his house for tea so they can meet there.",
+          "discussion": "Ask a friend to help you meet someone. Use Could you and give them an easy way to say no.",
+          "model": "Could you ask Mia if she wants to meet me for coffee? It's fine if you'd rather I asked her myself.",
+          "dialogue": "Friend: Could you invite Sam over for tea?\nNeighbor: Sure. Do you want to come too?\nFriend: I'd like to talk to him, if he's happy to see me.\nNeighbor: I'll ask him if that's okay."
+        },
+        "C1": {
+          "text": "On the journey into New York, Gatsby gives Nick an account of his background carefully calculated to establish credibility. His introduction to a business associate extends that presentation into the lunch itself. What Nick learns about Gatsby's reasons for cultivating their friendship, however, comes through Jordan.\n\nHer account situates Gatsby's request in the earlier relationship with Daisy. By asking Nick to invite her for tea, Gatsby draws on Nick's closeness to her and his own proximity to Nick's house. The arrangement promises discretion, but it relies on Nick to manage the social consequences if the encounter proves unwelcome.",
+          "translation": "По дороге в Нью-Йорк Гэтсби преподносит Нику тщательно выверенную историю о своём прошлом, чтобы вызвать доверие. За обедом он знакомит Ника с деловым партнёром, продолжая формировать это впечатление. Однако о том, зачем Гэтсби сближается с ним, Ник узнаёт от Джордан.\n\nЕё рассказ позволяет понять просьбу Гэтсби в свете его прежних отношений с Дейзи. Прося Ника пригласить её на чай, Гэтсби пользуется тем, что Ник близок с Дейзи, а сам он живёт с Ником по соседству. План позволяет устроить встречу без огласки, но справляться с неловкими последствиями, если встреча окажется нежеланной, придётся Нику.",
+          "listening": "Compare what Gatsby tells Nick himself with what he asks Jordan to convey. How does using an intermediary affect what Nick can ask or refuse?",
+          "answer": "Gatsby presents his background in person, while Jordan recounts his history with Daisy and relays the favor. The distance gives Nick some room to consider the request, but he cannot immediately ask Gatsby how much Daisy will be told.",
+          "discussion": "Rephrase Gatsby's favor as a direct request that leaves both Nick and Daisy free to decline. Explain what your wording changes.",
+          "model": "If you're comfortable asking, could you find out whether Daisy would like to see me? I'd only come over if she knew I'd be there. That phrasing gives Nick an explicit choice and lets Daisy accept the meeting on her own terms.",
+          "dialogue": "Friend: I'd appreciate your help arranging a meeting, provided she knows in advance that I'll be there.\nNeighbor: Are you comfortable with me telling her you asked?\nFriend: Of course. I'd rather she had a chance to decide for herself.\nNeighbor: In that case, I can ask whether she'd be open to it."
+        }
+      }
     },
     {
       "title": "Чай у Ника и визит в особняк",
@@ -118,7 +198,27 @@
           "I wouldn't read too much into one awkward pause."
         ]
       ],
-      "dialogue": "Viewer: That meeting was painfully quiet at first.\nPartner: A small joke might have broken the ice.\nViewer: When she started crying, I thought she regretted everything.\nPartner: You might be reading too much into it. What else could she have felt?"
+      "dialogue": "Viewer: That meeting was painfully quiet at first.\nPartner: A small joke might have broken the ice.\nViewer: When she started crying, I thought she regretted everything.\nPartner: You might be reading too much into it. What else could she have felt?",
+      "variants": {
+        "B1": {
+          "text": "It is raining when Daisy comes to Nick's house for tea. Gatsby is nervous. For a while, neither Gatsby nor Daisy knows what to say. Gatsby nearly knocks a clock over.\n\nLater they talk more easily. Gatsby invites Daisy and Nick to his house and shows them around. When he shows Daisy his shirts, she begins to cry. Nick can see that the moment means a lot to her.",
+          "translation": "Когда Дейзи приходит к Нику на чай, идёт дождь. Гэтсби волнуется. Поначалу ни он, ни Дейзи не знают, что сказать. Гэтсби чуть не роняет часы.\n\nПозже им становится легче разговаривать. Гэтсби приглашает Дейзи и Ника к себе и показывает им дом. Когда он показывает Дейзи свои рубашки, она начинает плакать. Ник видит, что этот момент многое для неё значит.",
+          "listening": "How does Gatsby sound at first? What changes in the way he and Daisy talk later?",
+          "answer": "He sounds nervous at first, and there are long pauses. Later they seem more relaxed and talk more easily.",
+          "discussion": "Describe the change in the meeting. Use at first and later, and mention one thing Gatsby does.",
+          "model": "At first, Gatsby is nervous and nearly knocks over a clock. Later, he seems more relaxed and shows Daisy around his house.",
+          "dialogue": "Viewer: Why is Gatsby so quiet at first?\nPartner: He's nervous about seeing Daisy again.\nViewer: Does the meeting get easier?\nPartner: Yes. Later, they talk more easily and go to his house."
+        },
+        "C1": {
+          "text": "Preparations for the reunion can control the setting, but they do little to give Gatsby command of the conversation. Hesitations and the near mishap with the clock make the strain obvious. Once the pair relax, the encounter becomes warmer, although that warmth does not resolve what either expects from the meeting.\n\nIn the mansion, Gatsby presents the life he has assembled for Daisy to see. The shirts are part of that carefully staged display, yet the tears they elicit are harder to read. Her response might register delight, regret at the years they have lost, or a sense of the distance between his imagined reunion and the life she has lived in his absence.",
+          "translation": "Подготовив всё к встрече, Гэтсби смог устроить обстановку по своему вкусу, но это почти не помогает ему вести беседу. Неловкое молчание и едва не упавшие часы выдают напряжение. Когда оба немного успокаиваются, разговор становится теплее, хотя ясности в том, чего каждый ждёт от встречи, так и не прибавляется.\n\nВ особняке Гэтсби показывает Дейзи жизнь, которую он выстроил. Рубашки входят в эту тщательно подготовленную демонстрацию, но вызванные ими слёзы истолковать труднее. В её реакции могут быть и радость, и сожаление о потерянных годах, и осознание того, как сильно воображаемая им встреча расходится с жизнью, которой она жила в его отсутствие.",
+          "listening": "Replay the first exchange and part of the visit to the mansion. How do shifts in pacing and pauses change what the words convey? Which aspect of Daisy's response remains ambiguous?",
+          "answer": "The early pauses draw attention to Gatsby and Daisy's uncertainty. At the mansion, greater ease makes room for a more open display of emotion. Daisy's tears are unmistakable, but their cause cannot be pinned down from her words alone.",
+          "discussion": "Offer two plausible readings of the tears and assess what the scene lets you conclude. Cite one detail that could support both readings.",
+          "model": "Gatsby shows the shirts with such enthusiasm that Daisy could be responding to his delight in their reunion. The abundance of the display could equally remind her of the years they spent apart. Her sudden tears tell us the moment matters to her, while leaving its emotional balance unresolved.",
+          "dialogue": "Viewer: Would you read the tears mainly as regret?\nPartner: Possibly. The tour makes the years they've spent apart suddenly visible.\nViewer: Then again, she may be moved by the care Gatsby has put into the reunion.\nPartner: That could be part of it. The scene gives us more evidence of intensity than of its precise cause."
+        }
+      }
     },
     {
       "title": "Откуда он пришёл и чего ждёт от Дейзи",
@@ -141,7 +241,27 @@
           "Can we pick up where we left off yesterday?"
         ]
       ],
-      "dialogue": "Viewer: Is it possible to pick up where you left off after five years?\nPartner: The friendship might come back, but both people may have changed.\nViewer: Even if one of them has reinvented himself?\nPartner: Especially then. You have to get to know each other again."
+      "dialogue": "Viewer: Is it possible to pick up where you left off after five years?\nPartner: The friendship might come back, but both people may have changed.\nViewer: Even if one of them has reinvented himself?\nPartner: Especially then. You have to get to know each other again.",
+      "variants": {
+        "B1": {
+          "text": "Gatsby had a different name when he was young. He was called James Gatz. He wanted a different life, so he changed his name and began to build that life.\n\nDaisy and Tom come to one of Gatsby's parties. Gatsby wants Daisy to enjoy it, but she doesn't seem comfortable. He wants them to be together again. He also wants Daisy to say she never loved Tom.",
+          "translation": "В молодости у Гэтсби было другое имя. Его звали Джеймс Гэтц. Он хотел жить иначе, поэтому сменил имя и начал строить новую жизнь.\n\nДейзи и Том приходят на одну из вечеринок Гэтсби. Гэтсби хочет, чтобы Дейзи понравился вечер, но она чувствует себя не в своей тарелке. Гэтсби хочет, чтобы они снова были вместе. Он также хочет услышать от Дейзи, что она никогда не любила Тома.",
+          "listening": "What was Gatsby's name when he was young? Does Daisy enjoy the party as much as he hoped?",
+          "answer": "His name was James Gatz. Daisy seems less comfortable at the party than Gatsby expected.",
+          "discussion": "Tell a partner what Gatsby hopes for. Then say one thing that makes his plan difficult.",
+          "model": "He hopes to be with Daisy again. It will be hard because Daisy married Tom and her life has changed since she last saw Gatsby.",
+          "dialogue": "Viewer: Why did James change his name?\nPartner: He wanted to start a different life.\nViewer: Does Daisy want everything to be like it was before?\nPartner: She likes being with Gatsby, but she has a family now."
+        },
+        "C1": {
+          "text": "The account of James Gatz's transformation casts Gatsby's ambition as a long-standing practice of self-invention. By choosing a name and pursuing the life he associated with it, he acted as though the terms of his identity were open to revision. It is easy to see why he might extend that conviction to his history with Daisy.\n\nYet Daisy's discomfort at the party breaks the connection Gatsby assumes between his success and the future he imagines for them. What he asks of her amounts to a revision of her own history. Her memories of the years in which they were apart have a weight that his account of their relationship has scarcely allowed for.",
+          "translation": "История превращения Джеймса Гэтца в Гэтсби показывает, что он давно стремился заново создать себя. Выбрав имя и начав строить жизнь, которую с ним связывал, он действовал так, словно мог по своему усмотрению менять представление о том, кто он. Понятно, почему ему хочется распространить эту уверенность и на свою историю с Дейзи.\n\nНо неловкость Дейзи на вечеринке ставит под сомнение связь, которую Гэтсби видит между своим успехом и их воображаемым будущим. По сути, он просит Дейзи пересмотреть собственное прошлое. Её воспоминания о годах разлуки значат для неё многое, и в его версии их отношений для них почти нет места.",
+          "listening": "Listen to how Nick and Gatsby talk about the past. Where do they part company over what can be recovered, and how does Daisy's response at the party complicate Gatsby's position?",
+          "answer": "Nick treats the intervening years as a fact Gatsby has to reckon with. Gatsby assumes they can resume their former relationship on his terms. Daisy's discomfort suggests he has misjudged what his new life means to her.",
+          "discussion": "Assess the idea that Gatsby brings the confidence of self-invention into a relationship that requires an entirely different kind of agency. Use one action by Gatsby and one reaction from Daisy.",
+          "model": "Changing his name establishes Gatsby's ability to act on an idea about himself. Daisy's unease at the party exposes the limits of that ability when the outcome depends on another person. She assigns her own meaning to the life he has built.",
+          "dialogue": "Viewer: Is Gatsby's confidence here the same quality that helped him reinvent himself?\nPartner: It seems so. He assumes that persistence can bring a chosen future into being.\nViewer: How does Daisy's response change the terms of that assumption?\nPartner: She has her own history, and Gatsby has little room for it in the story he wants her to tell."
+        }
+      }
     },
     {
       "title": "Конфронтация в отеле Plaza",
@@ -164,7 +284,27 @@
           "Once he had the facts, he had the upper hand."
         ]
       ],
-      "dialogue": "Viewer: I thought Gatsby had the upper hand at the start.\nPartner: He did for a moment, until the subject turned to his money.\nViewer: Does that prove Daisy never cared about him?\nPartner: I wouldn't go that far. You can care about two people at different times."
+      "dialogue": "Viewer: I thought Gatsby had the upper hand at the start.\nPartner: He did for a moment, until the subject turned to his money.\nViewer: Does that prove Daisy never cared about him?\nPartner: I wouldn't go that far. You can care about two people at different times.",
+      "variants": {
+        "B1": {
+          "text": "On a hot day, the group goes to the Plaza Hotel. In their room, Gatsby tells Tom that Daisy loves him. He wants Daisy to say she never loved Tom.\n\nTom asks Gatsby where his money comes from. The men argue, and it is hard for Daisy to speak. She tells Gatsby that she loved Tom in the past. This is hard for Gatsby to hear.",
+          "translation": "В жаркий день герои едут в отель «Плаза». В номере Гэтсби говорит Тому, что Дейзи любит его. Он хочет, чтобы Дейзи сказала, что никогда не любила Тома.\n\nТом спрашивает Гэтсби, откуда у него деньги. Мужчины спорят, и Дейзи трудно вставить слово. Она говорит Гэтсби, что когда-то любила Тома. Гэтсби тяжело это услышать.",
+          "listening": "What does Gatsby want Daisy to say? What does Tom ask about when he turns the conversation to Gatsby?",
+          "answer": "Gatsby wants Daisy to say she never loved Tom. Tom questions where Gatsby got his money.",
+          "discussion": "Say what Gatsby wants to hear and what Daisy says. Join your two ideas with but.",
+          "model": "Gatsby wants Daisy to say she never loved Tom, but Daisy says she did love him in the past.",
+          "dialogue": "Viewer: What does Gatsby want Daisy to say?\nPartner: He wants her to say she never loved Tom.\nViewer: Can she say that?\nPartner: No. She says she loved Tom before."
+        },
+        "C1": {
+          "text": "The confrontation at the Plaza brings Gatsby's demand into the open. What he asks of Daisy is a categorical statement about her past. The pressure of the scene comes in part from the fact that her answer is expected to serve as a verdict on the competing claims of both men.\n\nTom changes the terms of the argument by questioning the source of Gatsby's wealth and casting doubt on his respectability. As the men struggle to control the conversation, Daisy acknowledges a history more complicated than the one Gatsby is prepared to accept. The scene makes room for that complexity in what she says, even as the people around her have little patience for it.",
+          "translation": "В отеле «Плаза» Гэтсби открыто выдвигает своё требование. Он ждёт от Дейзи категоричного заявления о её прошлом. Напряжение сцены отчасти связано с тем, что её ответ должен решить, кто из двух мужчин вправе на неё рассчитывать.\n\nТом меняет предмет спора, ставя под сомнение происхождение денег Гэтсби и его порядочность. Пока мужчины пытаются завладеть разговором, Дейзи признаёт, что её прошлое сложнее, чем Гэтсби готов допустить. В её словах эта сложность находит место, хотя окружающие мало расположены её выслушать.",
+          "listening": "Track who sets the terms of the conversation. At what point does Tom redirect the exchange, and how does Daisy's response complicate the terms Gatsby established?",
+          "answer": "Tom redirects the exchange when he challenges the legitimacy of Gatsby's money and position. Daisy's acknowledgment that she once loved Tom challenges the either-or account of her feelings that Gatsby has asked her to endorse.",
+          "discussion": "Analyze one interruption. Explain what argument it cuts off, what agenda it advances, and how it changes the way a listener hears Daisy.",
+          "model": "When Tom raises Gatsby's business dealings, he shifts attention from Daisy's feelings to Gatsby's standing. It turns Daisy into a witness in a contest over reputation, which makes the effort it takes for her to give a qualified answer easier to hear.",
+          "dialogue": "Viewer: When does Tom gain the upper hand?\nPartner: When he moves the conversation onto the source of Gatsby's wealth.\nViewer: Does that answer the question Gatsby puts to Daisy?\nPartner: It puts new pressure on the answer. Daisy is still the only one who can speak to what she felt."
+        }
+      }
     },
     {
       "title": "Авария и разные версии событий",
@@ -187,7 +327,27 @@
           "He offered to take the blame for the mistake."
         ]
       ],
-      "dialogue": "Reporter: Can you confirm whose car it was?\nWitness: I recognized the car, but I couldn't see who was at the wheel.\nReporter: So the owner and the driver could have been different people?\nWitness: Yes. I wouldn't assign blame on the basis of what I saw."
+      "dialogue": "Reporter: Can you confirm whose car it was?\nWitness: I recognized the car, but I couldn't see who was at the wheel.\nReporter: So the owner and the driver could have been different people?\nWitness: Yes. I wouldn't assign blame on the basis of what I saw.",
+      "variants": {
+        "B1": {
+          "text": "On the way back from the city, a yellow car hits Myrtle near the garage. She dies. People recognize Gatsby's car. George Wilson believes Gatsby is responsible.\n\nLater, Gatsby tells Nick that Daisy was driving. Gatsby wants to protect her. He is ready to say that he was the driver.",
+          "translation": "На обратном пути из города жёлтая машина сбивает Миртл возле гаража. Миртл погибает. Люди узнают машину Гэтсби. Джордж Уилсон считает, что за случившееся отвечает Гэтсби.\n\nПозже Гэтсби говорит Нику, что за рулём была Дейзи. Он хочет её защитить. Гэтсби готов сказать, что сам вёл машину.",
+          "listening": "Whose car hits Myrtle? Who does Gatsby tell Nick was driving?",
+          "answer": "It is Gatsby's car. Gatsby tells Nick that Daisy was driving.",
+          "discussion": "Retell the accident in three short sentences. Use saw, thought and told.",
+          "model": "People saw a yellow car. Wilson thought Gatsby was responsible. Gatsby told Nick that Daisy was driving.",
+          "dialogue": "Reporter: Did you see the yellow car?\nWitness: Yes, I saw it near the garage.\nReporter: Could you see who was driving?\nWitness: No. I could only see the car."
+        },
+        "C1": {
+          "text": "After Myrtle's death, the recognizable car provides a point of agreement from which several incompatible accounts emerge. An observation about the vehicle is soon treated as evidence about the person behind the wheel. Wilson's conclusion gains its force from the certainty of the identification, even though that identification establishes only whose car it was.\n\nGatsby's private account to Nick changes the evidential picture. It identifies Daisy as the driver and reveals that he is prepared to assume responsibility publicly. The sequence turns on a gap between what can be established, what different people are persuaded to believe, and what someone is willing to say to protect another person.",
+          "translation": "После гибели Миртл все сходятся в том, какую машину видели, но из этого общего наблюдения рождается несколько несовместимых версий. Сведения о машине вскоре начинают считать доказательством того, кто сидел за рулём. Уверенность, с которой опознали машину, придаёт убедительность выводу Уилсона, хотя опознание устанавливает только её владельца.\n\nРассказ Гэтсби Нику с глазу на глаз меняет картину. Из него следует, что за рулём была Дейзи, а сам Гэтсби готов публично взять на себя ответственность. Для сцены важен разрыв между тем, что можно установить, тем, в чём удаётся убедить разных людей, и тем, что человек готов сказать ради защиты другого.",
+          "listening": "Identify what each speaker can establish firsthand. At which point does identifying the car become a claim about the driver, and whose account calls that inference into question?",
+          "answer": "The witnesses can describe the car, and identifying it links it to Gatsby as the owner. Wilson comes to treat that link as proof of Gatsby's responsibility. Gatsby's account to Nick places Daisy at the wheel and exposes the gap in that inference.",
+          "discussion": "Give a brief account suitable for a news report. Attribute each claim and explain how the wording can distinguish observation, inference and testimony.",
+          "model": "Witnesses reported seeing Gatsby's yellow car. Wilson inferred that Gatsby was responsible, but Gatsby privately told Nick that Daisy had been driving. Naming the source at each step makes it possible to assess how much weight the claim carries.",
+          "dialogue": "Reporter: How far does the witness's evidence go?\nPartner: It identifies the vehicle. The witness was unable to identify the driver.\nReporter: So how should we present Wilson's account?\nPartner: Attribute the conclusion to Wilson and make clear what he based it on."
+        }
+      }
     },
     {
       "title": "Последствия и финал",
@@ -210,7 +370,27 @@
           "She became disillusioned with the industry after that experience."
         ]
       ],
-      "dialogue": "Viewer: What does the green light mean at the end?\nPartner: To me it represents a future that always seems within reach.\nViewer: I read it more as a connection to the past.\nPartner: Both readings fit. Which moment supports yours most clearly?"
+      "dialogue": "Viewer: What does the green light mean at the end?\nPartner: To me it represents a future that always seems within reach.\nViewer: I read it more as a connection to the past.\nPartner: Both readings fit. Which moment supports yours most clearly?",
+      "variants": {
+        "B1": {
+          "text": "Gatsby waits at home, hoping Daisy will call. When the phone rings, the caller is Nick. Wilson comes to Gatsby's house and kills him.\n\nAfter Gatsby's death, Nick tries to get people to come to the funeral. Very few people come. At the end, Nick remembers Gatsby looking across the water at a green light near Daisy's home.",
+          "translation": "Гэтсби ждёт дома и надеется, что Дейзи позвонит. Когда телефон звонит, оказывается, что это Ник. Уилсон приходит к Гэтсби домой и убивает его.\n\nПосле смерти Гэтсби Ник пытается собрать людей на похороны. Приходит совсем мало людей. В финале Ник вспоминает, как Гэтсби смотрел через воду на зелёный огонёк возле дома Дейзи.",
+          "listening": "Who does Gatsby hope will call? Who actually calls?",
+          "answer": "Gatsby hopes Daisy will call. Nick is the person who actually calls.",
+          "discussion": "Compare Gatsby's parties with his funeral. How does the change make you feel about him?",
+          "model": "His parties were full of people, but very few came to his funeral. That makes me feel sad for him. He knew many people and had very few close friends.",
+          "dialogue": "Viewer: Who was on the phone?\nPartner: It was Nick.\nViewer: What was Gatsby hoping for?\nPartner: He hoped to hear from Daisy."
+        },
+        "C1": {
+          "text": "The call Gatsby awaits gathers his hopes into one small event. When it comes from Nick, the distance between Gatsby's expectation and Daisy's actions becomes painfully clear. After Gatsby's death, Nick's attempts to gather mourners expose a similar distance between the crowds who enjoyed his hospitality and the few willing to show up for him.\n\nNick's final narration moves from Gatsby's particular longing to a shared pattern of desire. The green light can promise a future while fixing attention on a place associated with the past. The ending holds both meanings together, inviting us to consider how much of the future Gatsby imagined was shaped by his wish to recover something he believed he had lost.",
+          "translation": "Один звонок, которого ждёт Гэтсби, вмещает все его надежды. Когда звонит Ник, особенно остро ощущается разрыв между ожиданиями Гэтсби и поступками Дейзи. После смерти Гэтсби попытки Ника собрать людей на похороны выявляют похожий разрыв между толпами, пользовавшимися гостеприимством Гэтсби, и теми немногими, кто готов прийти проститься с ним.\n\nВ финальном рассказе Ник переходит от тоски Гэтсби к надеждам, знакомым многим. Зелёный огонёк может обещать будущее и одновременно приковывать взгляд к месту, связанному с прошлым. Финал удерживает оба смысла и предлагает задуматься, насколько воображаемое Гэтсби будущее определялось желанием вернуть то, что он считал потерянным.",
+          "listening": "Listen for the shift in pronouns in the closing narration. Whose experience is being described at first, and what changes when Nick includes himself and his audience?",
+          "answer": "The closing begins with Gatsby's pursuit. As the narration widens to include Nick and the listener, his pursuit becomes a way of thinking about the tension between wanting a future and remaining attached to the past.",
+          "discussion": "Give a one-minute interpretation of the ending. Put the phone call in conversation with the green light, and explain where the two images support or complicate each other.",
+          "model": "The phone is a concrete object onto which Gatsby projects the hope of a return. The green light performs a similar function at a distance, although the narration allows it to outlive his specific relationship with Daisy. Once Nick widens the frame, Gatsby's persistence can look both deeply human and tragically resistant to evidence.",
+          "dialogue": "Viewer: Does the green light lose its meaning when the expected call never comes?\nPartner: It loses some of its promise for Gatsby. Nick still sees something in the act of reaching for it.\nViewer: Something he recognizes in himself as well?\nPartner: Yes. The ending draws him, and eventually us, into the thought he first expressed through Gatsby."
+        }
+      }
     }
   ]
 }
