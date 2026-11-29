@@ -38,7 +38,7 @@ function ResourceCatalog() {
   return <>
     <Heading title="Ресурсы" label="Чтение и аудирование" detail="Полезные сайты и занятия, которые помогают превратить прочитанное в собственную речь." />
     <div className="resource-catalog">
-      <section aria-labelledby="bookshelf-title" className="resource-catalog">
+      <section aria-labelledby="bookshelf-title" className="bookshelf-grid">
         <h2 id="bookshelf-title">Книги и рассказы</h2>
         <article className="resource">
           <p className="kicker">Роман · F. Scott Fitzgerald</p>

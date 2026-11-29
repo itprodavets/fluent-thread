@@ -45,7 +45,7 @@ function MobileNav({ page }: { page: Page }) {
     <dialog ref={menu} className="mobile-section-dialog" id="mobile-sections" aria-labelledby="mobile-section-title"
       onClick={event => { if (event.target === event.currentTarget) event.currentTarget.close(); }}>
       <div className="mobile-section-panel">
-        <header><h2 id="mobile-section-title">Все разделы</h2>
+        <header><h2 id="mobile-section-title">Другие разделы</h2>
           <button type="button" aria-label="Закрыть разделы" onClick={() => menu.current?.close()}><Icon name="close" /></button>
         </header>
         <nav aria-label="Дополнительные разделы">
