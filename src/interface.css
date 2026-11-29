@@ -164,7 +164,7 @@
   .mobile-section-actions > button { flex: 1 1 auto; }
   .mobile-shortcut-status { margin-bottom: 12px; color: var(--muted); font-size: .875rem; }
   .mobile-section-group h3 { margin: 0 0 6px 2px; color: var(--muted); font-size: .8125rem; }
-  .mobile-section-group ul {
+  .mobile-section-group :is(ul, ol) {
     margin: 0;
     padding: 3px;
     list-style: none;
@@ -189,6 +189,24 @@
   .mobile-shortcut-choice:has(:checked) { background: var(--interface-active); }
   .mobile-shortcut-choice:has(:disabled) { color: var(--muted); cursor: default; }
   .mobile-shortcut-choice input { width: 18px; height: 18px; margin: 0; accent-color: var(--mint); }
+  .mobile-shortcut-order { margin-bottom: 18px; }
+  .mobile-shortcut-order li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 44px 44px;
+    align-items: center;
+    gap: 6px;
+    padding: 4px;
+  }
+  .mobile-shortcut-order li > span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    overflow-wrap: anywhere;
+    font-size: .9375rem;
+  }
+  .mobile-shortcut-order li > span .icon { color: var(--mint); }
+  .mobile-shortcut-order button { padding: 0; font-size: 1.125rem; }
+  .mobile-shortcut-order button[aria-disabled="true"] { opacity: .45; cursor: default; }
   .mobile-section-group .mobile-section-arrow { width: 16px; height: 16px; }
   #screen .account-sections { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

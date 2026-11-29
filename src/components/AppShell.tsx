@@ -76,6 +76,14 @@ function MobileNav({ page }: { page: Page }) {
     else if (!full) saveShortcuts([...shortcuts, entry]);
   }
 
+  function moveShortcut(index: number, direction: -1 | 1) {
+    const target = index + direction;
+    if (target < 0 || target >= shortcuts.length) return;
+    const next = [...shortcuts];
+    [next[index], next[target]] = [next[target], next[index]];
+    saveShortcuts(next);
+  }
+
   const sections = mobileSections.map(section => {
     const links = section.links.filter(entry => editing || !pinned.has(entry.page));
     if (!links.length) return null;
@@ -118,6 +126,17 @@ function MobileNav({ page }: { page: Page }) {
           <p className="mobile-shortcut-status" role="status">
             Закреплено {shortcuts.length} из {shortcutLimit}. {full ? 'Сними отметку, чтобы выбрать другой раздел.' : 'Выбери, что закрепить.'}
           </p>
+          {shortcuts.length > 1 && <section className="mobile-section-group mobile-shortcut-order" aria-labelledby="shortcut-order-title">
+            <h3 id="shortcut-order-title">Порядок слева направо</h3>
+            <ol>{shortcuts.map((entry, index) => <li key={entry.page}>
+              <span><Icon name={entry.icon} />{entry.label}</span>
+              <button type="button" aria-label={entry.label + ' — переместить левее'} aria-disabled={index === 0}
+                onClick={() => moveShortcut(index, -1)}>←</button>
+              <button type="button" aria-label={entry.label + ' — переместить правее'} aria-disabled={index === shortcuts.length - 1}
+                onClick={() => moveShortcut(index, 1)}>→</button>
+            </li>)}</ol>
+            <p className="sr-only" role="status">{shortcuts.map(entry => entry.label).join(', ')}</p>
+          </section>}
           <div className="mobile-shortcut-options" role="group" aria-label="Разделы для закрепления">{sections}</div>
         </> : <nav aria-label="Дополнительные разделы">{sections}</nav>}
       </div>
