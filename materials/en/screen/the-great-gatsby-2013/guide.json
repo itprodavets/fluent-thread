@@ -1,0 +1,216 @@
+{
+  "title": "The Great Gatsby",
+  "year": 2013,
+  "level": "B2–C1",
+  "description": "От рассказа Ника в лечебнице до финала. Тренируем понимание быстрой речи, намёков, социальных различий и мотивов героев.",
+  "book": "https://www.gutenberg.org/ebooks/64317",
+  "chapters": [
+    {
+      "title": "Ник начинает рассказ",
+      "cue": "Первая беседа в лечебнице и переезд Ника на Лонг-Айленд.",
+      "text": "Nick Carraway tells the story after its events. A doctor encourages him to write about Gatsby. In the summer of 1922, Nick moves east to work in finance and rents a modest house next to an enormous estate. He is close to the wealthy people he describes, yet he keeps a certain distance from their world.",
+      "translation": "Ник Каррауэй рассказывает историю уже после описываемых событий. Врач предлагает ему написать о Гэтсби. Летом 1922 года Ник переезжает на восток, чтобы работать в сфере финансов, и снимает скромный дом рядом с огромной усадьбой. Он близок к состоятельным людям, которых описывает, но держится несколько в стороне от их мира.",
+      "listening": "What does the doctor suggest? What does Nick go east to do? Notice when the voice is narration and when someone is speaking in the room.",
+      "answer": "The doctor suggests writing about Gatsby. Nick goes east to work in the bond business. The film switches between the later narrator and the younger Nick who takes part in the events.",
+      "discussion": "Does hearing the story in retrospect make you trust Nick more? Give one reason for each side.",
+      "model": "In retrospect, Nick can connect events he didn't understand at the time. On the other hand, his loyalty to Gatsby may shape which details he chooses to include.",
+      "phrases": [
+        [
+          "in retrospect",
+          "оглядываясь назад",
+          "In retrospect, I had missed the first warning sign."
+        ],
+        [
+          "keep your distance",
+          "держаться на расстоянии",
+          "I tried to keep my distance from the argument."
+        ]
+      ],
+      "dialogue": "Viewer: Why does Nick tell the story years later?\nPartner: He can finally see the pattern, but time can also change a memory.\nViewer: So, in retrospect, he understands more and may remember less accurately.\nPartner: Exactly. Listen for the difference between what he saw and what he concluded."
+    },
+    {
+      "title": "Ужин у Бьюкененов и поездка в город",
+      "cue": "Ужин у Дейзи и Тома, звонок во время ужина и встреча с Миртл.",
+      "text": "At dinner, an unexpected call disrupts the family's display of ease. Tom is having an affair with Myrtle Wilson, whose husband runs a garage near the ash heaps. Tom brings Nick into that second world. The trip shows how much power Tom has over people whose lives look nothing like his own.",
+      "translation": "За ужином неожиданный звонок нарушает видимость семейного благополучия. У Тома роман с Миртл Уилсон, чей муж держит гараж возле зольных отвалов. Том знакомит Ника с этой стороной своей жизни. Поездка показывает, как велика власть Тома над людьми, которые живут совсем иначе, чем он.",
+      "listening": "What interrupts dinner, and what does Jordan help Nick understand? During the trip, which relationships are actually stated, and which have to be inferred?",
+      "answer": "A telephone call interrupts dinner. Jordan helps Nick understand that Tom is seeing another woman. In the city scenes, Tom and Myrtle's affair is clear, while George's knowledge of their relationship is uncertain.",
+      "discussion": "Describe a scene where someone is trying to keep up appearances. What gives them away?",
+      "model": "The dinner looks relaxed at first, but the call changes the atmosphere. Daisy's reaction suggests something is wrong even before anyone explains it to Nick.",
+      "phrases": [
+        [
+          "keep up appearances",
+          "сохранять видимость благополучия",
+          "They kept up appearances even after the partnership broke down."
+        ],
+        [
+          "give something away",
+          "выдать что-либо",
+          "The pause gave away how nervous he was."
+        ]
+      ],
+      "dialogue": "Viewer: Everyone was smiling when the phone rang. What changed?\nPartner: The mood did. They were trying to keep up appearances, but the call gave them away.\nViewer: Which detail gave them away for you?\nPartner: The way the conversation stopped and nobody wanted to explain why."
+    },
+    {
+      "title": "Вечеринка и знакомство с Гэтсби",
+      "cue": "Приглашение Ника и первый разговор с хозяином вечеринки.",
+      "text": "At Gatsby's mansion, Nick hears guests trade stories about a host many of them have never met. He finally speaks to Gatsby without realizing who he is. The encounter changes the tone: the man himself is much more measured than the rumors surrounding him.",
+      "translation": "В особняке Гэтсби Ник слышит, как гости обмениваются историями о хозяине, которого многие даже не встречали. Наконец он разговаривает с самим Гэтсби, не понимая, кто перед ним. Тон меняется: сам Гэтсби ведёт себя куда сдержаннее, чем можно было бы подумать по слухам о нём.",
+      "listening": "Which claims come from guests, and how do they signal that the information is second-hand? What tells Nick who he has been speaking to?",
+      "answer": "The colorful stories come from guests and are presented as things they have heard. Gatsby introduces himself after Nick admits he hasn't met the host.",
+      "discussion": "How would you describe Gatsby's first impression without presenting a rumor as a fact?",
+      "model": "He comes across as composed and attentive. Several guests claim he has a shady past, but at that point the film gives Nick no way to verify what they say.",
+      "phrases": [
+        [
+          "come across as",
+          "производить впечатление",
+          "She comes across as calm even when the discussion gets heated."
+        ],
+        [
+          "take it with a grain of salt",
+          "относиться к этому с долей скепсиса",
+          "I heard the same rumor, but I'd take it with a grain of salt."
+        ]
+      ],
+      "dialogue": "Viewer: Apparently, the host has a dangerous past.\nPartner: I'd take that with a grain of salt. Have you actually met him?\nViewer: I have now. He comes across as surprisingly calm.\nPartner: Put your own impression first, then mention what others claim."
+    },
+    {
+      "title": "Прошлое Гэтсби и просьба к Нику",
+      "cue": "Поездка в Нью-Йорк, обед и рассказ Джордан о Дейзи.",
+      "text": "Gatsby presents Nick with a polished version of his past and introduces him to a business associate. Jordan then supplies a missing piece: Gatsby and Daisy knew each other before Daisy married Tom. Gatsby wants Nick to invite Daisy over, giving him a chance to meet her again.",
+      "translation": "Гэтсби преподносит Нику тщательно выстроенную версию своего прошлого и знакомит его с деловым партнёром. Затем Джордан сообщает недостающую деталь: Гэтсби и Дейзи были знакомы ещё до её замужества. Гэтсби хочет, чтобы Ник пригласил Дейзи к себе и дал ему возможность снова с ней встретиться.",
+      "listening": "Separate Gatsby's account of his background from Jordan's story. What favor does Gatsby ask for indirectly, and why is Nick a convenient person to ask?",
+      "answer": "Gatsby gives an impressive account of his background. Jordan explains his prewar relationship with Daisy. Gatsby wants Nick, Daisy's cousin and his next-door neighbor, to arrange a discreet meeting.",
+      "discussion": "Ask someone for a sensitive favor without putting them on the spot. Then explain why a character might choose to ask indirectly.",
+      "model": "Would you be comfortable inviting her over for tea? I'd like to see her again, but I don't want to put either of you on the spot.",
+      "phrases": [
+        [
+          "put someone on the spot",
+          "поставить кого-либо в неловкое положение",
+          "I didn't want to put you on the spot in front of your team."
+        ],
+        [
+          "get someone to do something",
+          "добиться, чтобы кто-то что-то сделал",
+          "He got a mutual friend to arrange the meeting."
+        ]
+      ],
+      "dialogue": "Neighbor: Would you feel comfortable arranging a short meeting?\nFriend: Maybe. Are you asking me to keep anything from her?\nNeighbor: I don't want to put you on the spot. If it feels awkward, I'll ask her myself.\nFriend: In that case, I'd prefer you to speak to her directly."
+    },
+    {
+      "title": "Чай у Ника и визит в особняк",
+      "cue": "Встреча под дождём, часы и экскурсия по дому Гэтсби.",
+      "text": "The reunion begins awkwardly. Wealth and careful planning can't spare Gatsby from being nervous in front of Daisy. At his mansion, he shows her the life he has built. The visit is warm and intimate, yet part of it feels like a performance designed for an audience of one.",
+      "translation": "Встреча начинается неловко. Ни богатство, ни тщательная подготовка не избавляют Гэтсби от волнения перед Дейзи. В особняке он показывает ей жизнь, которую выстроил. Визит становится тёплым и личным, но местами напоминает представление для одного зрителя.",
+      "listening": "How does the conversation change after the awkward beginning? What do pauses and short answers communicate? Why might Daisy's reaction to the shirts be about more than the shirts?",
+      "answer": "Conversation becomes less formal and both characters relax. At first, pauses signal tension. One plausible interpretation is that the shirts make Daisy think about lost time or an imagined life together.",
+      "discussion": "Discuss an ambiguous reaction. Use may have or might have and cite a detail from the scene.",
+      "model": "She may have been overwhelmed by how much had changed. The clothes are tangible, but her reaction feels too strong to be merely about their beauty.",
+      "phrases": [
+        [
+          "break the ice",
+          "разрядить неловкость при встрече",
+          "A small joke helped break the ice."
+        ],
+        [
+          "read too much into something",
+          "придавать чему-либо чрезмерное значение",
+          "I wouldn't read too much into one awkward pause."
+        ]
+      ],
+      "dialogue": "Viewer: That meeting was painfully quiet at first.\nPartner: A small joke might have broken the ice.\nViewer: When she started crying, I thought she regretted everything.\nPartner: You might be reading too much into it. What else could she have felt?"
+    },
+    {
+      "title": "Откуда он пришёл и чего ждёт от Дейзи",
+      "cue": "История Джеймса Гэтца, вечеринка с Томом и Дейзи, разговор о прошлом.",
+      "text": "The story reveals Gatsby's reinvention and how his ambition took shape. Tom is suspicious of him, while Daisy feels less at ease at Gatsby's party than Gatsby expected. He still believes their future depends on making their shared past the only version of events that matters.",
+      "translation": "История раскрывает, как Гэтсби создал себе новую личность и откуда взялись его амбиции. Том относится к нему с подозрением, а Дейзи чувствует себя на вечеринке Гэтсби менее свободно, чем он ожидал. Он по-прежнему верит, что их будущее возможно, лишь если решающим останется их общее прошлое.",
+      "listening": "What did the younger Gatsby change about his identity? Compare Daisy's response to the party with Gatsby's expectations. What past does he want her to set aside?",
+      "answer": "He changes his name and builds a new identity. Daisy does not feel entirely at home at the party. Gatsby wants her marriage to Tom to count for nothing emotionally.",
+      "discussion": "Explain the gap between Gatsby's dream and what Daisy seems able to promise.",
+      "model": "He wants to pick up where they left off, as if the intervening years could be erased. Daisy can be drawn to him without being able to share that account of her past.",
+      "phrases": [
+        [
+          "reinvent yourself",
+          "создать себя заново",
+          "After leaving finance, he reinvented himself as a designer."
+        ],
+        [
+          "pick up where we left off",
+          "продолжить с того места, где остановились",
+          "Can we pick up where we left off yesterday?"
+        ]
+      ],
+      "dialogue": "Viewer: Is it possible to pick up where you left off after five years?\nPartner: The friendship might come back, but both people may have changed.\nViewer: Even if one of them has reinvented himself?\nPartner: Especially then. You have to get to know each other again."
+    },
+    {
+      "title": "Конфронтация в отеле Plaza",
+      "cue": "Жаркий день и ссора в номере отеля.",
+      "text": "The private affair becomes an open confrontation. Gatsby wants Daisy to deny that she ever loved Tom, while Tom questions Gatsby's status and business dealings. Daisy cannot give Gatsby the simple declaration he needs. Listen for how quickly the subject changes from love to money, reputation and belonging.",
+      "translation": "Тайный роман превращается в открытое столкновение. Гэтсби хочет, чтобы Дейзи сказала, что никогда не любила Тома, а Том ставит под сомнение положение Гэтсби и его деловые связи. Дейзи не может произнести простое признание, которого ждёт Гэтсби. Обрати внимание, как быстро разговор переходит от любви к деньгам, репутации и принадлежности к кругу Тома.",
+      "listening": "What exactly does Gatsby want Daisy to say? What line of attack does Tom use when the conversation turns against Gatsby? Replay a short exchange and mark the interruptions.",
+      "answer": "Gatsby wants her to say she never loved Tom. Tom undermines Gatsby's claims to respectability and brings up his alleged illegal business. Daisy's response acknowledges a more complicated past.",
+      "discussion": "Disagree with an all-or-nothing claim. Acknowledge one valid point and challenge the conclusion.",
+      "model": "I see why you want a clear answer, but that doesn't mean her feelings have always been the same. The evidence points to a more complicated story.",
+      "phrases": [
+        [
+          "call someone's bluff",
+          "разоблачить чей-либо блеф",
+          "She called his bluff by asking him to show the agreement."
+        ],
+        [
+          "have the upper hand",
+          "иметь преимущество",
+          "Once he had the facts, he had the upper hand."
+        ]
+      ],
+      "dialogue": "Viewer: I thought Gatsby had the upper hand at the start.\nPartner: He did for a moment, until the subject turned to his money.\nViewer: Does that prove Daisy never cared about him?\nPartner: I wouldn't go that far. You can care about two people at different times."
+    },
+    {
+      "title": "Авария и разные версии событий",
+      "cue": "Обратная дорога, гараж Уилсона и разговор с Ником у дома Бьюкененов.",
+      "text": "Myrtle is struck by Gatsby's car. Owning the car and driving it are two different things. Gatsby later tells Nick who was at the wheel and signals that he is willing to protect her. The characters act on different versions of the same event, with serious consequences.",
+      "translation": "Миртл сбивает машина Гэтсби. Владелец машины и человек за рулём — не обязательно одно лицо. Позже Гэтсби рассказывает Нику, кто вёл машину, и даёт понять, что готов защитить её. Герои действуют исходя из разных версий одного события, и это приводит к серьёзным последствиям.",
+      "listening": "Who owns the car, who was driving, and what does Wilson believe? Listen for the difference between a statement of fact and an assumption.",
+      "answer": "Gatsby owns the car, Daisy was driving, and Wilson comes to believe Gatsby was responsible. Gatsby is prepared to take the blame rather than expose Daisy.",
+      "discussion": "Retell the incident in three sentences using reportedly, assumed and turned out. Keep each person's knowledge separate.",
+      "model": "Witnesses reportedly saw a yellow car. Wilson assumed that the owner had been driving it. It turned out that Daisy had been at the wheel.",
+      "phrases": [
+        [
+          "be at the wheel",
+          "быть за рулём",
+          "We know whose car it was, but who was at the wheel?"
+        ],
+        [
+          "take the blame",
+          "взять вину на себя",
+          "He offered to take the blame for the mistake."
+        ]
+      ],
+      "dialogue": "Reporter: Can you confirm whose car it was?\nWitness: I recognized the car, but I couldn't see who was at the wheel.\nReporter: So the owner and the driver could have been different people?\nWitness: Yes. I wouldn't assign blame on the basis of what I saw."
+    },
+    {
+      "title": "Последствия и финал",
+      "cue": "Гэтсби ждёт звонка, затем Ник пытается собрать людей на похороны.",
+      "text": "Gatsby still hopes Daisy will call. Wilson finds him at his home and kills him. Nick is shocked by how quickly people disappear after Gatsby's death. The closing narration returns to Gatsby's hope and to the pull of the past, which the film repeatedly associates with the green light across the water.",
+      "translation": "Гэтсби всё ещё надеется, что Дейзи позвонит. Уилсон находит его дома и убивает. Ника потрясает, как быстро после смерти Гэтсби все исчезают. В финальном рассказе Ник возвращается к надежде Гэтсби и власти прошлого, с которыми фильм неоднократно связывает зелёный огонёк на другом берегу.",
+      "listening": "Who was actually calling in the pool sequence? How does the word choice in the closing narration make the story about more than one person's romance?",
+      "answer": "The caller is Nick. The ending broadens Gatsby's longing into a reflection on human hope and our tendency to keep returning to the past.",
+      "discussion": "Give a one-minute review. Trace a change in Nick's attitude, connect the green light to that change, and defend your reading with two moments from the film.",
+      "model": "Nick moves from curiosity to disillusionment. Early on, the light embodies Gatsby's certainty that his dream is within reach. By the end, it also suggests that a person can spend years reaching for a past that never truly returns.",
+      "phrases": [
+        [
+          "within reach",
+          "в пределах досягаемости",
+          "For a moment, the goal seemed within reach."
+        ],
+        [
+          "be disillusioned with",
+          "разочароваться в",
+          "She became disillusioned with the industry after that experience."
+        ]
+      ],
+      "dialogue": "Viewer: What does the green light mean at the end?\nPartner: To me it represents a future that always seems within reach.\nViewer: I read it more as a connection to the past.\nPartner: Both readings fit. Which moment supports yours most clearly?"
+    }
+  ]
+}

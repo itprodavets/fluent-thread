@@ -6,7 +6,7 @@ import { Icon } from './Icon';
 import { ProfileSummary } from './ProfileSummary';
 import { LocalStorageNotice } from './LocalStorageNotice';
 
-const destinations = ['today', 'map', 'materials', 'resources', 'schools', 'progress'] as const;
+const destinations = ['today', 'map', 'materials', 'resources', 'screen', 'schools', 'progress'] as const;
 
 export function AppShell({ page, children }: { page: Page; children: ReactNode }) {
   return <div className="app-shell">
