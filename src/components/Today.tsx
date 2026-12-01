@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { lazy, useEffect, useMemo, useState } from 'react';
 import { useWorkspace } from '../context';
 import { readRecentLapses } from '../domain/anki-history';
 import type { RecentLapse } from '../domain/anki-history';
@@ -6,7 +6,6 @@ import { reviewKey } from '../domain/anki-model';
 import { dialogueMistakes, dialogueMistakesHash } from '../domain/dialogue-mistakes';
 import { localDay } from '../domain/model';
 import { lessonReviewHash, lessonReviewQueue } from '../domain/lesson-review';
-import { LessonReview } from './LessonReview';
 import { addExample } from '../domain/sample-study';
 import { createLearningSession, currentLearningSession, lapseWindow, practiceWeek, selectLearningTargets, wordCount } from '../domain/learning-session';
 import type { Budget } from '../domain/learning-session';
@@ -14,6 +13,8 @@ import { TopicStudio } from './TopicStudio';
 import { LearningSession } from './LearningSession';
 import { Icon } from './Icon';
 import { LanguageLabel } from './Language';
+
+const LessonReview = lazy(() => import('./LessonReview').then(module => ({ default: module.LessonReview })));
 
 function LearningPath() {
   return <div className="learning-path" aria-label="Порядок занятия"><span className="path-eyebrow">КАК ПОСТРОЕНО ЗАНЯТИЕ</span>
