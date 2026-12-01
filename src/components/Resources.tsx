@@ -10,10 +10,12 @@ const BookChapter = lazy(() => import('./BookChapter').then(module => ({ default
 
 const BookContents = lazy(() => import('./BookChapter').then(module => ({ default: module.BookContents })));
 const AcademicWordList = lazy(() => import('./AcademicWordList').then(module => ({ default: module.AcademicWordList })));
+const AcademicWordStudy = lazy(() => import('./AcademicWordStudy').then(module => ({ default: module.AcademicWordStudy })));
 const academicWordListHref = '#resources/academic-word-list';
 
 export function Resources() {
-  const academicSublist = location.hash.match(/^#resources\/academic-word-list(?:\/(10|[1-9]))?$/);
+  const academicSublist = location.hash.match(/^#resources\/academic-word-list(?:\/(10|[1-9])(\/study)?)?$/);
+  if (academicSublist?.[2]) return <AcademicWordStudy number={Number(academicSublist[1])} href={academicWordListHref} />;
   if (academicSublist) return <AcademicWordList number={Number(academicSublist[1] ?? 1)} href={academicWordListHref} />;
   const number = gatsbyChapterNumber(location.hash);
   if (number) return <BookChapter number={number} />;

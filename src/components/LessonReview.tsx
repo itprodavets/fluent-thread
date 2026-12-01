@@ -2,12 +2,13 @@ import { materialRecallContent } from '../domain/material-review';
 import { useEffect, useRef, useState } from 'react';
 import { useWorkspace } from '../context';
 import { academicCardForReview } from '../domain/academic-word-content';
+import { academicReviewFor, rateAcademicWord } from '../domain/academic-review';
 import { assessTeacherPhrase } from '../domain/lesson-practice';
 import { lessonReviewQueue, lessonWordReviewDue } from '../domain/lesson-review';
 import type { Topic, Word } from '../domain/model';
 import { stopSpeaking } from '../domain/voice.js';
-import { Fold, Heading, VoiceButtons, SourceLink } from './common';
-import { ContextSentence, ContextualWordBack } from './ContextualWordCard';
+import { Heading, VoiceButtons, SourceLink } from './common';
+import { AcademicReviewCard } from './AcademicReviewCard';
 import { MaterialReview } from './MaterialReview';
 import { ReadableMaterial } from './ReadableMaterial';
 import type { Resource } from '../domain/model';
@@ -19,12 +20,27 @@ import { mistakeReviewMoved } from '../domain/dialogue-mistakes';
 const nextReviewDate = new Intl.DateTimeFormat('ru', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
 const sources = (topics: Topic[]) => topics.map(topic => topic.title).join(' · ');
 
-function ReviewCard({ word, topics, refresh }: { word: Word; topics: Topic[]; refresh: (now: number) => void }) {
+type WordReviewProps = { word: Word; topics: Topic[]; refresh: (now: number) => void };
+
+function AcademicDailyReviewCard({ word, topics, refresh }: WordReviewProps) {
+  const { study, update } = useWorkspace();
+  const card = academicCardForReview(word, topics);
+  if (!card) return <ReviewCard word={word} topics={topics} refresh={refresh} />;
+  return <>
+    <p className="sub">{sources(topics)}</p>
+    <AcademicReviewCard card={card} word={word} review={academicReviewFor(word, study.results[word.id])}
+      rate={async rating => {
+        const now = Date.now();
+        if (await update(current => current.language === 'en' ? rateAcademicWord(current, word.id, rating, now) : current)) refresh(now);
+      }} />
+  </>;
+}
+
+function ReviewCard({ word, topics, refresh }: WordReviewProps) {
   const { update } = useWorkspace();
   const [revealed, reveal] = useState(false);
   const [saving, setSaving] = useState(false);
   const prompt = useRef<HTMLHeadingElement>(null);
-  const context = academicCardForReview(word, topics);
   useEffect(() => {
     prompt.current?.focus({ preventScroll: true });
     return stopSpeaking;
@@ -44,17 +60,12 @@ function ReviewCard({ word, topics, refresh }: { word: Word; topics: Topic[]; re
 
   return <article className="resource daily-review-card">
     <p className="sub">{sources(topics)}</p>
-    {context ? !revealed && <>
-      <h2 ref={prompt} tabIndex={-1}><ContextSentence card={context} cloze /></h2>
-      <Fold title="Подсказка"><p>{context.meaning}</p></Fold>
-    </> : <h2 ref={prompt} tabIndex={-1}>{word.meaning}</h2>}
+    <h2 ref={prompt} tabIndex={-1}>{word.meaning}</h2>
     {revealed ? <>
       <div className="lesson-recall-answer">
-        {context ? <ContextualWordBack card={context} /> : <>
-          <p><strong lang={word.language}>{word.title}</strong></p>
-          {word.example && <p lang={word.language}>{word.example}</p>}
-          <VoiceButtons text={word.title} language={word.language} />
-        </>}
+        <p><strong lang={word.language}>{word.title}</strong></p>
+        {word.example && <p lang={word.language}>{word.example}</p>}
+        <VoiceButtons text={word.title} language={word.language} />
         <WordExamples word={word} />
       </div>
       <div className="actions daily-review-actions">
@@ -87,10 +98,13 @@ export function LessonReview() {
   const { all: due, nextAt } = lessonReviewQueue(study, now);
   type MistakeItem = Extract<typeof due[number], {kind:'mistake'}>;
   const [heldMistake, holdMistake] = useState<MistakeItem>();
-  const itemId = (item: typeof due[number]) => item.kind === 'word' ? item.word.id : item.kind === 'material' ? item.resource.id : 'mistake:' + item.mistake.id;
-  const itemTitle = (item: typeof due[number]) => item.kind === 'word' ? item.word.meaning : item.kind === 'material' ? item.resource.title : item.mistake.scenario.title;
+  const itemId = (item: typeof due[number]) => item.kind === 'word' ? (item.academic ? 'academic:' + item.word.id : item.word.id)
+    : item.kind === 'material' ? item.resource.id : 'mistake:' + item.mistake.id;
+  const itemTitle = (item: typeof due[number]) => item.kind === 'word' ? (item.academic ? item.word.title : item.word.meaning)
+    : item.kind === 'material' ? item.resource.title : item.mistake.scenario.title;
   const candidate = due.find(item => itemId(item) === selectedId) ?? due[0];
   const selected = heldMistake ?? candidate;
+  const WordReview = selected?.kind === 'word' && selected.academic ? AcademicDailyReviewCard : ReviewCard;
   // Keep the checked answer visible after its due date moves out of the queue.
   useEffect(() => { if (!heldMistake && candidate?.kind === 'mistake') holdMistake(candidate); }, [heldMistake, candidate]);
 
@@ -113,7 +127,7 @@ export function LessonReview() {
     <p className="sub" role="status">{due.length ? 'К повторению: ' + due.length : 'Сейчас карточек к повторению нет.'}</p>
     {selected ? <>
       <div ref={cardArea}>{selected.kind === 'word'
-        ? <ReviewCard key={selected.word.id} word={selected.word} topics={selected.topics} refresh={timestamp => { setNow(timestamp); select(''); }} />
+        ? <WordReview key={itemId(selected)} word={selected.word} topics={selected.topics} refresh={timestamp => { setNow(timestamp); select(''); }} />
         : selected.kind === 'material'
           ? <MaterialReviewCard key={selected.resource.id} resource={selected.resource} topics={selected.topics} refresh={timestamp => { setNow(timestamp); select(''); }} />
           : <MistakeReviewCard key={selected.mistake.id} mistake={selected.mistake} next={() => { holdMistake(undefined); select(''); setNow(Date.now()); }} />}</div>

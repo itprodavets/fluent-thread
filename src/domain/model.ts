@@ -11,6 +11,7 @@ export interface Word {
   title: string;
   meaning: string;
   example: string;
+  academicReview?: import('./academic-review').AcademicReview;
   chatExamples?: string[];
   ownExamples?: string[];
   ankiGuid?: string;

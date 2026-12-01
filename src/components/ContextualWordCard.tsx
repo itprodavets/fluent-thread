@@ -2,11 +2,9 @@ import { splitWordInContext } from '../domain/word-in-context';
 import type { ContextualWord } from '../domain/word-in-context';
 import { VoiceButtons } from './common';
 
-export function ContextSentence({ card, cloze = false }: { card: ContextualWord; cloze?: boolean }) {
+export function ContextSentence({ card }: { card: ContextualWord }) {
   return <span lang="en">{splitWordInContext(card.example, card.title).map((part, index) =>
-    index % 2 === 0 ? part : cloze ? <span className="context-word-gap" key={index}>
-      <span aria-hidden="true">___</span><span className="sr-only" lang="ru">пропуск</span>
-    </span> : <mark className="context-word-target" key={index}>{part}</mark>)}</span>;
+    index % 2 === 0 ? part : <mark className="context-word-target" key={index}>{part}</mark>)}</span>;
 }
 
 export function ContextualWordBack({ card }: { card: ContextualWord }) {
