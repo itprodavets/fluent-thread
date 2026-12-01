@@ -1,11 +1,13 @@
 import { materialRecallContent } from '../domain/material-review';
 import { useEffect, useRef, useState } from 'react';
 import { useWorkspace } from '../context';
+import { academicCardForReview } from '../domain/academic-word-content';
 import { assessTeacherPhrase } from '../domain/lesson-practice';
 import { lessonReviewQueue, lessonWordReviewDue } from '../domain/lesson-review';
 import type { Topic, Word } from '../domain/model';
 import { stopSpeaking } from '../domain/voice.js';
-import { Heading, VoiceButtons, SourceLink } from './common';
+import { Fold, Heading, VoiceButtons, SourceLink } from './common';
+import { ContextSentence, ContextualWordBack } from './ContextualWordCard';
 import { MaterialReview } from './MaterialReview';
 import { ReadableMaterial } from './ReadableMaterial';
 import type { Resource } from '../domain/model';
@@ -22,6 +24,7 @@ function ReviewCard({ word, topics, refresh }: { word: Word; topics: Topic[]; re
   const [revealed, reveal] = useState(false);
   const [saving, setSaving] = useState(false);
   const prompt = useRef<HTMLHeadingElement>(null);
+  const context = academicCardForReview(word, topics);
   useEffect(() => {
     prompt.current?.focus({ preventScroll: true });
     return stopSpeaking;
@@ -41,12 +44,17 @@ function ReviewCard({ word, topics, refresh }: { word: Word; topics: Topic[]; re
 
   return <article className="resource daily-review-card">
     <p className="sub">{sources(topics)}</p>
-    <h2 ref={prompt} tabIndex={-1}>{word.meaning}</h2>
+    {context ? !revealed && <>
+      <h2 ref={prompt} tabIndex={-1}><ContextSentence card={context} cloze /></h2>
+      <Fold title="Подсказка"><p>{context.meaning}</p></Fold>
+    </> : <h2 ref={prompt} tabIndex={-1}>{word.meaning}</h2>}
     {revealed ? <>
       <div className="lesson-recall-answer">
-        <p><strong lang={word.language}>{word.title}</strong></p>
-        {word.example && <p lang={word.language}>{word.example}</p>}
-        <VoiceButtons text={word.title} language={word.language} />
+        {context ? <ContextualWordBack card={context} /> : <>
+          <p><strong lang={word.language}>{word.title}</strong></p>
+          {word.example && <p lang={word.language}>{word.example}</p>}
+          <VoiceButtons text={word.title} language={word.language} />
+        </>}
         <WordExamples word={word} />
       </div>
       <div className="actions daily-review-actions">

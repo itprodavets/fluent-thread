@@ -10,152 +10,302 @@
     {
       "title": "adjacent",
       "meaning": "соседний, смежный",
-      "example": "The contaminated soil was removed from an adjacent field."
+      "example": "The contaminated soil was removed from an adjacent field.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "from an adjacent field",
+        "explanation": "Слово уточняет, что загрязнённую почву вывезли с поля, расположенного по соседству."
+      }
     },
     {
       "title": "albeit",
       "meaning": "хотя и, пусть даже",
-      "example": "The intervention improved attendance, albeit by a small margin."
+      "example": "The intervention improved attendance, albeit by a small margin.",
+      "analysis": {
+        "partOfSpeech": "уступительный союз",
+        "phrase": "albeit by a small margin",
+        "explanation": "Союз вводит оговорку о том, что улучшение посещаемости оказалось небольшим."
+      }
     },
     {
       "title": "assembly",
       "meaning": "сборка; собрание",
-      "example": "The appendix provides instructions for the assembly of the sensor."
+      "example": "The appendix provides instructions for the assembly of the sensor.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "the assembly of the sensor",
+        "explanation": "В приложении описан порядок действий, необходимых для сборки датчика из его частей."
+      }
     },
     {
       "title": "collapse",
       "meaning": "крах, обрушение; рушиться",
-      "example": "The report examines the collapse of the local banking system."
+      "example": "The report examines the collapse of the local banking system.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "the collapse of the local banking system",
+        "explanation": "В отчёте рассматривается ситуация, в которой местная банковская система утратила способность нормально работать."
+      }
     },
     {
       "title": "colleagues",
       "meaning": "коллеги",
-      "example": "We circulated the draft among colleagues for feedback."
+      "example": "We circulated the draft among colleagues for feedback.",
+      "analysis": {
+        "partOfSpeech": "существительное во множественном числе",
+        "phrase": "among colleagues for feedback",
+        "explanation": "Черновик передали коллегам, чтобы профессиональное окружение могло высказать замечания к тексту."
+      }
     },
     {
       "title": "compiled",
       "meaning": "составленный; собрал(и)",
-      "example": "The researchers compiled a list of all reported incidents."
+      "example": "The researchers compiled a list of all reported incidents.",
+      "analysis": {
+        "partOfSpeech": "глагол в прошедшем времени",
+        "phrase": "compiled a list of all reported incidents",
+        "explanation": "Исследователи собрали сведения обо всех зарегистрированных происшествиях и свели их в один список."
+      }
     },
     {
       "title": "conceived",
       "meaning": "задуманный, разработанный",
-      "example": "The survey was originally conceived as a pilot project."
+      "example": "The survey was originally conceived as a pilot project.",
+      "analysis": {
+        "partOfSpeech": "причастие в пассивном обороте",
+        "phrase": "originally conceived as a pilot project",
+        "explanation": "В конструкции с as указано, каким проектом опрос был по первоначальному замыслу."
+      }
     },
     {
       "title": "convinced",
       "meaning": "убеждённый; убедил(и)",
-      "example": "The reviewers were convinced that the evidence supported the claim."
+      "example": "The reviewers were convinced that the evidence supported the claim.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "reviewers were convinced that",
+        "explanation": "Оборот с that поясняет, какое утверждение рецензенты считали подтверждённым представленными данными."
+      }
     },
     {
       "title": "depression",
       "meaning": "депрессия; экономический спад",
-      "example": "The study examined sleep patterns in adults with depression."
+      "example": "The study examined sleep patterns in adults with depression.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "in adults with depression",
+        "explanation": "Это состояние психического здоровья служит критерием отбора взрослых, у которых изучали особенности сна."
+      }
     },
     {
       "title": "encountered",
       "meaning": "встретил(и), столкнулся с",
-      "example": "The team encountered several obstacles during recruitment."
+      "example": "The team encountered several obstacles during recruitment.",
+      "analysis": {
+        "partOfSpeech": "глагол в прошедшем времени",
+        "phrase": "encountered several obstacles during recruitment",
+        "explanation": "Словом описано столкновение команды с трудностями, возникшими на этапе набора участников."
+      }
     },
     {
       "title": "enormous",
       "meaning": "огромный",
-      "example": "The project required an enormous amount of computing power."
+      "example": "The project required an enormous amount of computing power.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "an enormous amount of computing power",
+        "explanation": "Прилагательное подчёркивает исключительно высокую потребность проекта в вычислительной мощности."
+      }
     },
     {
       "title": "forthcoming",
       "meaning": "предстоящий, готовящийся к выходу",
-      "example": "The full results will appear in a forthcoming issue of the journal."
+      "example": "The full results will appear in a forthcoming issue of the journal.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "a forthcoming issue of the journal",
+        "explanation": "Имеется в виду будущий выпуск журнала, в котором будут опубликованы полные результаты."
+      }
     },
     {
       "title": "inclination",
       "meaning": "склонность; наклон",
-      "example": "The interviews revealed a strong inclination to avoid conflict."
+      "example": "The interviews revealed a strong inclination to avoid conflict.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "a strong inclination to avoid conflict",
+        "explanation": "Инфинитив после inclination уточняет, что опрошенные были склонны избегать конфликтов."
+      }
     },
     {
       "title": "integrity",
       "meaning": "целостность; добросовестность",
-      "example": "Regular backups helped protect the integrity of the data."
+      "example": "Regular backups helped protect the integrity of the data.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "protect the integrity of the data",
+        "explanation": "Данные должны сохранять полноту и согласованность, чему в этом примере помогают регулярные резервные копии."
+      }
     },
     {
       "title": "intrinsic",
       "meaning": "присущий, внутренний",
-      "example": "The activity encouraged students' intrinsic motivation to learn."
+      "example": "The activity encouraged students' intrinsic motivation to learn.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "students' intrinsic motivation to learn",
+        "explanation": "Речь о мотивации к учёбе, которая возникает из собственного интереса студентов к занятию."
+      }
     },
     {
       "title": "invoked",
       "meaning": "сослался на; применил(и)",
-      "example": "The court invoked a precedent from an earlier case."
+      "example": "The court invoked a precedent from an earlier case.",
+      "analysis": {
+        "partOfSpeech": "глагол в прошедшем времени",
+        "phrase": "invoked a precedent from an earlier case",
+        "explanation": "Суд сослался на решение по предыдущему делу как на правовое основание."
+      }
     },
     {
       "title": "levy",
       "meaning": "сбор, налог; взимать",
-      "example": "A levy on plastic bags reduced their use in supermarkets."
+      "example": "A levy on plastic bags reduced their use in supermarkets.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "A levy on plastic bags",
+        "explanation": "Предлог on показывает, что сбор взимают именно за пластиковые пакеты."
+      }
     },
     {
       "title": "likewise",
       "meaning": "также, аналогично",
-      "example": "First-year students preferred online registration, and final-year students did likewise."
+      "example": "First-year students preferred online registration, and final-year students did likewise.",
+      "analysis": {
+        "partOfSpeech": "наречие",
+        "phrase": "did likewise",
+        "explanation": "Оборот позволяет сказать, что студенты выпускного курса тоже предпочли онлайн-регистрацию, без повторения всего выражения."
+      }
     },
     {
       "title": "nonetheless",
       "meaning": "тем не менее",
-      "example": "The sample was small, but the results are nonetheless useful."
+      "example": "The sample was small, but the results are nonetheless useful.",
+      "analysis": {
+        "partOfSpeech": "наречие",
+        "phrase": "the results are nonetheless useful",
+        "explanation": "Наречие подчёркивает, что результаты сохраняют практическую ценность даже при малой выборке."
+      }
     },
     {
       "title": "notwithstanding",
       "meaning": "несмотря на",
-      "example": "Notwithstanding these limitations, the findings merit further study."
+      "example": "Notwithstanding these limitations, the findings merit further study.",
+      "analysis": {
+        "partOfSpeech": "предлог",
+        "phrase": "Notwithstanding these limitations",
+        "explanation": "Предлог вводит ограничения, с учётом которых результаты всё же заслуживают дальнейшего изучения."
+      }
     },
     {
       "title": "odd",
       "meaning": "нечётный; странный",
-      "example": "Participants with an odd identification number joined the first group."
+      "example": "Participants with an odd identification number joined the first group.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "an odd identification number",
+        "explanation": "По чётности идентификационного номера распределяли участников, причём обладатели нечётных номеров вошли в первую группу."
+      }
     },
     {
       "title": "ongoing",
       "meaning": "продолжающийся",
-      "example": "The team presented preliminary findings from its ongoing study."
+      "example": "The team presented preliminary findings from its ongoing study.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "its ongoing study",
+        "explanation": "Исследование ещё продолжается, поэтому команда представила только предварительные выводы."
+      }
     },
     {
       "title": "panel",
       "meaning": "группа экспертов; панель",
-      "example": "An independent panel reviewed the proposals."
+      "example": "An independent panel reviewed the proposals.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "An independent panel reviewed the proposals",
+        "explanation": "Рассмотрение предложений поручили независимой группе, назначенной для их оценки."
+      }
     },
     {
       "title": "persistent",
       "meaning": "устойчивый, сохраняющийся",
-      "example": "The city continues to face a persistent shortage of affordable housing."
+      "example": "The city continues to face a persistent shortage of affordable housing.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "a persistent shortage of affordable housing",
+        "explanation": "Прилагательное показывает, что нехватка доступного жилья сохраняется с течением времени."
+      }
     },
     {
       "title": "posed",
       "meaning": "создал(и); поставил(и)",
-      "example": "The absence of reliable records posed a challenge for the researchers."
+      "example": "The absence of reliable records posed a challenge for the researchers.",
+      "analysis": {
+        "partOfSpeech": "глагол в прошедшем времени",
+        "phrase": "posed a challenge for the researchers",
+        "explanation": "Сочетание с a challenge описывает трудность, которую отсутствие надёжных записей создало для исследователей."
+      }
     },
     {
       "title": "reluctant",
       "meaning": "неохотный; не склонный",
-      "example": "Some respondents were reluctant to discuss their income."
+      "example": "Some respondents were reluctant to discuss their income.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "reluctant to discuss their income",
+        "explanation": "Инфинитив после reluctant указывает, какую тему некоторые опрошенные не хотели обсуждать."
+      }
     },
     {
       "title": "so-called",
       "meaning": "так называемый",
-      "example": "The article examines the assumptions behind the so-called digital divide."
+      "example": "The article examines the assumptions behind the so-called digital divide.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "the so-called digital divide",
+        "explanation": "Оборот обозначает явление под известным названием «цифровое неравенство», предпосылки которого обсуждаются в статье."
+      }
     },
     {
       "title": "straightforward",
       "meaning": "простой, понятный",
-      "example": "The calculation is straightforward once the units have been converted."
+      "example": "The calculation is straightforward once the units have been converted.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "The calculation is straightforward",
+        "explanation": "Расчёт становится простым для выполнения, когда величины приведены к подходящим единицам измерения."
+      }
     },
     {
       "title": "undergo",
       "meaning": "проходить, подвергаться",
-      "example": "All samples undergo the same quality checks before analysis."
+      "example": "All samples undergo the same quality checks before analysis.",
+      "analysis": {
+        "partOfSpeech": "глагол в настоящем времени",
+        "phrase": "undergo the same quality checks",
+        "explanation": "Глагол описывает обязательную проверку, которую каждый образец проходит перед анализом."
+      }
     },
     {
       "title": "whereby",
       "meaning": "посредством которого, при котором",
-      "example": "The authors propose a process whereby reviewers can flag disputed entries."
+      "example": "The authors propose a process whereby reviewers can flag disputed entries.",
+      "analysis": {
+        "partOfSpeech": "относительное наречие",
+        "phrase": "whereby reviewers can flag disputed entries",
+        "explanation": "Наречие вводит описание процедуры, посредством которой рецензенты смогут отмечать спорные записи."
+      }
     }
   ]
 }

@@ -1,33 +1,24 @@
 import { useState } from 'react';
 import families from '../../materials/en/resources/academic-word-list/families.json';
 import { useWorkspace } from '../context';
+import { academicSublists } from '../domain/academic-word-content';
 import { importAcademicSublist } from '../domain/academic-word-list';
-import { parseChatPackage } from '../domain/chat-package.js';
 import { normalize, selectLanguage } from '../domain/model';
 import { Heading, VoiceButtons } from './common';
+import { ContextualWordBack } from './ContextualWordCard';
 import { LessonVocabulary } from './LessonPractice';
 
 const source = 'https://www.wgtn.ac.nz/lals/resources/academicwordlist';
-const packages = import.meta.glob<string>(
-  '../../materials/en/resources/academic-word-list/sublist-*/lesson.json',
-  { eager: true, query: '?raw', import: 'default' }
-);
-const sublists = families.map((entries, index) => {
-  const number = index + 1;
-  const packet = parseChatPackage(packages[`../../materials/en/resources/academic-word-list/sublist-${number}/lesson.json`]);
-  const cards = new Map(packet.words.map(word => [word.title, word]));
-  return { number, packet, entries: entries.map(family => ({
-    ...family, number, cards: family.frequent.map(title => cards.get(title)!)
-  })) };
-});
-const allFamilies = sublists.flatMap(sublist => sublist.entries);
+const allFamilies = families.flatMap((entries, index) => entries.map(family => ({
+  ...family, number: index + 1, cards: family.frequent.map(title => academicSublists[index].cards.get(title)!)
+})));
 const formCount = new Set(allFamilies.flatMap(family => family.forms)).size.toLocaleString('ru');
 
 export function AcademicWordList({ number, href }: { number: number; href: string }) {
   const { study, update, notify } = useWorkspace();
   const [query, setQuery] = useState('');
   const [busy, setBusy] = useState(false);
-  const { packet, entries } = sublists[number - 1];
+  const { packet, cards } = academicSublists[number - 1];
   const topic = study.topics.find(topic => topic.language === packet.language &&
     normalize(topic.title, packet.language) === normalize(packet.topic.title, packet.language));
   const links = new Set(topic?.links);
@@ -37,7 +28,7 @@ export function AcademicWordList({ number, href }: { number: number; href: strin
   const english = study.language === packet.language;
   const search = normalize(query, packet.language);
   const visible = search ? allFamilies.filter(family => family.forms.some(form => form.includes(search)) ||
-    family.cards.some(card => normalize(card.meaning, packet.language).includes(search))) : entries;
+    family.cards.some(card => normalize(card.meaning, packet.language).includes(search))) : allFamilies.filter(family => family.number === number);
 
   async function openCards() {
     setBusy(true);
@@ -54,20 +45,20 @@ export function AcademicWordList({ number, href }: { number: number; href: strin
   return <>
     <a className="back-to-today" href="#resources">← Все ресурсы</a>
     <Heading title="Academic Word List" label="Академический английский"
-      detail={`${allFamilies.length} семейств · ${formCount} форм · ${sublists.length} подсписков по частотности`} />
+      detail={`${allFamilies.length} семейств · ${formCount} форм · ${academicSublists.length} подсписков по частотности`} />
     <div className="resource-catalog">
       <section className="resource" aria-labelledby="academic-sublist-title">
         <h2 id="academic-sublist-title">Карточки подсписка</h2>
         <label>Подсписок <select value={number} onChange={event => { location.hash = href + '/' + event.target.value; }}>
-          {sublists.map(sublist => <option value={sublist.number} key={sublist.number}>{sublist.number}</option>)}
+          {academicSublists.map(sublist => <option value={sublist.number} key={sublist.number}>{sublist.number}</option>)}
         </select></label>
-        <p>В карточках — самые частотные слова каждого семейства, русские переводы и примеры.</p>
+        <p>Вспомни слово по предложению с пропуском. На обороте — значение, часть речи и разбор употребления.</p>
         {(!complete || !english) && <div className="actions">
           <button type="button" className="primary" disabled={busy} onClick={openCards}>
             {busy ? 'Открываем…' : complete ? 'Открыть карточки на английском' : 'Добавить карточки в «Мои слова»'}
           </button>
         </div>}
-        {topic && english && <LessonVocabulary topicId={topic.id} />}
+        {topic && english && <LessonVocabulary topicId={topic.id} contexts={cards} />}
       </section>
       <section className="resource" aria-labelledby="academic-families-title">
         <h2 id="academic-families-title">Семейства слов</h2>
@@ -79,10 +70,7 @@ export function AcademicWordList({ number, href }: { number: number; href: strin
             <summary><span lang="en">{family.frequent.join(' / ')}</span> · {family.cards[0].meaning}
               {search && <small className="sub"> · Подсписок {family.number}</small>}
             </summary>
-            {family.cards.map(card => <div key={card.title}>
-              {family.cards.length > 1 && <p><strong lang="en">{card.title}</strong> · {card.meaning}</p>}
-              <p lang="en">{card.example}</p>
-            </div>)}
+            {family.cards.map(card => <div key={card.title} className="lesson-recall-answer"><ContextualWordBack card={card} /></div>)}
             <p><strong>Формы</strong> · <span lang="en">{family.forms.join(', ')}</span></p>
             <VoiceButtons text={family.forms.join('. ')} language="en" />
             {search && family.number !== number && <a className="resource-link" href={href + '/' + family.number}>

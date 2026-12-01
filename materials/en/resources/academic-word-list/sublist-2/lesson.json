@@ -10,302 +10,602 @@
     {
       "title": "achieve",
       "meaning": "достичь",
-      "example": "To achieve comparable response rates, all four teams used the same recruitment procedure."
+      "example": "To achieve comparable response rates, all four teams used the same recruitment procedure.",
+      "analysis": {
+        "partOfSpeech": "глагол в инфинитиве",
+        "phrase": "To achieve comparable response rates",
+        "explanation": "Оборот с to вводит цель, ради которой команды использовали единый способ набора участников."
+      }
     },
     {
       "title": "acquisition",
       "meaning": "усвоение",
-      "example": "Regular exposure to academic texts supports the acquisition of new vocabulary."
+      "example": "Regular exposure to academic texts supports the acquisition of new vocabulary.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "the acquisition of new vocabulary",
+        "explanation": "Речь об усвоении новых слов при регулярном чтении академических текстов."
+      }
     },
     {
       "title": "administration",
       "meaning": "администрация",
-      "example": "The university administration commissioned a review of student housing."
+      "example": "The university administration commissioned a review of student housing.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "The university administration",
+        "explanation": "Руководство университета выступило заказчиком проверки условий проживания студентов."
+      }
     },
     {
       "title": "affect",
       "meaning": "влиять на",
-      "example": "Small changes in humidity can affect the accuracy of the measurements."
+      "example": "Small changes in humidity can affect the accuracy of the measurements.",
+      "analysis": {
+        "partOfSpeech": "глагол в инфинитиве",
+        "phrase": "affect the accuracy of the measurements",
+        "explanation": "Даже небольшие изменения влажности могут сказаться на точности измерений."
+      }
     },
     {
       "title": "appropriate",
       "meaning": "подходящий",
-      "example": "A paired test was appropriate because each participant was measured twice."
+      "example": "A paired test was appropriate because each participant was measured twice.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "A paired test was appropriate",
+        "explanation": "Парный тест подходит, потому что два измерения для каждого участника образуют пару."
+      }
     },
     {
       "title": "aspects",
       "meaning": "аспекты",
-      "example": "The questionnaire covered three aspects of well-being: sleep, stress, and social support."
+      "example": "The questionnaire covered three aspects of well-being: sleep, stress, and social support.",
+      "analysis": {
+        "partOfSpeech": "существительное во множественном числе",
+        "phrase": "three aspects of well-being",
+        "explanation": "Сон, стресс и социальная поддержка рассматриваются как отдельные стороны благополучия."
+      }
     },
     {
       "title": "assistance",
       "meaning": "помощь",
-      "example": "Participants could request assistance if they had difficulty reading the form."
+      "example": "Participants could request assistance if they had difficulty reading the form.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "request assistance",
+        "explanation": "Участник мог попросить, чтобы ему помогли прочитать форму."
+      }
     },
     {
       "title": "categories",
       "meaning": "категории",
-      "example": "The researchers sorted the responses into five categories before comparing their frequency."
+      "example": "The researchers sorted the responses into five categories before comparing their frequency.",
+      "analysis": {
+        "partOfSpeech": "существительное во множественном числе",
+        "phrase": "into five categories",
+        "explanation": "Ответы распределили по пяти группам, чтобы сравнить частоту каждой из них."
+      }
     },
     {
       "title": "chapter",
       "meaning": "глава",
-      "example": "The final chapter examines the implications of the findings for local policy."
+      "example": "The final chapter examines the implications of the findings for local policy.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "The final chapter",
+        "explanation": "В последней главе автор объясняет значение результатов исследования для местной политики."
+      }
     },
     {
       "title": "commission",
       "meaning": "комиссия",
-      "example": "The commission reviewed testimony from residents in all six districts."
+      "example": "The commission reviewed testimony from residents in all six districts.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "The commission reviewed testimony",
+        "explanation": "Комиссия выступает как коллегиальный орган, рассматривающий показания жителей."
+      }
     },
     {
       "title": "community",
       "meaning": "местное сообщество",
-      "example": "Members of the community helped identify gaps in public transport."
+      "example": "Members of the community helped identify gaps in public transport.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "Members of the community",
+        "explanation": "Жители помогли определить, где общественный транспорт обслуживает местность недостаточно хорошо."
+      }
     },
     {
       "title": "complex",
       "meaning": "сложный",
-      "example": "The relationship between housing costs and migration is more complex than the model suggests."
+      "example": "The relationship between housing costs and migration is more complex than the model suggests.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "more complex than the model suggests",
+        "explanation": "Оборот more complex than показывает, что модель упрощает связь между стоимостью жилья и миграцией."
+      }
     },
     {
       "title": "computer",
       "meaning": "компьютер",
-      "example": "The same computer was used to record the timing of each response."
+      "example": "The same computer was used to record the timing of each response.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "The same computer",
+        "explanation": "Все времена реакции записывали на одном компьютере, чтобы пользоваться единым оборудованием."
+      }
     },
     {
       "title": "conclusion",
       "meaning": "вывод",
-      "example": "The authors reached the same conclusion using a different statistical model."
+      "example": "The authors reached the same conclusion using a different statistical model.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "reached the same conclusion",
+        "explanation": "Оборот reach a conclusion описывает результат рассуждения, который сохранился при смене модели."
+      }
     },
     {
       "title": "conduct",
       "meaning": "проводить",
-      "example": "The team will conduct a follow-up survey at the end of the semester."
+      "example": "The team will conduct a follow-up survey at the end of the semester.",
+      "analysis": {
+        "partOfSpeech": "глагол в инфинитиве",
+        "phrase": "conduct a follow-up survey",
+        "explanation": "Сочетание conduct a survey означает, что команда организует и проведёт повторный опрос."
+      }
     },
     {
       "title": "consequences",
       "meaning": "последствия",
-      "example": "The report considers the long-term consequences of reduced funding."
+      "example": "The report considers the long-term consequences of reduced funding.",
+      "analysis": {
+        "partOfSpeech": "существительное во множественном числе",
+        "phrase": "the long-term consequences of reduced funding",
+        "explanation": "Авторы рассматривают эффекты сокращения средств, которые проявляются или сохраняются со временем."
+      }
     },
     {
       "title": "construction",
       "meaning": "строительство",
-      "example": "Bridge construction changed the flow of traffic through nearby villages."
+      "example": "Bridge construction changed the flow of traffic through nearby villages.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "Bridge construction",
+        "explanation": "Речь о процессе постройки моста, который изменил движение транспорта."
+      }
     },
     {
       "title": "consumer",
       "meaning": "потребитель",
-      "example": "The survey asked each consumer how often they compared prices before making a purchase."
+      "example": "The survey asked each consumer how often they compared prices before making a purchase.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "asked each consumer",
+        "explanation": "Участников спрашивали как покупателей, сравнивающих цены перед покупкой."
+      }
     },
     {
       "title": "credit",
       "meaning": "кредит",
-      "example": "Access to credit allowed small firms to invest in new equipment."
+      "example": "Access to credit allowed small firms to invest in new equipment.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "Access to credit",
+        "explanation": "Возможность занять деньги позволила небольшим предприятиям приобрести новое оборудование."
+      }
     },
     {
       "title": "cultural",
       "meaning": "культурный",
-      "example": "The interview schedule was adapted to suit the cultural context of each site."
+      "example": "The interview schedule was adapted to suit the cultural context of each site.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "the cultural context of each site",
+        "explanation": "План интервью подстроили под обычаи и нормы каждой местности."
+      }
     },
     {
       "title": "design",
       "meaning": "план исследования",
-      "example": "The study design allowed the team to compare changes across three age groups."
+      "example": "The study design allowed the team to compare changes across three age groups.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "The study design",
+        "explanation": "Устройство исследования позволило сопоставить изменения у участников трёх возрастных групп."
+      }
     },
     {
       "title": "distinction",
       "meaning": "различие",
-      "example": "The analysis draws a distinction between short-term and permanent employment."
+      "example": "The analysis draws a distinction between short-term and permanent employment.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "draws a distinction between",
+        "explanation": "Оборот draw a distinction between вводит два вида занятости, которые авторы рассматривают раздельно."
+      }
     },
     {
       "title": "elements",
       "meaning": "элементы",
-      "example": "Each lesson included two elements shared across all versions of the course."
+      "example": "Each lesson included two elements shared across all versions of the course.",
+      "analysis": {
+        "partOfSpeech": "существительное во множественном числе",
+        "phrase": "two elements shared across all versions",
+        "explanation": "Две части урока присутствовали во всех версиях курса."
+      }
     },
     {
       "title": "equation",
       "meaning": "уравнение",
-      "example": "The equation gives the expected temperature at any point along the pipe."
+      "example": "The equation gives the expected temperature at any point along the pipe.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "The equation gives",
+        "explanation": "Уравнение позволяет вычислить ожидаемую температуру для выбранной точки вдоль трубы."
+      }
     },
     {
       "title": "evaluation",
       "meaning": "оценка",
-      "example": "The evaluation compared outcomes before and after the new curriculum was introduced."
+      "example": "The evaluation compared outcomes before and after the new curriculum was introduced.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "The evaluation compared outcomes",
+        "explanation": "Эффект новой программы оценивали, сопоставляя результаты до и после её введения."
+      }
     },
     {
       "title": "features",
       "meaning": "особенности",
-      "example": "The review identifies features that make public buildings easier to navigate."
+      "example": "The review identifies features that make public buildings easier to navigate.",
+      "analysis": {
+        "partOfSpeech": "существительное во множественном числе",
+        "phrase": "features that make public buildings",
+        "explanation": "Авторы выделяют свойства зданий, которые помогают посетителям ориентироваться внутри."
+      }
     },
     {
       "title": "final",
       "meaning": "итоговый",
-      "example": "The final report summarizes the evidence collected during the two-year study."
+      "example": "The final report summarizes the evidence collected during the two-year study.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "The final report",
+        "explanation": "Доклад подводит итоги двухлетнего исследования и обобщает собранные данные."
+      }
     },
     {
       "title": "focus",
       "meaning": "основное внимание",
-      "example": "The main focus of the study was the transition from school to work."
+      "example": "The main focus of the study was the transition from school to work.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "The main focus of the study",
+        "explanation": "Переход от учёбы в школе к работе был центральной темой исследования."
+      }
     },
     {
       "title": "impact",
       "meaning": "влияние",
-      "example": "The impact of the subsidy varied with household income."
+      "example": "The impact of the subsidy varied with household income.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "The impact of the subsidy",
+        "explanation": "Действие субсидии зависело от дохода семьи, которая её получала."
+      }
     },
     {
       "title": "injury",
       "meaning": "травма",
-      "example": "The study recorded the time each athlete needed to recover from an injury."
+      "example": "The study recorded the time each athlete needed to recover from an injury.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "recover from an injury",
+        "explanation": "Исследователи записывали, сколько времени спортсмены восстанавливались после повреждения."
+      }
     },
     {
       "title": "institute",
       "meaning": "институт",
-      "example": "The institute maintains an archive of regional census records."
+      "example": "The institute maintains an archive of regional census records.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "The institute maintains an archive",
+        "explanation": "Организация хранит данные региональных переписей и поддерживает архив."
+      }
     },
     {
       "title": "investment",
       "meaning": "инвестиции",
-      "example": "Investment in drainage reduced the number of days that fields remained flooded."
+      "example": "Investment in drainage reduced the number of days that fields remained flooded.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "Investment in drainage",
+        "explanation": "Вложения в осушение помогли сократить время, в течение которого поля оставались затопленными."
+      }
     },
     {
       "title": "items",
       "meaning": "пункты",
-      "example": "The first six items on the questionnaire asked about travel habits."
+      "example": "The first six items on the questionnaire asked about travel habits.",
+      "analysis": {
+        "partOfSpeech": "существительное во множественном числе",
+        "phrase": "items on the questionnaire",
+        "explanation": "В анкете items обозначает отдельные вопросы или задания, здесь о поездках."
+      }
     },
     {
       "title": "journal",
       "meaning": "научный журнал",
-      "example": "The journal requires authors to describe how they selected their sample."
+      "example": "The journal requires authors to describe how they selected their sample.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "The journal requires authors",
+        "explanation": "Научное издание требует, чтобы авторы раскрывали способ формирования выборки."
+      }
     },
     {
       "title": "maintenance",
       "meaning": "техническое обслуживание",
-      "example": "Regular maintenance helped prevent measurement errors during the field season."
+      "example": "Regular maintenance helped prevent measurement errors during the field season.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "Regular maintenance helped prevent",
+        "explanation": "Регулярное обслуживание оборудования снижало риск ошибок измерения во время полевых работ."
+      }
     },
     {
       "title": "normal",
       "meaning": "нормальный",
-      "example": "Measurements returned to the normal range once the room temperature stabilized."
+      "example": "Measurements returned to the normal range once the room temperature stabilized.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "returned to the normal range",
+        "explanation": "После стабилизации температуры показания снова оказались в пределах обычных значений."
+      }
     },
     {
       "title": "obtained",
       "meaning": "получили",
-      "example": "The researchers obtained daily rainfall records from six weather stations."
+      "example": "The researchers obtained daily rainfall records from six weather stations.",
+      "analysis": {
+        "partOfSpeech": "глагол в прошедшем времени",
+        "phrase": "obtained daily rainfall records",
+        "explanation": "Исследователи получили сведения об осадках, которые уже регистрировали метеостанции."
+      }
     },
     {
       "title": "participation",
       "meaning": "участие",
-      "example": "Participation increased after the workshops moved to Saturday mornings."
+      "example": "Participation increased after the workshops moved to Saturday mornings.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "Participation increased after",
+        "explanation": "После переноса занятий на субботнее утро в них стало участвовать больше людей."
+      }
     },
     {
       "title": "perceived",
       "meaning": "воспринимаемый",
-      "example": "The survey measured perceived barriers to accessing childcare."
+      "example": "The survey measured perceived barriers to accessing childcare.",
+      "analysis": {
+        "partOfSpeech": "причастие в роли прилагательного",
+        "phrase": "perceived barriers to accessing childcare",
+        "explanation": "Опрос выяснял, что, по мнению участников, мешает им получить доступ к услугам по уходу за детьми."
+      }
     },
     {
       "title": "positive",
       "meaning": "положительный",
-      "example": "The analysis found a positive association between sleep duration and test scores."
+      "example": "The analysis found a positive association between sleep duration and test scores.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "a positive association between",
+        "explanation": "Более длительный сон в этих данных связан с более высокими баллами за тест."
+      }
     },
     {
       "title": "potential",
       "meaning": "потенциальный",
-      "example": "The report identifies two potential sources of bias in the survey."
+      "example": "The report identifies two potential sources of bias in the survey.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "potential sources of bias",
+        "explanation": "Доклад называет два фактора, которые могли исказить результаты опроса."
+      }
     },
     {
       "title": "previous",
       "meaning": "предыдущий",
-      "example": "The current sample covers a wider age range than the previous sample."
+      "example": "The current sample covers a wider age range than the previous sample.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "than the previous sample",
+        "explanation": "Текущую выборку сравнивают с предыдущей по ширине возрастного диапазона."
+      }
     },
     {
       "title": "primary",
       "meaning": "основной",
-      "example": "The primary aim of the study was to measure changes in reading fluency."
+      "example": "The primary aim of the study was to measure changes in reading fluency.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "The primary aim of the study",
+        "explanation": "Измерение изменений в беглости чтения было главной целью проекта."
+      }
     },
     {
       "title": "purchase",
       "meaning": "покупка",
-      "example": "Each purchase was recorded with its date, price, and product category."
+      "example": "Each purchase was recorded with its date, price, and product category.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "Each purchase was recorded",
+        "explanation": "За единицу учёта брали отдельную покупку и сохраняли её дату, цену и категорию."
+      }
     },
     {
       "title": "range",
       "meaning": "диапазон",
-      "example": "The instrument can measure temperatures over a wide range."
+      "example": "The instrument can measure temperatures over a wide range.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "over a wide range",
+        "explanation": "Широкий диапазон означает, что прибор измеряет как низкие, так и высокие температуры."
+      }
     },
     {
       "title": "region",
       "meaning": "регион",
-      "example": "The region has experienced larger seasonal variations in rainfall since 2010."
+      "example": "The region has experienced larger seasonal variations in rainfall since 2010.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "The region has experienced larger seasonal variations",
+        "explanation": "Слово обозначает территорию, по которой сравнивают сезонные колебания осадков."
+      }
     },
     {
       "title": "regulations",
       "meaning": "нормативные требования",
-      "example": "The new regulations require annual inspections of laboratory equipment."
+      "example": "The new regulations require annual inspections of laboratory equipment.",
+      "analysis": {
+        "partOfSpeech": "существительное во множественном числе",
+        "phrase": "The new regulations require",
+        "explanation": "Обязательные правила предписывают проверять лабораторное оборудование каждый год."
+      }
     },
     {
       "title": "relevant",
       "meaning": "относящийся к теме",
-      "example": "The review included all studies relevant to the research question."
+      "example": "The review included all studies relevant to the research question.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "relevant to the research question",
+        "explanation": "В обзор включили работы, которые помогали ответить на поставленный исследовательский вопрос."
+      }
     },
     {
       "title": "resident",
       "meaning": "житель",
-      "example": "Each resident received one invitation to take part in the survey."
+      "example": "Each resident received one invitation to take part in the survey.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "Each resident received one invitation",
+        "explanation": "Приглашения к опросу рассылали по одному на каждого жителя."
+      }
     },
     {
       "title": "resources",
       "meaning": "ресурсы",
-      "example": "The curriculum provides resources for students who need additional practice."
+      "example": "The curriculum provides resources for students who need additional practice.",
+      "analysis": {
+        "partOfSpeech": "существительное во множественном числе",
+        "phrase": "resources for students",
+        "explanation": "Учебная программа предусматривает материалы для студентов, которым нужна дополнительная практика."
+      }
     },
     {
       "title": "restricted",
       "meaning": "ограничили",
-      "example": "The researchers restricted the analysis to households with complete records."
+      "example": "The researchers restricted the analysis to households with complete records.",
+      "analysis": {
+        "partOfSpeech": "глагол в прошедшем времени",
+        "phrase": "restricted the analysis to households",
+        "explanation": "Конструкция restrict something to ограничивает круг наблюдений семьями с полными данными."
+      }
     },
     {
       "title": "security",
       "meaning": "безопасность",
-      "example": "The audit identified gaps in the security of student records."
+      "example": "The audit identified gaps in the security of student records.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "the security of student records",
+        "explanation": "Проверка выявила слабые места в мерах защиты студенческих записей."
+      }
     },
     {
       "title": "sought",
       "meaning": "стремились",
-      "example": "The researchers sought to explain why attendance declined in the second term."
+      "example": "The researchers sought to explain why attendance declined in the second term.",
+      "analysis": {
+        "partOfSpeech": "глагол в прошедшем времени",
+        "phrase": "sought to explain",
+        "explanation": "Оборот sought to показывает, что исследователи пытались выяснить причину снижения посещаемости."
+      }
     },
     {
       "title": "select",
       "meaning": "отбирать",
-      "example": "The team used a random number generator to select schools for the study."
+      "example": "The team used a random number generator to select schools for the study.",
+      "analysis": {
+        "partOfSpeech": "глагол в инфинитиве",
+        "phrase": "select schools for the study",
+        "explanation": "Школы для участия в исследовании выбрали случайным образом."
+      }
     },
     {
       "title": "site",
       "meaning": "площадка",
-      "example": "The site was chosen because it contained several soil types in a small area."
+      "example": "The site was chosen because it contained several soil types in a small area.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "The site was chosen",
+        "explanation": "Для полевых работ выбрали участок, где рядом встречались разные типы почв."
+      }
     },
     {
       "title": "strategies",
       "meaning": "стратегии",
-      "example": "The authors compared two strategies for reducing electricity use in schools."
+      "example": "The authors compared two strategies for reducing electricity use in schools.",
+      "analysis": {
+        "partOfSpeech": "существительное во множественном числе",
+        "phrase": "strategies for reducing electricity use",
+        "explanation": "Авторы сравнивали два подхода, с помощью которых школы могли бы экономить электроэнергию."
+      }
     },
     {
       "title": "survey",
       "meaning": "опрос",
-      "example": "The survey asked tenants how often they used shared spaces."
+      "example": "The survey asked tenants how often they used shared spaces.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "The survey asked tenants",
+        "explanation": "Опрос служил способом собрать у жильцов данные об использовании общих помещений."
+      }
     },
     {
       "title": "text",
       "meaning": "текст",
-      "example": "Each student read the same text before answering the comprehension questions."
+      "example": "Each student read the same text before answering the comprehension questions.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "read the same text",
+        "explanation": "Всем дали одинаковый материал для чтения и затем проверили его понимание."
+      }
     },
     {
       "title": "traditional",
       "meaning": "традиционный",
-      "example": "The study compared a traditional lecture with a discussion-based class."
+      "example": "The study compared a traditional lecture with a discussion-based class.",
+      "analysis": {
+        "partOfSpeech": "прилагательное",
+        "phrase": "a traditional lecture",
+        "explanation": "Обычный формат лекции выступает одним из двух сравниваемых форматов занятий."
+      }
     },
     {
       "title": "transfer",
       "meaning": "перенос",
-      "example": "The researchers assessed transfer of learning by asking students to solve an unfamiliar problem."
+      "example": "The researchers assessed transfer of learning by asking students to solve an unfamiliar problem.",
+      "analysis": {
+        "partOfSpeech": "существительное",
+        "phrase": "assessed transfer of learning",
+        "explanation": "Незнакомая задача показывала, могут ли студенты применить в новой ситуации уже изученный материал."
+      }
     }
   ]
 }

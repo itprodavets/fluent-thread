@@ -3,6 +3,8 @@ import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { importAcademicSublist } from '../src/domain/academic-word-list.ts';
 import { parseChatPackage } from '../src/domain/chat-package.js';
+import { splitWordInContext } from '../src/domain/word-in-context.ts';
+import type { ContextualWord } from '../src/domain/word-in-context.ts';
 import type { Study } from '../src/domain/model.ts';
 
 const root = new URL('../materials/en/resources/academic-word-list/', import.meta.url);
@@ -30,6 +32,31 @@ test('all AWL families and forms are present, with flashcards for the official f
       assert.ok(word.example.toLowerCase().match(/[a-z-]+/g)?.includes(word.title), word.title);
     }
   }
+});
+
+test('every AWL card has a cloze example and an explanation tied to that example', () => {
+  let count = 0;
+  for (const index of families.keys()) {
+    const { words }: { words: ContextualWord[] } =
+      JSON.parse(readFileSync(new URL(`sublist-${index + 1}/lesson.json`, root), 'utf8'));
+    for (const { title, example, analysis } of words) {
+      assert.ok(splitWordInContext(example, title).length >= 3, title);
+      assert.match(analysis.partOfSpeech, /^[а-яё]/u);
+      assert.ok(example.includes(analysis.phrase), title);
+      assert.ok(splitWordInContext(analysis.phrase, title).length >= 3, title);
+      assert.match(analysis.explanation, /[а-яё].*\.$/u);
+      count++;
+    }
+  }
+  assert.equal(count, 571);
+});
+
+test('cloze splitting hides whole occurrences and preserves punctuation and casing', () => {
+  assert.deepEqual(splitWordInContext('Research informs further research, including researching books.', 'research'),
+    ['', 'Research', ' informs further ', 'research', ', including researching books.']);
+  assert.deepEqual(splitWordInContext('A so-called effect.', 'so-called'), ['A ', 'so-called', ' effect.']);
+  assert.deepEqual(splitWordInContext('An approach and a re-approach.', 'approach'), ['An ', 'approach', ' and a re-approach.']);
+  assert.deepEqual(splitWordInContext('We used C++.', 'C++'), ['We used ', 'C++', '.']);
 });
 
 test('AWL import switches to English, keeps existing progress, and is safe to repeat', () => {
