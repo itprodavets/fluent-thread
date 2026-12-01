@@ -1,0 +1,311 @@
+{
+  "format": "fluent-thread",
+  "version": 1,
+  "language": "en",
+  "topic": {
+    "title": "Academic Word List · Sublist 7",
+    "prompt": "Опиши исследование, его метод и результаты. Используй несколько слов из подсписка."
+  },
+  "words": [
+    {
+      "title": "adaptation",
+      "meaning": "адаптация",
+      "example": "The report compares adaptation to seasonal flooding in two river communities."
+    },
+    {
+      "title": "adults",
+      "meaning": "взрослые",
+      "example": "The first survey included adults from twelve neighbourhoods."
+    },
+    {
+      "title": "advocate",
+      "meaning": "выступать за",
+      "example": "Several researchers advocate greater transparency in the allocation of grants."
+    },
+    {
+      "title": "aid",
+      "meaning": "помощь",
+      "example": "The report measures how food aid reached households in remote areas."
+    },
+    {
+      "title": "channel",
+      "meaning": "канал",
+      "example": "The project used local radio as its main channel for public announcements."
+    },
+    {
+      "title": "chemical",
+      "meaning": "химический",
+      "example": "The two soil samples had nearly identical chemical compositions."
+    },
+    {
+      "title": "classical",
+      "meaning": "классический",
+      "example": "The course pairs classical theories of trade with recent case studies."
+    },
+    {
+      "title": "comprehensive",
+      "meaning": "всесторонний, полный",
+      "example": "The team conducted a comprehensive review of the regional transport network."
+    },
+    {
+      "title": "comprise",
+      "meaning": "включать, состоять из",
+      "example": "The collections comprise maps, photographs, and handwritten field notes."
+    },
+    {
+      "title": "confirmed",
+      "meaning": "подтвердил, подтвердили",
+      "example": "The second experiment confirmed the pattern observed in earlier trials."
+    },
+    {
+      "title": "contrary",
+      "meaning": "вопреки",
+      "example": "Contrary to expectations, attendance rose after the schedule changed."
+    },
+    {
+      "title": "converted",
+      "meaning": "преобразовал, преобразовали",
+      "example": "The analysts converted the raw counts into rates per thousand residents."
+    },
+    {
+      "title": "couple",
+      "meaning": "пара",
+      "example": "The study treated each couple as a single unit when analysing household decisions."
+    },
+    {
+      "title": "decades",
+      "meaning": "десятилетия",
+      "example": "Over two decades, the city doubled the area set aside for public parks."
+    },
+    {
+      "title": "definite",
+      "meaning": "определённый, однозначный",
+      "example": "The available records leave little basis for a definite conclusion."
+    },
+    {
+      "title": "deny",
+      "meaning": "отказывать, лишать доступа",
+      "example": "Strict eligibility rules may deny some households access to financial aid."
+    },
+    {
+      "title": "differentiation",
+      "meaning": "разграничение, дифференциация",
+      "example": "The paper argues for clearer differentiation between compulsory and optional tasks."
+    },
+    {
+      "title": "disposal",
+      "meaning": "утилизация",
+      "example": "The audit examined the disposal of laboratory waste across all departments."
+    },
+    {
+      "title": "dynamic",
+      "meaning": "динамический, меняющийся",
+      "example": "The model represents land use as a dynamic process shaped by local decisions."
+    },
+    {
+      "title": "eliminate",
+      "meaning": "устранять",
+      "example": "Repeating the test can reduce random error, but it cannot eliminate systematic bias."
+    },
+    {
+      "title": "empirical",
+      "meaning": "эмпирический",
+      "example": "The paper presents empirical evidence from a survey of small businesses."
+    },
+    {
+      "title": "equipment",
+      "meaning": "оборудование",
+      "example": "The grant funded equipment for collecting and preserving soil samples."
+    },
+    {
+      "title": "extract",
+      "meaning": "извлекать",
+      "example": "The team used the published reports to extract data on school attendance."
+    },
+    {
+      "title": "file",
+      "meaning": "файл",
+      "example": "The file contains the original responses and the dates of all interviews."
+    },
+    {
+      "title": "finite",
+      "meaning": "конечный, ограниченный",
+      "example": "The simulation assumes a finite supply of land suitable for farming."
+    },
+    {
+      "title": "foundation",
+      "meaning": "основа",
+      "example": "The interviews formed the foundation of the subsequent policy review."
+    },
+    {
+      "title": "global",
+      "meaning": "глобальный",
+      "example": "The report compares national estimates with the global average."
+    },
+    {
+      "title": "grade",
+      "meaning": "оценка",
+      "example": "The final grade combined an individual report and a group presentation."
+    },
+    {
+      "title": "guarantee",
+      "meaning": "гарантировать",
+      "example": "Written guidance alone cannot guarantee consistent reporting across sites."
+    },
+    {
+      "title": "hierarchical",
+      "meaning": "иерархический",
+      "example": "A hierarchical model allowed the researchers to account for differences among schools."
+    },
+    {
+      "title": "identical",
+      "meaning": "идентичный",
+      "example": "All participants received identical materials before the first session."
+    },
+    {
+      "title": "ideology",
+      "meaning": "идеология",
+      "example": "The chapter examines the role of political ideology in shaping housing policy."
+    },
+    {
+      "title": "inferred",
+      "meaning": "вывел, сделали вывод",
+      "example": "The researchers inferred the direction of migration from changes in the census counts."
+    },
+    {
+      "title": "innovation",
+      "meaning": "инновация",
+      "example": "The study tracks how innovation spreads among small manufacturing firms."
+    },
+    {
+      "title": "insert",
+      "meaning": "вставлять",
+      "example": "The guide asks authors to insert a caption below each image."
+    },
+    {
+      "title": "intervention",
+      "meaning": "вмешательство, мера",
+      "example": "The evaluation measured reading progress six months after the intervention."
+    },
+    {
+      "title": "isolated",
+      "meaning": "изолированный",
+      "example": "The survey reached isolated communities with limited access to public transport."
+    },
+    {
+      "title": "media",
+      "meaning": "СМИ",
+      "example": "The paper examines how local media covered the opening of the new rail line."
+    },
+    {
+      "title": "mode",
+      "meaning": "режим, способ",
+      "example": "Respondents could choose their preferred mode of communication."
+    },
+    {
+      "title": "paradigm",
+      "meaning": "парадигма",
+      "example": "The article traces the emergence of a new paradigm in urban planning."
+    },
+    {
+      "title": "phenomenon",
+      "meaning": "явление",
+      "example": "The same phenomenon was observed in several unrelated field studies."
+    },
+    {
+      "title": "priority",
+      "meaning": "приоритет",
+      "example": "The committee gave priority to studies with clear sampling procedures."
+    },
+    {
+      "title": "prohibited",
+      "meaning": "запретил, запретили",
+      "example": "The rules prohibited the use of personal devices during the assessment."
+    },
+    {
+      "title": "publication",
+      "meaning": "публикация",
+      "example": "All datasets were checked before publication."
+    },
+    {
+      "title": "quotation",
+      "meaning": "цитата",
+      "example": "The historian included a short quotation from an unpublished letter."
+    },
+    {
+      "title": "release",
+      "meaning": "публикация, выпуск",
+      "example": "The release of the revised figures prompted further analysis of regional trends."
+    },
+    {
+      "title": "reverse",
+      "meaning": "обратить вспять",
+      "example": "The study considers whether restoring wetland vegetation can reverse the decline in bird populations."
+    },
+    {
+      "title": "simulation",
+      "meaning": "моделирование, имитация",
+      "example": "The simulation estimated the effects of adding a second bus route."
+    },
+    {
+      "title": "solely",
+      "meaning": "исключительно",
+      "example": "Admission to the programme was based solely on the written examination."
+    },
+    {
+      "title": "somewhat",
+      "meaning": "несколько, отчасти",
+      "example": "The revised estimate was somewhat lower than the figure published in May."
+    },
+    {
+      "title": "submitted",
+      "meaning": "подал, подали",
+      "example": "The researchers submitted their observations at the end of each week."
+    },
+    {
+      "title": "successive",
+      "meaning": "последовательный, следующий друг за другом",
+      "example": "The measurements were taken on four successive days."
+    },
+    {
+      "title": "survive",
+      "meaning": "выживать",
+      "example": "The trial tested whether native seedlings could survive under drier conditions."
+    },
+    {
+      "title": "thesis",
+      "meaning": "диссертация, выпускная работа",
+      "example": "Her thesis compares labour market outcomes in three coastal towns."
+    },
+    {
+      "title": "topic",
+      "meaning": "тема",
+      "example": "Each interview began with a broad question about the topic under discussion."
+    },
+    {
+      "title": "transmission",
+      "meaning": "передача",
+      "example": "The study examined heat transmission through different wall materials."
+    },
+    {
+      "title": "ultimately",
+      "meaning": "в конечном итоге",
+      "example": "The redesign ultimately reduced the time needed to process each application."
+    },
+    {
+      "title": "unique",
+      "meaning": "уникальный",
+      "example": "Each specimen received a unique code before it was placed in storage."
+    },
+    {
+      "title": "visible",
+      "meaning": "видимый, заметный",
+      "example": "The boundary was clearly visible on the satellite images."
+    },
+    {
+      "title": "voluntary",
+      "meaning": "добровольный",
+      "example": "Participation in the follow-up sessions was voluntary."
+    }
+  ]
+}

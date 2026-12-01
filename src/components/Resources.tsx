@@ -9,8 +9,12 @@ import { Heading } from './common';
 const BookChapter = lazy(() => import('./BookChapter').then(module => ({ default: module.BookChapter })));
 
 const BookContents = lazy(() => import('./BookChapter').then(module => ({ default: module.BookContents })));
+const AcademicWordList = lazy(() => import('./AcademicWordList').then(module => ({ default: module.AcademicWordList })));
+const academicWordListHref = '#resources/academic-word-list';
 
 export function Resources() {
+  const academicSublist = location.hash.match(/^#resources\/academic-word-list(?:\/(10|[1-9]))?$/);
+  if (academicSublist) return <AcademicWordList number={Number(academicSublist[1] ?? 1)} href={academicWordListHref} />;
   const number = gatsbyChapterNumber(location.hash);
   if (number) return <BookChapter number={number} />;
   return location.hash === gatsbyBookHref ? <BookContents /> : <ResourceCatalog />;
@@ -36,8 +40,13 @@ function ResourceCatalog() {
     } finally { setBusy(false); }
   }
   return <>
-    <Heading title="Ресурсы" label="Чтение и аудирование" detail="Полезные сайты и занятия, которые помогают превратить прочитанное в собственную речь." />
+    <Heading title="Ресурсы" detail="Академическая лексика, чтение и аудирование." />
     <div className="resource-catalog">
+      <article className="resource">
+        <h2 lang="en">Academic Word List</h2>
+        <p>570 семейств слов для академического английского. Выбери один из 10 подсписков, посмотри формы слов и добавь карточки для повторения.</p>
+        <div className="actions"><a className="button primary" href={academicWordListHref}>Открыть Academic Word List</a></div>
+      </article>
       <section aria-labelledby="bookshelf-title" className="bookshelf-grid">
         <h2 id="bookshelf-title">Книги и рассказы</h2>
         <article className="resource">

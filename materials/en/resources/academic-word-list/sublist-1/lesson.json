@@ -1,0 +1,311 @@
+{
+  "format": "fluent-thread",
+  "version": 1,
+  "language": "en",
+  "topic": {
+    "title": "Academic Word List · Sublist 1",
+    "prompt": "Опиши исследование, его метод и результаты. Используй несколько слов из подсписка."
+  },
+  "words": [
+    {
+      "title": "analysis",
+      "meaning": "анализ",
+      "example": "The analysis revealed a strong association between sleep and memory."
+    },
+    {
+      "title": "approach",
+      "meaning": "подход",
+      "example": "This approach allows researchers to compare results across studies."
+    },
+    {
+      "title": "area",
+      "meaning": "область исследования",
+      "example": "This area of research has received little attention."
+    },
+    {
+      "title": "assessment",
+      "meaning": "оценка",
+      "example": "The assessment focused on the long-term effects of the policy."
+    },
+    {
+      "title": "assume",
+      "meaning": "предполагать",
+      "example": "We assume that the observations are independent."
+    },
+    {
+      "title": "authority",
+      "meaning": "орган власти; полномочия",
+      "example": "The local authority published new guidelines for schools."
+    },
+    {
+      "title": "available",
+      "meaning": "доступный; имеющийся в наличии",
+      "example": "The data are available to other researchers."
+    },
+    {
+      "title": "benefit",
+      "meaning": "польза; преимущество",
+      "example": "A key benefit of this method is its low cost."
+    },
+    {
+      "title": "concept",
+      "meaning": "понятие; концепция",
+      "example": "The authors introduce the concept of social capital."
+    },
+    {
+      "title": "consistent",
+      "meaning": "согласующийся; последовательный",
+      "example": "These findings are consistent with previous research."
+    },
+    {
+      "title": "constitutional",
+      "meaning": "конституционный",
+      "example": "The court considered whether the law violated constitutional rights."
+    },
+    {
+      "title": "context",
+      "meaning": "контекст",
+      "example": "The results must be interpreted in their historical context."
+    },
+    {
+      "title": "contract",
+      "meaning": "договор; контракт",
+      "example": "The contract specifies the responsibilities of each party."
+    },
+    {
+      "title": "create",
+      "meaning": "создавать",
+      "example": "We used the survey responses to create a new dataset."
+    },
+    {
+      "title": "data",
+      "meaning": "данные",
+      "example": "The data were collected over a period of six months."
+    },
+    {
+      "title": "definition",
+      "meaning": "определение",
+      "example": "The article begins with a definition of food insecurity."
+    },
+    {
+      "title": "derived",
+      "meaning": "полученный (из); выведенный (из)",
+      "example": "The estimates were derived from census data."
+    },
+    {
+      "title": "distribution",
+      "meaning": "распределение",
+      "example": "The figure shows the distribution of income across regions."
+    },
+    {
+      "title": "economic",
+      "meaning": "экономический",
+      "example": "The report examines the economic effects of rising energy prices."
+    },
+    {
+      "title": "environment",
+      "meaning": "окружающая среда; условия",
+      "example": "The study examined the effect of light on plants in a controlled environment."
+    },
+    {
+      "title": "established",
+      "meaning": "установленный; общепринятый",
+      "example": "The researchers followed an established procedure."
+    },
+    {
+      "title": "estimate",
+      "meaning": "оценивать приблизительно; приблизительная оценка",
+      "example": "We used these data to estimate the total cost."
+    },
+    {
+      "title": "evidence",
+      "meaning": "доказательства; подтверждающие данные",
+      "example": "There is little evidence that the treatment improves recovery."
+    },
+    {
+      "title": "export",
+      "meaning": "экспорт; экспортировать",
+      "example": "The export of agricultural products increased last year."
+    },
+    {
+      "title": "factors",
+      "meaning": "факторы",
+      "example": "Several factors may explain the differences between the two groups."
+    },
+    {
+      "title": "financial",
+      "meaning": "финансовый",
+      "example": "The researchers collected data on the financial costs of the programme."
+    },
+    {
+      "title": "formula",
+      "meaning": "формула",
+      "example": "The formula gives the average rate of change."
+    },
+    {
+      "title": "function",
+      "meaning": "функция; назначение",
+      "example": "The function of this protein is still unclear."
+    },
+    {
+      "title": "identified",
+      "meaning": "выявленный; выявил(и)",
+      "example": "The researchers identified three common sources of error."
+    },
+    {
+      "title": "income",
+      "meaning": "доход",
+      "example": "Household income was recorded before and after the reform."
+    },
+    {
+      "title": "indicate",
+      "meaning": "указывать; свидетельствовать о",
+      "example": "The results indicate that the intervention reduced waiting times."
+    },
+    {
+      "title": "individual",
+      "meaning": "отдельный; отдельный человек",
+      "example": "We analysed individual responses before comparing the groups."
+    },
+    {
+      "title": "interpretation",
+      "meaning": "интерпретация; толкование",
+      "example": "The authors offer a different interpretation of the same data."
+    },
+    {
+      "title": "involved",
+      "meaning": "участвовал(и); включал(а)",
+      "example": "The trial involved twelve community clinics."
+    },
+    {
+      "title": "issues",
+      "meaning": "вопросы; проблемы",
+      "example": "The report addresses ethical issues in the use of personal data."
+    },
+    {
+      "title": "labour",
+      "meaning": "труд; рабочая сила",
+      "example": "The study examines changes in the demand for skilled labour."
+    },
+    {
+      "title": "legal",
+      "meaning": "правовой; законный",
+      "example": "The paper outlines the legal requirements for storing medical records."
+    },
+    {
+      "title": "legislation",
+      "meaning": "законодательство",
+      "example": "The new legislation sets limits on industrial emissions."
+    },
+    {
+      "title": "major",
+      "meaning": "основной; существенный",
+      "example": "A major limitation of the study is its small sample."
+    },
+    {
+      "title": "method",
+      "meaning": "метод; способ",
+      "example": "This method can detect small changes in temperature."
+    },
+    {
+      "title": "occur",
+      "meaning": "происходить; встречаться",
+      "example": "Most errors occur when the sample is prepared."
+    },
+    {
+      "title": "percent",
+      "meaning": "процент; процентов",
+      "example": "Ten percent of the participants left the study before it ended."
+    },
+    {
+      "title": "period",
+      "meaning": "период",
+      "example": "Measurements were taken over a period of three weeks."
+    },
+    {
+      "title": "policy",
+      "meaning": "политика; правила",
+      "example": "The university updated its data-sharing policy."
+    },
+    {
+      "title": "principle",
+      "meaning": "принцип",
+      "example": "The design is based on the principle of equal access."
+    },
+    {
+      "title": "procedure",
+      "meaning": "процедура; порядок действий",
+      "example": "The same procedure was followed at each site."
+    },
+    {
+      "title": "process",
+      "meaning": "процесс",
+      "example": "The process of recruiting participants took four months."
+    },
+    {
+      "title": "required",
+      "meaning": "необходимый; требовался",
+      "example": "Written consent was required before the interview."
+    },
+    {
+      "title": "research",
+      "meaning": "исследование; исследовательская работа",
+      "example": "Further research is needed to confirm these findings."
+    },
+    {
+      "title": "response",
+      "meaning": "ответ; реакция",
+      "example": "The team recorded the response to each stimulus."
+    },
+    {
+      "title": "role",
+      "meaning": "роль",
+      "example": "The study explores the role of feedback in language learning."
+    },
+    {
+      "title": "section",
+      "meaning": "раздел; часть",
+      "example": "The next section describes how the samples were selected."
+    },
+    {
+      "title": "sector",
+      "meaning": "сектор; отрасль",
+      "example": "Employment in the public sector fell during the period studied."
+    },
+    {
+      "title": "significant",
+      "meaning": "существенный; статистически значимый",
+      "example": "The difference between the two groups was statistically significant."
+    },
+    {
+      "title": "similar",
+      "meaning": "сходный; похожий",
+      "example": "The two studies produced similar results."
+    },
+    {
+      "title": "source",
+      "meaning": "источник",
+      "example": "The census was the main source of population data."
+    },
+    {
+      "title": "specific",
+      "meaning": "конкретный; определённый",
+      "example": "The interview focused on a specific stage of the hiring process."
+    },
+    {
+      "title": "structure",
+      "meaning": "структура; строение",
+      "example": "The researchers used imaging to examine the structure of the tissue."
+    },
+    {
+      "title": "theory",
+      "meaning": "теория",
+      "example": "The theory predicts that demand will fall as prices rise."
+    },
+    {
+      "title": "variables",
+      "meaning": "переменные",
+      "example": "The model accounts for variables such as age and income."
+    }
+  ]
+}

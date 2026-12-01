@@ -1,0 +1,311 @@
+{
+  "format": "fluent-thread",
+  "version": 1,
+  "language": "en",
+  "topic": {
+    "title": "Academic Word List · Sublist 3",
+    "prompt": "Опиши исследование, его метод и результаты. Используй несколько слов из подсписка."
+  },
+  "words": [
+    {
+      "title": "alternative",
+      "meaning": "альтернатива",
+      "example": "The authors tested a less expensive alternative to the standard field method."
+    },
+    {
+      "title": "circumstances",
+      "meaning": "обстоятельства",
+      "example": "The policy outlines the circumstances under which students may request an extension."
+    },
+    {
+      "title": "comments",
+      "meaning": "замечания",
+      "example": "The authors revised their methods section in response to the reviewers' comments."
+    },
+    {
+      "title": "compensation",
+      "meaning": "компенсация",
+      "example": "Participants received compensation for travel and childcare expenses."
+    },
+    {
+      "title": "components",
+      "meaning": "компоненты",
+      "example": "The analysis considered the effects of each of the four components separately."
+    },
+    {
+      "title": "consent",
+      "meaning": "согласие",
+      "example": "The interview began after the participant gave written consent."
+    },
+    {
+      "title": "considerable",
+      "meaning": "значительный",
+      "example": "There was considerable variation in completion rates across the five sites."
+    },
+    {
+      "title": "constant",
+      "meaning": "постоянный",
+      "example": "The temperature remained constant throughout the trial."
+    },
+    {
+      "title": "constraints",
+      "meaning": "ограничения",
+      "example": "Budget constraints limited the survey to three districts."
+    },
+    {
+      "title": "contribution",
+      "meaning": "вклад",
+      "example": "The model estimates the contribution of public transport to reductions in traffic."
+    },
+    {
+      "title": "convention",
+      "meaning": "принятое правило",
+      "example": "The report follows the convention of using italics for scientific names."
+    },
+    {
+      "title": "coordination",
+      "meaning": "координация",
+      "example": "The evacuation plan relies on close coordination between local agencies."
+    },
+    {
+      "title": "core",
+      "meaning": "основной",
+      "example": "The core argument of the article concerns access to public services."
+    },
+    {
+      "title": "corporate",
+      "meaning": "корпоративный",
+      "example": "The study examined the relationship between corporate ownership and research spending."
+    },
+    {
+      "title": "corresponding",
+      "meaning": "соответствующий",
+      "example": "Each table lists a district and its corresponding population estimate."
+    },
+    {
+      "title": "criteria",
+      "meaning": "критерии",
+      "example": "The authors defined three criteria for including studies in the review."
+    },
+    {
+      "title": "deduction",
+      "meaning": "логический вывод",
+      "example": "The deduction follows from two assumptions stated at the beginning of the chapter."
+    },
+    {
+      "title": "demonstrate",
+      "meaning": "показать",
+      "example": "The results demonstrate how changes in soil moisture affect seed germination."
+    },
+    {
+      "title": "document",
+      "meaning": "документ",
+      "example": "The document outlines the procedures for collecting and storing interview data."
+    },
+    {
+      "title": "dominant",
+      "meaning": "преобладающий",
+      "example": "The dominant source of household energy in the district was natural gas."
+    },
+    {
+      "title": "emphasis",
+      "meaning": "особое внимание",
+      "example": "The revised curriculum places greater emphasis on independent research."
+    },
+    {
+      "title": "ensure",
+      "meaning": "обеспечивать",
+      "example": "The facilitators used a shared script to ensure consistency across sessions."
+    },
+    {
+      "title": "excluded",
+      "meaning": "исключили",
+      "example": "The authors excluded records with missing dates from the analysis."
+    },
+    {
+      "title": "framework",
+      "meaning": "концептуальная основа",
+      "example": "The proposed framework connects changes in land use with changes in water demand."
+    },
+    {
+      "title": "funds",
+      "meaning": "средства",
+      "example": "The grant provided funds for fieldwork and data analysis."
+    },
+    {
+      "title": "illustrated",
+      "meaning": "проиллюстрировали",
+      "example": "The authors illustrated the method with a worked example from the pilot study."
+    },
+    {
+      "title": "immigration",
+      "meaning": "иммиграция",
+      "example": "The study examined how immigration shaped the growth of port cities."
+    },
+    {
+      "title": "implies",
+      "meaning": "подразумевает",
+      "example": "A delay in reporting implies that the latest figures may be incomplete."
+    },
+    {
+      "title": "initial",
+      "meaning": "первоначальный",
+      "example": "The initial estimate was revised after the second round of interviews."
+    },
+    {
+      "title": "instance",
+      "meaning": "случай",
+      "example": "The observers recorded one instance of a participant skipping the final question."
+    },
+    {
+      "title": "interaction",
+      "meaning": "взаимодействие",
+      "example": "The study examined how interaction between peers affects classroom participation."
+    },
+    {
+      "title": "justification",
+      "meaning": "обоснование",
+      "example": "The protocol provides a justification for using two different sampling methods."
+    },
+    {
+      "title": "layer",
+      "meaning": "слой",
+      "example": "The researchers collected soil from the upper layer at each site."
+    },
+    {
+      "title": "link",
+      "meaning": "связь",
+      "example": "The data suggest a link between commuting time and job satisfaction."
+    },
+    {
+      "title": "location",
+      "meaning": "местоположение",
+      "example": "The field team recorded the location of every monitoring station."
+    },
+    {
+      "title": "maximum",
+      "meaning": "максимальный",
+      "example": "The maximum permitted sample size was set before recruitment began."
+    },
+    {
+      "title": "minorities",
+      "meaning": "меньшинства",
+      "example": "The interviews explored how linguistic minorities access local services."
+    },
+    {
+      "title": "negative",
+      "meaning": "отрицательный",
+      "example": "The data showed a negative correlation between humidity and evaporation."
+    },
+    {
+      "title": "outcomes",
+      "meaning": "результаты",
+      "example": "The evaluation compared learning outcomes across three teaching methods."
+    },
+    {
+      "title": "partnership",
+      "meaning": "партнёрство",
+      "example": "A partnership with local libraries made the survey available in rural areas."
+    },
+    {
+      "title": "philosophy",
+      "meaning": "философия",
+      "example": "The chapter examines how political philosophy shaped debates about citizenship."
+    },
+    {
+      "title": "physical",
+      "meaning": "физический",
+      "example": "The team tested the physical properties of concrete made with recycled material."
+    },
+    {
+      "title": "proportion",
+      "meaning": "доля",
+      "example": "The proportion of respondents working remotely rose during the study period."
+    },
+    {
+      "title": "published",
+      "meaning": "опубликовали",
+      "example": "The researchers published their findings after a second round of fieldwork."
+    },
+    {
+      "title": "reaction",
+      "meaning": "реакция",
+      "example": "The reaction produced a gas that the team collected and measured."
+    },
+    {
+      "title": "registered",
+      "meaning": "зарегистрировали",
+      "example": "The team registered the study protocol before enrolling the first participant."
+    },
+    {
+      "title": "reliance",
+      "meaning": "зависимость",
+      "example": "The report links the district's reliance on imported fuel to fluctuations in energy costs."
+    },
+    {
+      "title": "removed",
+      "meaning": "удалили",
+      "example": "The researchers removed duplicate entries before calculating the response rate."
+    },
+    {
+      "title": "scheme",
+      "meaning": "система",
+      "example": "The coding scheme allowed researchers to group interview responses by theme."
+    },
+    {
+      "title": "sequence",
+      "meaning": "последовательность",
+      "example": "The software presented each participant with the same sequence of images."
+    },
+    {
+      "title": "sex",
+      "meaning": "пол",
+      "example": "The study reports the distribution of participants by age and sex."
+    },
+    {
+      "title": "shift",
+      "meaning": "сдвиг",
+      "example": "The census revealed a shift in employment from manufacturing to services."
+    },
+    {
+      "title": "specified",
+      "meaning": "указали",
+      "example": "The authors specified the age range for each demographic group."
+    },
+    {
+      "title": "sufficient",
+      "meaning": "достаточный",
+      "example": "Two weeks provided sufficient time to record the short-term changes."
+    },
+    {
+      "title": "task",
+      "meaning": "задание",
+      "example": "Each participant completed the reading task in a quiet room."
+    },
+    {
+      "title": "technical",
+      "meaning": "технический",
+      "example": "The appendix describes the technical requirements for operating the sensors."
+    },
+    {
+      "title": "techniques",
+      "meaning": "методы",
+      "example": "The researchers compared three techniques for measuring soil moisture."
+    },
+    {
+      "title": "technology",
+      "meaning": "технология",
+      "example": "The study examined how remote sensing technology improved estimates of forest cover."
+    },
+    {
+      "title": "validity",
+      "meaning": "валидность",
+      "example": "The authors assessed the validity of the questionnaire against independent observations."
+    },
+    {
+      "title": "volume",
+      "meaning": "объём",
+      "example": "The volume of water collected varied with the width of the channel."
+    }
+  ]
+}

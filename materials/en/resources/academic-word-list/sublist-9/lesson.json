@@ -1,0 +1,316 @@
+{
+  "format": "fluent-thread",
+  "version": 1,
+  "language": "en",
+  "topic": {
+    "title": "Academic Word List · Sublist 9",
+    "prompt": "Опиши исследование, его метод и результаты. Используй несколько слов из подсписка."
+  },
+  "words": [
+    {
+      "title": "accommodation",
+      "meaning": "жильё",
+      "example": "The grant covered temporary accommodation for researchers working at remote sites."
+    },
+    {
+      "title": "analogous",
+      "meaning": "аналогичный",
+      "example": "The response observed in the second trial was analogous to that seen in the first."
+    },
+    {
+      "title": "anticipated",
+      "meaning": "ожидаемый",
+      "example": "The anticipated savings depend on how often the equipment needs servicing."
+    },
+    {
+      "title": "assurance",
+      "meaning": "гарантия",
+      "example": "The committee sought assurance that the survey responses would remain confidential."
+    },
+    {
+      "title": "attained",
+      "meaning": "достигли",
+      "example": "Most sites attained the target for annual reductions in water use."
+    },
+    {
+      "title": "behalf",
+      "meaning": "от имени",
+      "example": "The chair presented the recommendations on behalf of the working group."
+    },
+    {
+      "title": "bulk",
+      "meaning": "основная часть",
+      "example": "The bulk of the grant was spent on recruiting and training field staff."
+    },
+    {
+      "title": "ceases",
+      "meaning": "прекращается",
+      "example": "Monitoring ceases once the final set of readings has been recorded."
+    },
+    {
+      "title": "coherence",
+      "meaning": "связность",
+      "example": "Moving the definition to the first section improved the coherence of the argument."
+    },
+    {
+      "title": "coincide",
+      "meaning": "совпадать",
+      "example": "The highest traffic volumes coincide with the start of the school day."
+    },
+    {
+      "title": "commenced",
+      "meaning": "началось",
+      "example": "Data collection commenced three weeks after the research team received approval."
+    },
+    {
+      "title": "incompatible",
+      "meaning": "несовместимый",
+      "example": "The new reporting format was incompatible with the older database."
+    },
+    {
+      "title": "concurrent",
+      "meaning": "одновременный",
+      "example": "The analysis accounted for concurrent changes in fuel prices and transit fares."
+    },
+    {
+      "title": "confined",
+      "meaning": "ограниченный",
+      "example": "Sampling was confined to sites within the original survey boundary."
+    },
+    {
+      "title": "controversy",
+      "meaning": "спор",
+      "example": "The proposal sparked controversy over how local schools should be funded."
+    },
+    {
+      "title": "conversely",
+      "meaning": "и наоборот",
+      "example": "Evaporation slowed in humid air and, conversely, accelerated in dry air."
+    },
+    {
+      "title": "device",
+      "meaning": "устройство",
+      "example": "A portable device recorded changes in air pressure at each site."
+    },
+    {
+      "title": "devoted",
+      "meaning": "посвящённый",
+      "example": "The report includes a chapter devoted to changes in coastal land use."
+    },
+    {
+      "title": "diminished",
+      "meaning": "уменьшилось",
+      "example": "Participation diminished as travel costs increased."
+    },
+    {
+      "title": "distorted",
+      "meaning": "исказил",
+      "example": "A fault in the sensor distorted the readings from the first week."
+    },
+    {
+      "title": "distortion",
+      "meaning": "искажение",
+      "example": "The wide-angle lens introduced distortion near the edges of the image."
+    },
+    {
+      "title": "duration",
+      "meaning": "продолжительность",
+      "example": "The duration of each interview depended on the number of topics discussed."
+    },
+    {
+      "title": "erosion",
+      "meaning": "эрозия",
+      "example": "Vegetation along the bank helped reduce soil erosion during heavy rainfall."
+    },
+    {
+      "title": "ethical",
+      "meaning": "этический",
+      "example": "The study received ethical approval before the researchers contacted participants."
+    },
+    {
+      "title": "format",
+      "meaning": "формат",
+      "example": "The data are available in a format that most spreadsheet programs can open."
+    },
+    {
+      "title": "founded",
+      "meaning": "основан",
+      "example": "The institute was founded to support research on regional agriculture."
+    },
+    {
+      "title": "inherent",
+      "meaning": "присущий",
+      "example": "The report discusses the uncertainty inherent in long-term population forecasts."
+    },
+    {
+      "title": "insights",
+      "meaning": "ценные сведения",
+      "example": "The interviews provided insights into how farmers adapt to prolonged droughts."
+    },
+    {
+      "title": "integral",
+      "meaning": "неотъемлемый",
+      "example": "Community consultation was an integral part of the planning process."
+    },
+    {
+      "title": "intermediate",
+      "meaning": "промежуточный",
+      "example": "The mixture was filtered at an intermediate stage to remove solid particles."
+    },
+    {
+      "title": "manual",
+      "meaning": "руководство",
+      "example": "The laboratory manual explains how to calibrate the instrument."
+    },
+    {
+      "title": "mature",
+      "meaning": "зрелый",
+      "example": "The survey compared water use in young and mature forests."
+    },
+    {
+      "title": "mediation",
+      "meaning": "посредничество",
+      "example": "Both parties agreed to mediation after several rounds of unsuccessful negotiations."
+    },
+    {
+      "title": "medium",
+      "meaning": "среда",
+      "example": "The cells were grown in a medium containing additional nutrients."
+    },
+    {
+      "title": "military",
+      "meaning": "военный",
+      "example": "The archive holds records from both civilian and military hospitals."
+    },
+    {
+      "title": "minimal",
+      "meaning": "минимальный",
+      "example": "The upgrade caused minimal disruption to scheduled classes."
+    },
+    {
+      "title": "mutual",
+      "meaning": "взаимный",
+      "example": "The agreement established a framework for mutual support during emergencies."
+    },
+    {
+      "title": "norms",
+      "meaning": "нормы",
+      "example": "The study examined how social norms influence attitudes toward remote work."
+    },
+    {
+      "title": "overlap",
+      "meaning": "пересекаться",
+      "example": "In several districts, the two programs overlap and serve the same households."
+    },
+    {
+      "title": "passive",
+      "meaning": "пассивный",
+      "example": "The building uses passive cooling to reduce electricity demand in summer."
+    },
+    {
+      "title": "portion",
+      "meaning": "часть",
+      "example": "A portion of each sample was retained for independent analysis."
+    },
+    {
+      "title": "preliminary",
+      "meaning": "предварительный",
+      "example": "The preliminary results suggest that waiting times fell after the change."
+    },
+    {
+      "title": "protocol",
+      "meaning": "протокол",
+      "example": "The protocol specifies the conditions under which an interview may be stopped."
+    },
+    {
+      "title": "qualitative",
+      "meaning": "качественный",
+      "example": "We used qualitative interviews to explore why some households declined assistance."
+    },
+    {
+      "title": "refine",
+      "meaning": "уточнить, доработать",
+      "example": "The pilot study helped us refine the questions before the main survey."
+    },
+    {
+      "title": "relaxed",
+      "meaning": "смягчили",
+      "example": "Officials relaxed the eligibility requirements after reviewing the first round of applications."
+    },
+    {
+      "title": "restraints",
+      "meaning": "ограничения",
+      "example": "Budgetary restraints delayed the expansion of the monitoring network."
+    },
+    {
+      "title": "revolution",
+      "meaning": "революция",
+      "example": "The Industrial Revolution reshaped how cities organized work and housing."
+    },
+    {
+      "title": "rigid",
+      "meaning": "жёсткий",
+      "example": "A rigid timetable made it difficult to accommodate changes in field conditions."
+    },
+    {
+      "title": "route",
+      "meaning": "маршрут",
+      "example": "The survey team mapped the safest route to each sampling site."
+    },
+    {
+      "title": "scenario",
+      "meaning": "сценарий",
+      "example": "In the highest-growth scenario, water demand exceeds current supply by 2040."
+    },
+    {
+      "title": "sphere",
+      "meaning": "сфера",
+      "example": "The reform expanded the sphere of local decision-making in public education."
+    },
+    {
+      "title": "subordinate",
+      "meaning": "подчинённый",
+      "example": "The auditors interviewed department heads and their subordinate staff."
+    },
+    {
+      "title": "supplementary",
+      "meaning": "дополнительный",
+      "example": "The supplementary tables give separate estimates for each age group."
+    },
+    {
+      "title": "suspended",
+      "meaning": "приостановили",
+      "example": "Researchers suspended fieldwork after heavy rain flooded the access road."
+    },
+    {
+      "title": "team",
+      "meaning": "команда",
+      "example": "The team met each week to review progress and resolve discrepancies."
+    },
+    {
+      "title": "temporary",
+      "meaning": "временный",
+      "example": "The library moved to a temporary building while repairs were underway."
+    },
+    {
+      "title": "trigger",
+      "meaning": "вызывать",
+      "example": "A rapid rise in temperature can trigger changes in the timing of flowering."
+    },
+    {
+      "title": "unified",
+      "meaning": "единый",
+      "example": "The agencies adopted a unified system for reporting flood damage."
+    },
+    {
+      "title": "violation",
+      "meaning": "нарушение",
+      "example": "The inspection found a violation of the rules on chemical storage."
+    },
+    {
+      "title": "vision",
+      "meaning": "видение",
+      "example": "The strategy sets out a vision for a city with affordable, reliable public transport."
+    }
+  ]
+}

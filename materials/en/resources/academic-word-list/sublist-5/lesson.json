@@ -1,0 +1,311 @@
+{
+  "format": "fluent-thread",
+  "version": 1,
+  "language": "en",
+  "topic": {
+    "title": "Academic Word List · Sublist 5",
+    "prompt": "Опиши исследование, его метод и результаты. Используй несколько слов из подсписка."
+  },
+  "words": [
+    {
+      "title": "academic",
+      "meaning": "академический, учебный",
+      "example": "The study examined how travel time affects academic performance among first-year students."
+    },
+    {
+      "title": "adjustment",
+      "meaning": "корректировка",
+      "example": "The estimate required an adjustment for seasonal changes in demand."
+    },
+    {
+      "title": "alter",
+      "meaning": "изменять",
+      "example": "A change in the sampling method could alter the results."
+    },
+    {
+      "title": "amendment",
+      "meaning": "поправка",
+      "example": "The amendment extended the deadline for submitting public comments."
+    },
+    {
+      "title": "aware",
+      "meaning": "осведомлённый, знающий",
+      "example": "Most respondents were aware of the program before receiving the survey."
+    },
+    {
+      "title": "capacity",
+      "meaning": "вместимость",
+      "example": "The new reading room has a capacity of eighty people."
+    },
+    {
+      "title": "challenge",
+      "meaning": "трудность, сложная задача",
+      "example": "Recruiting enough participants remained the main challenge for the research team."
+    },
+    {
+      "title": "clause",
+      "meaning": "положение, пункт договора",
+      "example": "A clause in the contract required an independent review of costs."
+    },
+    {
+      "title": "compounds",
+      "meaning": "химические соединения",
+      "example": "The laboratory identified three compounds in the water samples."
+    },
+    {
+      "title": "conflict",
+      "meaning": "конфликт, противоречие",
+      "example": "The report documented a conflict between regional and national planning rules."
+    },
+    {
+      "title": "consultation",
+      "meaning": "консультация, обсуждение",
+      "example": "The policy took shape after consultation with local residents."
+    },
+    {
+      "title": "contact",
+      "meaning": "контакт, связь",
+      "example": "The team kept in contact with participants throughout the study."
+    },
+    {
+      "title": "decline",
+      "meaning": "снижение, спад",
+      "example": "The report recorded a decline in bus use after the fares increased."
+    },
+    {
+      "title": "discretion",
+      "meaning": "право действовать по своему усмотрению",
+      "example": "The rules gave regional offices discretion to extend the deadline."
+    },
+    {
+      "title": "draft",
+      "meaning": "черновик, проект документа",
+      "example": "The committee circulated a draft of the report for feedback."
+    },
+    {
+      "title": "enable",
+      "meaning": "позволять, давать возможность",
+      "example": "The new indicators enable analysts to compare outcomes across regions."
+    },
+    {
+      "title": "energy",
+      "meaning": "энергия",
+      "example": "The audit measured how much energy each building used during the winter."
+    },
+    {
+      "title": "enforcement",
+      "meaning": "обеспечение соблюдения, контроль исполнения",
+      "example": "The report called for clearer rules on enforcement of water quality standards."
+    },
+    {
+      "title": "entities",
+      "meaning": "организации, субъекты",
+      "example": "The registry includes both public and private entities that manage residential property."
+    },
+    {
+      "title": "equivalent",
+      "meaning": "равноценный, эквивалентный",
+      "example": "A local travel allowance was equivalent to about five percent of average monthly pay."
+    },
+    {
+      "title": "evolution",
+      "meaning": "развитие, эволюция",
+      "example": "The archive traces the evolution of the city's public transport network."
+    },
+    {
+      "title": "expansion",
+      "meaning": "расширение",
+      "example": "The expansion of the bus network shortened journeys to the city center."
+    },
+    {
+      "title": "exposure",
+      "meaning": "воздействие, подверженность",
+      "example": "The study assessed exposure to traffic noise in schools near major roads."
+    },
+    {
+      "title": "external",
+      "meaning": "внешний",
+      "example": "An external auditor reviewed the organization's financial records."
+    },
+    {
+      "title": "facilitate",
+      "meaning": "облегчать, содействовать",
+      "example": "Shared definitions facilitate comparison between the two surveys."
+    },
+    {
+      "title": "fundamental",
+      "meaning": "основополагающий, ключевой",
+      "example": "The results point to a fundamental weakness in the sampling method."
+    },
+    {
+      "title": "generated",
+      "meaning": "получил, сформировал",
+      "example": "The simulation generated a separate estimate for each set of assumptions."
+    },
+    {
+      "title": "generation",
+      "meaning": "поколение",
+      "example": "The historians interviewed a generation of workers who entered the industry before automation."
+    },
+    {
+      "title": "image",
+      "meaning": "изображение, снимок",
+      "example": "The satellite image shows how far the river spread during the flood."
+    },
+    {
+      "title": "liberal",
+      "meaning": "либеральный",
+      "example": "The article compares liberal and conservative approaches to welfare policy."
+    },
+    {
+      "title": "licence",
+      "meaning": "лицензия, разрешение",
+      "example": "The operator needs a licence to use the site for commercial events."
+    },
+    {
+      "title": "logic",
+      "meaning": "логика",
+      "example": "The appendix explains the logic behind the rules for selecting records."
+    },
+    {
+      "title": "marginal",
+      "meaning": "незначительный, минимальный",
+      "example": "The revised timetable produced only a marginal improvement in punctuality."
+    },
+    {
+      "title": "medical",
+      "meaning": "медицинский",
+      "example": "The researchers used medical records to confirm the dates of hospital visits."
+    },
+    {
+      "title": "mental",
+      "meaning": "психический",
+      "example": "The survey included questions about mental health and access to support."
+    },
+    {
+      "title": "modified",
+      "meaning": "изменённый, доработанный",
+      "example": "The team tested a modified version of the questionnaire in a second pilot study."
+    },
+    {
+      "title": "monitoring",
+      "meaning": "наблюдение, мониторинг",
+      "example": "Long-term monitoring revealed a steady rise in river temperatures."
+    },
+    {
+      "title": "network",
+      "meaning": "сеть",
+      "example": "The region's network of libraries provides access to digital archives."
+    },
+    {
+      "title": "notion",
+      "meaning": "представление, понятие",
+      "example": "The essay examines the notion of fairness in school admissions."
+    },
+    {
+      "title": "objective",
+      "meaning": "цель, задача",
+      "example": "The main objective was to estimate how much time patients spent waiting."
+    },
+    {
+      "title": "orientation",
+      "meaning": "вводный инструктаж, ознакомительная программа",
+      "example": "New staff received an orientation before they began interviewing participants."
+    },
+    {
+      "title": "perspective",
+      "meaning": "точка зрения",
+      "example": "The evaluation considered the policy from the perspective of rural households."
+    },
+    {
+      "title": "precise",
+      "meaning": "точный",
+      "example": "The instrument made it possible to take precise measurements of water depth."
+    },
+    {
+      "title": "prime",
+      "meaning": "главный, первостепенный",
+      "example": "The valley was a prime location for the study because of its long rainfall record."
+    },
+    {
+      "title": "psychology",
+      "meaning": "психология",
+      "example": "The authors drew on cognitive psychology to explain differences in recall."
+    },
+    {
+      "title": "pursue",
+      "meaning": "стремиться к, строить (карьеру)",
+      "example": "Many graduates decided to pursue careers in public service."
+    },
+    {
+      "title": "ratio",
+      "meaning": "соотношение",
+      "example": "The ratio of teachers to students varied considerably across districts."
+    },
+    {
+      "title": "rejected",
+      "meaning": "отклонил, отверг",
+      "example": "The committee rejected the proposal because its operating costs were too high."
+    },
+    {
+      "title": "revenue",
+      "meaning": "выручка, доход",
+      "example": "The museum's ticket revenue rose after it introduced evening opening hours."
+    },
+    {
+      "title": "stability",
+      "meaning": "стабильность, устойчивость",
+      "example": "The researchers tested the stability of the estimates across different samples."
+    },
+    {
+      "title": "styles",
+      "meaning": "стили, способы",
+      "example": "The study compared the teaching styles used in small and large classes."
+    },
+    {
+      "title": "substitution",
+      "meaning": "замена, подстановка",
+      "example": "The substitution of recycled paper for coated paper reduced printing costs."
+    },
+    {
+      "title": "sustainable",
+      "meaning": "устойчивый, экологически ответственный",
+      "example": "The region invested in sustainable transport to reduce emissions from cars."
+    },
+    {
+      "title": "symbolic",
+      "meaning": "символический",
+      "example": "The monument has symbolic importance for the surrounding community."
+    },
+    {
+      "title": "target",
+      "meaning": "целевой показатель",
+      "example": "The city reached its target of 500 new rental homes ahead of schedule."
+    },
+    {
+      "title": "transition",
+      "meaning": "переход",
+      "example": "The study followed the transition from printed records to a digital archive."
+    },
+    {
+      "title": "trend",
+      "meaning": "тенденция",
+      "example": "The data show a gradual downward trend in weekday traffic."
+    },
+    {
+      "title": "version",
+      "meaning": "версия",
+      "example": "The revised version of the report includes a map of the study area."
+    },
+    {
+      "title": "welfare",
+      "meaning": "благополучие, благосостояние",
+      "example": "The survey assessed the welfare of seasonal workers in the region."
+    },
+    {
+      "title": "whereas",
+      "meaning": "тогда как, в то время как",
+      "example": "Rural enrollment rose in the final year, whereas urban enrollment remained stable."
+    }
+  ]
+}
