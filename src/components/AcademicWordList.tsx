@@ -1,10 +1,10 @@
-import { useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import families from '../../materials/en/resources/academic-word-list/families.json';
 import { useWorkspace } from '../context';
 import { academicSublists } from '../domain/academic-word-content';
 import { importAcademicSublist } from '../domain/academic-word-list';
 import { normalize, selectLanguage } from '../domain/model';
-import { Fold, Heading, VoiceButtons } from './common';
+import { Heading, VoiceButtons } from './common';
 import { ContextualWordBack } from './ContextualWordCard';
 import { LessonVocabulary } from './LessonPractice';
 
@@ -25,6 +25,17 @@ export function AcademicWordList({ number, href }: { number: number; href: strin
   const { study, update, notify } = useWorkspace();
   const [query, setQuery] = useState('');
   const [busy, setBusy] = useState(false);
+  const selectedRoute = location.hash !== href;
+  const listHeading = useRef<HTMLHeadingElement>(null);
+  const focusList = useCallback(() => {
+    listHeading.current?.scrollIntoView({ block: 'start' });
+    listHeading.current?.focus({ preventScroll: true });
+  }, []);
+  useEffect(() => {
+    if (!selectedRoute) return;
+    const frame = requestAnimationFrame(focusList);
+    return () => cancelAnimationFrame(frame);
+  }, [focusList, number, selectedRoute]);
   const { packet, cards } = academicSublists[number - 1];
   const selectedList = sublistNavigation[number - 1];
   const topic = study.topics.find(topic => topic.language === packet.language &&
@@ -34,6 +45,7 @@ export function AcademicWordList({ number, href }: { number: number; href: strin
     .map(word => normalize(word.title, packet.language)));
   const complete = packet.words.every(word => saved.has(normalize(word.title, packet.language)));
   const english = study.language === packet.language;
+  const canOpenCards = !complete || !english;
   const search = normalize(query, packet.language);
   const visible = search ? allFamilies.filter(family => family.forms.some(form => form.includes(search)) ||
     family.cards.some(card => normalize(card.meaning, packet.language).includes(search))) : allFamilies.filter(family => family.number === number);
@@ -55,24 +67,30 @@ export function AcademicWordList({ number, href }: { number: number; href: strin
     <Heading title="Academic Word List" label="Академический английский"
       detail="Списки идут по частотности слов в академических текстах. Начни с Sublist 1 — там самые частые слова AWL." />
     <div className="resource-catalog">
+      <nav className="school-lesson-groups" aria-label="Списки Academic Word List">
+        {sublistNavigation.map(list => <a key={list.number} href={href + '/' + list.number}
+          className="button school-lesson-choice" aria-current={number === list.number ? 'page' : undefined}
+          onClick={event => {
+            if (event.currentTarget.hash === location.hash &&
+                !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+              event.preventDefault();
+              focusList();
+            }
+          }}>
+          <span><span lang="en">{list.title}</span>
+            <small>Карточек · {list.count} · <span lang="en">{list.examples}</span></small>
+          </span>
+        </a>)}
+      </nav>
       <section className="resource" aria-labelledby="academic-sublist-title">
-        <h2 id="academic-sublist-title" lang="en">{selectedList.title}</h2>
+        <h2 id="academic-sublist-title" ref={listHeading} tabIndex={-1} lang="en">{selectedList.title}</h2>
         <p className="sub">Карточек в списке · {selectedList.count} · <span lang="en">{selectedList.examples}</span></p>
-        <Fold title={`Все ${sublistNavigation.length} списков и примеры слов`}>
-          <nav className="school-lesson-groups" aria-label="Списки Academic Word List">
-            {sublistNavigation.map(list => <a key={list.number} href={href + '/' + list.number}
-              className="button school-lesson-choice" aria-current={number === list.number ? 'page' : undefined}>
-              <span><span lang="en">{list.title}</span>
-                <small>Карточек · {list.count} · <span lang="en">{list.examples}</span></small>
-              </span>
-            </a>)}
-          </nav>
-        </Fold>
         <p>Вспомни слово по предложению с пропуском. На обороте — значение, часть речи и разбор употребления.</p>
-        {(!complete || !english) && <div className="actions">
-          <button type="button" className="primary" disabled={busy} onClick={openCards}>
+        {(canOpenCards || selectedRoute) && <div className="actions">
+          {canOpenCards && <button type="button" className="primary" disabled={busy} onClick={openCards}>
             {busy ? 'Открываем…' : complete ? 'Открыть карточки на английском' : 'Добавить карточки в «Мои слова»'}
-          </button>
+          </button>}
+          {selectedRoute && <a href={href}>↑ Все списки AWL</a>}
         </div>}
         {topic && english && <LessonVocabulary topicId={topic.id} contexts={cards} />}
       </section>
