@@ -140,6 +140,9 @@
 }
 .word-review-ratings button { display: grid; gap: 3px; }
 .word-review-ratings small { color: inherit; font-weight: 400; }
+.word-card-preview > header > h2 { flex-basis: 0; }
+.word-card-preview p + p { margin-block-start: 8px; }
+.word-card-preview li { overflow-wrap: anywhere; }
 
 .word-examples > div,
 .phrase-imitation .reference { background: var(--reading-paper); }

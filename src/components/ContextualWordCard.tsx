@@ -10,11 +10,13 @@ export function ContextSentence({ card }: { card: Pick<CardContent, 'title' | 'e
     index % 2 === 0 ? part : <mark className="context-word-target" key={index}>{part}</mark>)}</span>;
 }
 
-export function ContextualWordBack({ card }: { card: CardContent }) {
+export function ContextualWordBack({ card, showTitle = true }: { card: CardContent; showTitle?: boolean }) {
   const language = card.language ?? 'en';
   const { analysis } = card;
   return <>
-    <p><strong lang={language}>{card.title}</strong> {analysis && <small>· {analysis.partOfSpeech}</small>}</p>
+    {showTitle
+      ? <p><strong lang={language}>{card.title}</strong> {analysis && <small>· {analysis.partOfSpeech}</small>}</p>
+      : analysis && <p className="sub">{analysis.partOfSpeech}</p>}
     {card.example && <p lang={language}><ContextSentence card={card} /></p>}
     {card.meaning.trim() ? <p><strong>Значение</strong> · {card.meaning}</p> : <p className="sub">У слова пока нет значения.</p>}
     {analysis && <>

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useWorkspace } from '../context';
 import { deleteReviewKeys, readReviewSummaries } from '../domain/anki-history';
 import type { ReviewSummary } from '../domain/anki-history';
@@ -11,6 +11,7 @@ import { matchesDeck, wordDeckLabel } from '../domain/anki-decks';
 import { DeckFilter } from './DeckFilter';
 import { AnkiHistory } from './AnkiHistory';
 import { WordExamples } from './WordExamples';
+import { WordCardDialog } from './WordCardDialog';
 
 type Filter = 'all' | VocabularyLevel;
 
@@ -30,6 +31,9 @@ export function WordLibrary({ latest, initiallyLatest }: { latest?: AnkiImportRe
   const [selected, setSelected] = useState(new Set<string>());
   const [confirm, setConfirm] = useState<'selected' | 'all'>();
   const [deleting, setDeleting] = useState(false);
+  const [previewId, setPreviewId] = useState<string>();
+  const previewButton = useRef<HTMLButtonElement>(null);
+  const previewWord = previewId ? active.words.find(word => word.id === previewId) : undefined;
   const { language } = study;
   useEffect(() => {
     if (!active.words.some(word => word.ankiReviews)) return;
@@ -126,7 +130,10 @@ export function WordLibrary({ latest, initiallyLatest }: { latest?: AnkiImportRe
           });
         }} /><span lang={word.language}>{word.title}</span></label>
         : <button type="button" onClick={() => practice(word.id)} lang={word.language}>{word.title}</button>}
-        <small>{wordDeckLabel(word)}</small></div>
+        <small>{wordDeckLabel(word)}</small>
+        <button type="button" className="subtle" aria-haspopup="dialog" aria-label={'Открыть карточку слова ' + word.title}
+          onClick={event => { previewButton.current = event.currentTarget; setPreviewId(word.id); }}>Карточка</button>
+        </div>
         <div className="vocabulary-context"><p>{word.meaning || 'Значение пока не добавлено'}</p>
           <WordExamples word={word} /><AnkiHistory word={word} /></div>
         <div className="vocabulary-progress"><span className={"vocabulary-badge status-" + status.level}>{vocabularyLabels[status.level]}</span><p className="sub">{status.source}</p>{summary && <p className="sub">Anki: {summary.recalled} из {summary.total} «Хорошо» / «Легко»</p>}<label>Уровень владения <select aria-label={'Статус · ' + word.title} value={word.vocabularyLevel ?? ''}
@@ -141,5 +148,10 @@ export function WordLibrary({ latest, initiallyLatest }: { latest?: AnkiImportRe
       </article>)}</div>
       {!found.length && <p className="sub">Нет слов по этому фильтру.</p>}
       {lastPage > 0 && navigation}
+      {previewWord && <WordCardDialog key={previewWord.id} word={previewWord} onClose={() => {
+        setPreviewId(undefined);
+        previewButton.current?.focus({ preventScroll: true });
+        previewButton.current = null;
+      }} />}
   </section>;
 }
