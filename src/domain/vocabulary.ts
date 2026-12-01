@@ -1,6 +1,7 @@
 import type { ReviewSummary } from './anki-history';
-import { lastSpoken } from './model';
+import { lastSpoken } from './model.ts';
 import type { PracticeResult, Study, VocabularyLevel, Word } from './model';
+import type { ContextualWord, WordReviewContent } from './word-in-context';
 
 export const vocabularyLabels: Record<VocabularyLevel, string> = {
   learning: 'Учу', passive: 'Пассивный', active: 'Активный'
@@ -20,6 +21,12 @@ export function wordExamples(word: Word) {
     }
   }
   return [...examples.values()];
+}
+
+export function libraryWordReviewContent(word: Word, reference?: ContextualWord): WordReviewContent {
+  const example = wordExamples(word)[0]?.text ?? reference?.example ?? '';
+  return { title: word.title, meaning: word.meaning, language: word.language, example,
+    analysis: reference && example === reference.example ? reference.analysis : undefined };
 }
 
 export function vocabularyStatus(word: Word, result?: PracticeResult, summary?: ReviewSummary) {

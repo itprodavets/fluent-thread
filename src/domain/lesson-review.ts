@@ -2,7 +2,7 @@ import { materialReviewDue, reviewResources } from './material-review.ts';
 import type { PracticeResult, Study, Topic, Word } from './model';
 import { dialogueMistakes } from './dialogue-mistakes.ts';
 import { gatsbyPhraseTopicId } from './book-phrases.ts';
-import { isAcademicTopic } from './academic-review.ts';
+import { isAcademicTopic, wordReviewFor } from './word-review.ts';
 
 export const lessonReviewHash = '#today/review';
 
@@ -26,22 +26,24 @@ export function lessonReviewQueue(study: Study, now: number) {
     }
   }
 
-  const due: { word: Word; topics: Topic[]; at: number; academic?: true }[] = [];
+  const due: { word: Word; topics: Topic[]; at: number; context?: true }[] = [];
   let nextAt: number | undefined;
-  function addWord(word: Word, topics: Topic[], at: number | undefined, academic?: true) {
+  function addWord(word: Word, topics: Topic[], at: number | undefined, context?: true) {
     if (at === undefined || !Number.isFinite(at)) return;
-    if (at <= now) due.push({ word, topics, at, ...(academic ? { academic } : {}) });
+    if (at <= now) due.push({ word, topics, at, ...(context ? { context } : {}) });
     else if (nextAt === undefined || at < nextAt) nextAt = at;
   }
   for (const word of study.words) {
-    const topics = topicsByWord.get(word.id);
-    if (word.language !== study.language || !topics || !word.meaning.trim()) continue;
+    if (word.language !== study.language) continue;
+    const topics = topicsByWord.get(word.id) ?? [];
     const academic = topics.filter(isAcademicTopic);
     const legacyDue = materialReviewDue(study.results[word.id]);
-    if (academic.length) addWord(word, academic, word.academicReview?.due ?? legacyDue, true);
+    const saved = word.contextReview ?? word.academicReview;
+    const contextDue = wordReviewFor(word, academic.length ? study.results[word.id] : undefined)?.due;
+    addWord(word, topics, contextDue, true);
     // Older AWL results used the same schedule as lesson vocabulary.
     const other = topics.filter(topic => !isAcademicTopic(topic));
-    if (other.length && (!academic.length || word.academicReview || legacyDue === undefined)) {
+    if (word.meaning.trim() && other.length && (!academic.length || saved || legacyDue === undefined)) {
       addWord(word, other, legacyDue ?? (other.some(topic => topic.id === gatsbyPhraseTopicId) ? 0 : undefined));
     }
   }

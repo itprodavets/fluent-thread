@@ -2,13 +2,14 @@ import { materialRecallContent } from '../domain/material-review';
 import { useEffect, useRef, useState } from 'react';
 import { useWorkspace } from '../context';
 import { academicCardForReview } from '../domain/academic-word-content';
-import { academicReviewFor, rateAcademicWord } from '../domain/academic-review';
+import { isAcademicTopic, wordReviewFor, rateWordReview } from '../domain/word-review';
+import { libraryWordReviewContent } from '../domain/vocabulary';
 import { assessTeacherPhrase } from '../domain/lesson-practice';
 import { lessonReviewQueue, lessonWordReviewDue } from '../domain/lesson-review';
 import type { Topic, Word } from '../domain/model';
 import { stopSpeaking } from '../domain/voice.js';
 import { Heading, VoiceButtons, SourceLink } from './common';
-import { AcademicReviewCard } from './AcademicReviewCard';
+import { WordReviewCard } from './WordReviewCard';
 import { MaterialReview } from './MaterialReview';
 import { ReadableMaterial } from './ReadableMaterial';
 import type { Resource } from '../domain/model';
@@ -22,16 +23,16 @@ const sources = (topics: Topic[]) => topics.map(topic => topic.title).join(' · 
 
 type WordReviewProps = { word: Word; topics: Topic[]; refresh: (now: number) => void };
 
-function AcademicDailyReviewCard({ word, topics, refresh }: WordReviewProps) {
+function ContextDailyReviewCard({ word, topics, refresh }: WordReviewProps) {
   const { study, update } = useWorkspace();
-  const card = academicCardForReview(word, topics);
-  if (!card) return <ReviewCard word={word} topics={topics} refresh={refresh} />;
+  const card = libraryWordReviewContent(word, academicCardForReview(word, topics));
+  const review = wordReviewFor(word, topics.some(isAcademicTopic) ? study.results[word.id] : undefined);
   return <>
-    <p className="sub">{sources(topics)}</p>
-    <AcademicReviewCard card={card} word={word} review={academicReviewFor(word, study.results[word.id])}
+    <p className="sub">{sources(topics) || 'Мои слова'}</p>
+    <WordReviewCard card={card} word={word} review={review}
       rate={async rating => {
         const now = Date.now();
-        if (await update(current => current.language === 'en' ? rateAcademicWord(current, word.id, rating, now) : current)) refresh(now);
+        if (await update(current => rateWordReview(current, word.id, rating, now))) refresh(now);
       }} />
   </>;
 }
@@ -98,13 +99,13 @@ export function LessonReview() {
   const { all: due, nextAt } = lessonReviewQueue(study, now);
   type MistakeItem = Extract<typeof due[number], {kind:'mistake'}>;
   const [heldMistake, holdMistake] = useState<MistakeItem>();
-  const itemId = (item: typeof due[number]) => item.kind === 'word' ? (item.academic ? 'academic:' + item.word.id : item.word.id)
+  const itemId = (item: typeof due[number]) => item.kind === 'word' ? (item.context ? 'context:' + item.word.id : item.word.id)
     : item.kind === 'material' ? item.resource.id : 'mistake:' + item.mistake.id;
-  const itemTitle = (item: typeof due[number]) => item.kind === 'word' ? (item.academic ? item.word.title : item.word.meaning)
+  const itemTitle = (item: typeof due[number]) => item.kind === 'word' ? (item.context ? item.word.title : item.word.meaning)
     : item.kind === 'material' ? item.resource.title : item.mistake.scenario.title;
   const candidate = due.find(item => itemId(item) === selectedId) ?? due[0];
   const selected = heldMistake ?? candidate;
-  const WordReview = selected?.kind === 'word' && selected.academic ? AcademicDailyReviewCard : ReviewCard;
+  const WordReview = selected?.kind === 'word' && selected.context ? ContextDailyReviewCard : ReviewCard;
   // Keep the checked answer visible after its due date moves out of the queue.
   useEffect(() => { if (!heldMistake && candidate?.kind === 'mistake') holdMistake(candidate); }, [heldMistake, candidate]);
 
@@ -119,7 +120,7 @@ export function LessonReview() {
       document.removeEventListener('visibilitychange', refresh);
       window.clearTimeout(timer);
     };
-  }, [nextAt]);
+  }, [nextAt, now]);
 
   return <div className="daily-review">
     <a className="back-to-today" href="#today">← Сегодня</a>
@@ -140,7 +141,8 @@ export function LessonReview() {
               holdMistake(undefined);
               cardArea.current?.scrollIntoView({ block: 'start' });
             }}>
-            {itemTitle(item)}<small>{sources(item.topics) || (item.kind === 'mistake' ? item.mistake.scenario.school : '')}</small>
+            {itemTitle(item)}<small>{sources(item.topics) || (item.kind === 'mistake' ? item.mistake.scenario.school
+              : item.kind === 'word' && item.context ? 'Мои слова' : '')}</small>
           </button></li>)}
         </ol>
       </section>}
