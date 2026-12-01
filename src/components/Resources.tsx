@@ -44,7 +44,7 @@ function ResourceCatalog() {
     <div className="resource-catalog">
       <article className="resource">
         <h2 lang="en">Academic Word List</h2>
-        <p>570 семейств слов для академического английского. Выбери один из 10 подсписков, посмотри формы слов и добавь карточки для повторения.</p>
+        <p>Английская лексика для чтения статей и учебников. Выбери один из 10 списков по частотности и потренируй слова на карточках.</p>
         <div className="actions"><a className="button primary" href={academicWordListHref}>Открыть Academic Word List</a></div>
       </article>
       <section aria-labelledby="bookshelf-title" className="bookshelf-grid">

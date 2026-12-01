@@ -4,21 +4,29 @@ import { useWorkspace } from '../context';
 import { academicSublists } from '../domain/academic-word-content';
 import { importAcademicSublist } from '../domain/academic-word-list';
 import { normalize, selectLanguage } from '../domain/model';
-import { Heading, VoiceButtons } from './common';
+import { Fold, Heading, VoiceButtons } from './common';
 import { ContextualWordBack } from './ContextualWordCard';
 import { LessonVocabulary } from './LessonPractice';
 
 const source = 'https://www.wgtn.ac.nz/lals/resources/academicwordlist';
+const sublistNavigation = academicSublists.map(({ number, packet }) => ({
+  number,
+  title: number === 10 ? 'Sublist 10 of the Academic Word List' : `Sublist ${number} - most frequent words`,
+  count: packet.words.length,
+  examples: packet.words.slice(0, 3).map(word => word.title).join(', '),
+  sourceUrl: number === 10 ? source + '/publications/AWLmostfreqsublists.pdf#page=19'
+    : source + `/most-frequent/sublist-${number}-most-frequent-words`
+}));
 const allFamilies = families.flatMap((entries, index) => entries.map(family => ({
   ...family, number: index + 1, cards: family.frequent.map(title => academicSublists[index].cards.get(title)!)
 })));
-const formCount = new Set(allFamilies.flatMap(family => family.forms)).size.toLocaleString('ru');
 
 export function AcademicWordList({ number, href }: { number: number; href: string }) {
   const { study, update, notify } = useWorkspace();
   const [query, setQuery] = useState('');
   const [busy, setBusy] = useState(false);
   const { packet, cards } = academicSublists[number - 1];
+  const selectedList = sublistNavigation[number - 1];
   const topic = study.topics.find(topic => topic.language === packet.language &&
     normalize(topic.title, packet.language) === normalize(packet.topic.title, packet.language));
   const links = new Set(topic?.links);
@@ -36,7 +44,7 @@ export function AcademicWordList({ number, href }: { number: number; href: strin
       const saved = await update(current => complete
         ? selectLanguage(current, packet.language)
         : importAcademicSublist(current, packet));
-      if (saved && !complete) notify('Карточки подсписка доступны в «Моих словах».');
+      if (saved && !complete) notify('Карточки списка доступны в «Моих словах».');
     } finally {
       setBusy(false);
     }
@@ -45,13 +53,21 @@ export function AcademicWordList({ number, href }: { number: number; href: strin
   return <>
     <a className="back-to-today" href="#resources">← Все ресурсы</a>
     <Heading title="Academic Word List" label="Академический английский"
-      detail={`${allFamilies.length} семейств · ${formCount} форм · ${academicSublists.length} подсписков по частотности`} />
+      detail="Списки идут по частотности слов в академических текстах. Начни с Sublist 1 — там самые частые слова AWL." />
     <div className="resource-catalog">
       <section className="resource" aria-labelledby="academic-sublist-title">
-        <h2 id="academic-sublist-title">Карточки подсписка</h2>
-        <label>Подсписок <select value={number} onChange={event => { location.hash = href + '/' + event.target.value; }}>
-          {academicSublists.map(sublist => <option value={sublist.number} key={sublist.number}>{sublist.number}</option>)}
-        </select></label>
+        <h2 id="academic-sublist-title" lang="en">{selectedList.title}</h2>
+        <p className="sub">Карточек в списке · {selectedList.count} · <span lang="en">{selectedList.examples}</span></p>
+        <Fold title={`Все ${sublistNavigation.length} списков и примеры слов`}>
+          <nav className="school-lesson-groups" aria-label="Списки Academic Word List">
+            {sublistNavigation.map(list => <a key={list.number} href={href + '/' + list.number}
+              className="button school-lesson-choice" aria-current={number === list.number ? 'page' : undefined}>
+              <span><span lang="en">{list.title}</span>
+                <small>Карточек · {list.count} · <span lang="en">{list.examples}</span></small>
+              </span>
+            </a>)}
+          </nav>
+        </Fold>
         <p>Вспомни слово по предложению с пропуском. На обороте — значение, часть речи и разбор употребления.</p>
         {(!complete || !english) && <div className="actions">
           <button type="button" className="primary" disabled={busy} onClick={openCards}>
@@ -62,25 +78,25 @@ export function AcademicWordList({ number, href }: { number: number; href: strin
       </section>
       <section className="resource" aria-labelledby="academic-families-title">
         <h2 id="academic-families-title">Семейства слов</h2>
-        <label>Поиск по всем подспискам <input type="search" value={query}
+        <label>Поиск по всем спискам AWL <input type="search" value={query}
           onChange={event => setQuery(event.target.value)} placeholder="Например, analytical или анализ" /></label>
-        <p className="sub" role="status">{search ? 'Найдено семейств · ' : 'Семейств в подсписке · '}{visible.length}</p>
+        <p className="sub" role="status">{search ? 'Найдено семейств · ' : 'Семейств в списке · '}{visible.length}</p>
         <div>
           {visible.map(family => <details className="fold" key={family.headword}>
             <summary><span lang="en">{family.frequent.join(' / ')}</span> · {family.cards[0].meaning}
-              {search && <small className="sub"> · Подсписок {family.number}</small>}
+              {search && <small className="sub" lang="en"> · Sublist {family.number}</small>}
             </summary>
             {family.cards.map(card => <div key={card.title} className="lesson-recall-answer"><ContextualWordBack card={card} /></div>)}
             <p><strong>Формы</strong> · <span lang="en">{family.forms.join(', ')}</span></p>
             <VoiceButtons text={family.forms.join('. ')} language="en" />
             {search && family.number !== number && <a className="resource-link" href={href + '/' + family.number}>
-              Открыть подсписок {family.number}
+              Открыть <span lang="en">Sublist {family.number}</span>
             </a>}
           </details>)}
         </div>
       </section>
       <p className="sub">Список Аверил Коксхед. © Te Herenga Waka—Victoria University of Wellington.{' '}
-        <a href={source + '/sublist/sublist' + String(number).padStart(2, '0')} target="_blank" rel="noreferrer">Подсписок на сайте университета ↗</a>
+        <a href={selectedList.sourceUrl} target="_blank" rel="noreferrer">Список на сайте университета ↗</a>
       </p>
     </div>
   </>;
