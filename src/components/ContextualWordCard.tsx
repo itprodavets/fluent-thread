@@ -1,20 +1,26 @@
 import { splitWordInContext } from '../domain/word-in-context';
-import type { ContextualWord } from '../domain/word-in-context';
+import type { WordReviewContent } from '../domain/word-in-context';
 import { VoiceButtons } from './common';
 
-export function ContextSentence({ card }: { card: ContextualWord }) {
-  return <span lang="en">{splitWordInContext(card.example, card.title).map((part, index) =>
+type CardContent = Omit<WordReviewContent, 'language'> & { language?: string };
+
+export function ContextSentence({ card }: { card: Pick<CardContent, 'title' | 'example' | 'language'> }) {
+  const language = card.language ?? 'en';
+  return <span lang={language}>{splitWordInContext(card.example, card.title, language).map((part, index) =>
     index % 2 === 0 ? part : <mark className="context-word-target" key={index}>{part}</mark>)}</span>;
 }
 
-export function ContextualWordBack({ card }: { card: ContextualWord }) {
-  const { partOfSpeech, phrase, explanation } = card.analysis;
+export function ContextualWordBack({ card }: { card: CardContent }) {
+  const language = card.language ?? 'en';
+  const { analysis } = card;
   return <>
-    <p><strong lang="en">{card.title}</strong> <small>· {partOfSpeech}</small></p>
-    <p lang="en"><ContextSentence card={card} /></p>
-    <p><strong>Значение</strong> · {card.meaning}</p>
-    <p>{explanation}</p>
-    <p><strong>Оборот из примера</strong> · <span lang="en">{phrase}</span></p>
-    <VoiceButtons text={card.title} language="en" />
+    <p><strong lang={language}>{card.title}</strong> {analysis && <small>· {analysis.partOfSpeech}</small>}</p>
+    {card.example && <p lang={language}><ContextSentence card={card} /></p>}
+    {card.meaning.trim() ? <p><strong>Значение</strong> · {card.meaning}</p> : <p className="sub">У слова пока нет значения.</p>}
+    {analysis && <>
+      <p>{analysis.explanation}</p>
+      <p><strong>Оборот из примера</strong> · <span lang={language}>{analysis.phrase}</span></p>
+    </>}
+    <VoiceButtons text={card.title} language={language} />
   </>;
 }

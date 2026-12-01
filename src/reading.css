@@ -131,15 +131,15 @@
   color: var(--reading-ink);
   font-weight: 700;
 }
-.academic-review-card { margin-block-start: 12px; }
-.academic-review-ratings {
+.word-review-card { margin-block-start: 12px; }
+.word-review-ratings {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 112px), 1fr));
   gap: 8px;
   margin-block-start: 14px;
 }
-.academic-review-ratings button { display: grid; gap: 3px; }
-.academic-review-ratings small { color: inherit; font-weight: 400; }
+.word-review-ratings button { display: grid; gap: 3px; }
+.word-review-ratings small { color: inherit; font-weight: 400; }
 
 .word-examples > div,
 .phrase-imitation .reference { background: var(--reading-paper); }

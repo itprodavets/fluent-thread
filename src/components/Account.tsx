@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, useEffect, useMemo, useRef, useState } from 'react';
 import type { FormEvent } from 'react';
 import { useWorkspace } from '../context';
 import { archiveWords, mergeImportedWords, notesInDeck, reviewKey, suggestColumns } from '../domain/anki-model';
@@ -16,6 +16,8 @@ import { Fold, Heading } from './common';
 const textFile = /\.(txt|tsv|csv)$/i;
 const supportedFile = /\.(apkg|colpkg|anki2|anki21|sqlite|sqlite3|txt|tsv|csv)$/i;
 const columnLabels = ['Слово или фраза', 'Значение', 'Пример'];
+const PersonalWordStudy = lazy(() => import('./PersonalWordStudy').then(module => ({ default: module.PersonalWordStudy })));
+const personalWordReviewHref = '#account/review';
 
 function LanguageOptions() {
   return <datalist id="language-options">{languageCodes.map(language => <option key={language} value={language}>{languageName(language)}</option>)}</datalist>;
@@ -287,6 +289,10 @@ type Section = 'words' | 'import' | 'reviews';
 const sections: Record<Section, string> = { words: 'Все слова', import: 'Импорт Anki', reviews: 'Практика по теме' };
 
 export function Account() {
+  return location.hash === personalWordReviewHref ? <PersonalWordStudy /> : <AccountLibrary />;
+}
+
+function AccountLibrary() {
   const { study, active, update, notify } = useWorkspace();
   const [section, open] = useState<Section>(active.words.length ? 'words' : 'import');
   const [showLatest, setShowLatest] = useState(false);
@@ -299,6 +305,7 @@ export function Account() {
     } catch { notify('Введи код языка, например en, zh или es.'); }
   }
   return <><Heading title="Мои слова" detail="Словарь, импорт и история повторений." />
+    {!!active.words.length && <div className="actions"><a className="button primary" href={personalWordReviewHref}>Учить слова</a></div>}
     <p><a href="#profile">Профиль, синхронизация и резервная копия →</a></p>
     <LanguageOptions />
     <div className="account-sections" role="group" aria-label="Разделы кабинета">
