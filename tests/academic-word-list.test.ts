@@ -34,7 +34,7 @@ test('all AWL families and forms are present, with flashcards for the official f
   }
 });
 
-test('every AWL card has a cloze example and an explanation tied to that example', () => {
+test('every AWL card has an example with the target word and an explanation tied to that example', () => {
   let count = 0;
   for (const index of families.keys()) {
     const { words }: { words: ContextualWord[] } =
@@ -51,7 +51,7 @@ test('every AWL card has a cloze example and an explanation tied to that example
   assert.equal(count, 571);
 });
 
-test('cloze splitting hides whole occurrences and preserves punctuation and casing', () => {
+test('context matching highlights whole occurrences and preserves punctuation and casing', () => {
   assert.deepEqual(splitWordInContext('Research informs further research, including researching books.', 'research'),
     ['', 'Research', ' informs further ', 'research', ', including researching books.']);
   assert.deepEqual(splitWordInContext('A so-called effect.', 'so-called'), ['A ', 'so-called', ' effect.']);

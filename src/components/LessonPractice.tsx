@@ -4,15 +4,13 @@ import { useWorkspace } from '../context';
 import { assessPhraseCard, assessTeacherPhrase, lessonPractice, phraseVocabularyId, phraseWordKey, teacherPhraseCards } from '../domain/lesson-practice';
 import { lessonReviewDue } from '../domain/lesson-review';
 import type { PhraseCard } from '../domain/lesson-practice';
-import { dateLabel, lastSpoken, normalize } from '../domain/model';
+import { dateLabel, lastSpoken } from '../domain/model';
 import type { Resource } from '../domain/model';
-import type { ContextualWord } from '../domain/word-in-context';
 import { stopSpeaking } from '../domain/voice.js';
 import { Fold, VoiceButtons } from './common';
 import { WordExamples } from './WordExamples';
-import { ContextSentence, ContextualWordBack } from './ContextualWordCard';
 
-type RecallCard = PhraseCard & { wordId?: string; context?: ContextualWord };
+type RecallCard = PhraseCard & { wordId?: string };
 
 export function PhraseRecall({ cards, language, vocabulary = false }: {
   cards: RecallCard[]; language: string; vocabulary?: boolean;
@@ -65,27 +63,21 @@ export function PhraseRecall({ cards, language, vocabulary = false }: {
   }
   return <section className="lesson-recall" aria-label={vocabulary ? 'Карточки слов' : 'Вспомнить фразу'}>
     {!vocabulary && <h4>Вспомнить фразу</h4>}
-    <p className="sub">{vocabulary ? (card.context ? 'Вспомни пропущенное слово, затем сверься с разбором.'
-      : 'Вспомни английский вариант по переводу. Открой ответ и отметь, вспомнил ли ты его.')
+    <p className="sub">{vocabulary ? 'Вспомни английский вариант по переводу. Открой ответ и отметь, вспомнил ли ты его.'
       : 'Скажи фразу по-английски, затем сверься и придумай, где ты сам мог бы её сказать.'}</p>
     <p className="sub" role="status">{vocabulary ? 'Карточка' : 'Фраза'} {index + 1} из {cards.length} · {vocabulary ? 'Вспомнил' : 'Могу использовать'}: {usable} · К повторению: {ready.length}</p>
     {!!ready.length && <button type="button" onClick={() => move((ready.find(entry => entry.i > index) ?? ready[0]).i)}>Перейти к повторению</button>}
-    {card.context ? !revealed && <>
-      <p className="lesson-recall-cue"><ContextSentence card={card.context} cloze /></p>
-      <Fold key={card.wordId} title="Подсказка"><p>{card.context.meaning}</p></Fold>
-    </> : <p className="lesson-recall-cue">{card.meaning}</p>}
+    <p className="lesson-recall-cue">{card.meaning}</p>
     <button type="button" aria-expanded={revealed} onClick={() => {
       if (revealed) stopSpeaking();
       reveal(!revealed);
     }}>{revealed ? (vocabulary ? 'Скрыть ответ' : 'Скрыть фразу') : (vocabulary ? 'Показать ответ' : 'Показать фразу')}</button>
     {revealed && <div className="lesson-recall-answer">
-      {card.context ? <ContextualWordBack card={card.context} /> : <>
-        <p><strong lang={language}>{card.phrase}</strong> {card.time && <small>{card.time}</small>}</p>
-        {card.source && <p className="sub">{card.source}</p>}
-        <VoiceButtons text={card.phrase} language={language} />
-        {card.pattern && <p>{card.pattern}</p>}
-        {card.example && <p lang={language}>{card.example}</p>}
-      </>}
+      <p><strong lang={language}>{card.phrase}</strong> {card.time && <small>{card.time}</small>}</p>
+      {card.source && <p className="sub">{card.source}</p>}
+      <VoiceButtons text={card.phrase} language={language} />
+      {card.pattern && <p>{card.pattern}</p>}
+      {card.example && <p lang={language}>{card.example}</p>}
       {word ? <WordExamples key={word.id} word={word} /> : <label>Твой пример
         <textarea rows={2} lang={language} key={index} />
       </label>}
@@ -107,13 +99,13 @@ export function PhraseRecall({ cards, language, vocabulary = false }: {
   </section>;
 }
 
-export function LessonVocabulary({ topicId, contexts }: { topicId: string; contexts?: ReadonlyMap<string, ContextualWord> }) {
+export function LessonVocabulary({ topicId }: { topicId: string }) {
   const { study, active } = useWorkspace();
   const [open, setOpen] = useState(false);
   const links = new Set(active.topics.find(topic => topic.id === topicId)?.links);
   const cards = active.words.filter(word => links.has(word.id) && word.meaning.trim()).map(word => ({
     wordId: word.id, phrase: word.title, meaning: word.meaning, example: word.example,
-    pattern: '', topicId, context: contexts?.get(normalize(word.title, word.language))
+    pattern: '', topicId
   }));
   if (!cards.length) return null;
   return <details className="resource fold" onToggle={event => setOpen(event.currentTarget.open)}>

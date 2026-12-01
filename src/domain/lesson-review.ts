@@ -2,6 +2,7 @@ import { materialReviewDue, reviewResources } from './material-review.ts';
 import type { PracticeResult, Study, Topic, Word } from './model';
 import { dialogueMistakes } from './dialogue-mistakes.ts';
 import { gatsbyPhraseTopicId } from './book-phrases.ts';
+import { isAcademicTopic } from './academic-review.ts';
 
 export const lessonReviewHash = '#today/review';
 
@@ -25,15 +26,24 @@ export function lessonReviewQueue(study: Study, now: number) {
     }
   }
 
-  const due: { word: Word; topics: Topic[]; at: number }[] = [];
+  const due: { word: Word; topics: Topic[]; at: number; academic?: true }[] = [];
   let nextAt: number | undefined;
+  function addWord(word: Word, topics: Topic[], at: number | undefined, academic?: true) {
+    if (at === undefined || !Number.isFinite(at)) return;
+    if (at <= now) due.push({ word, topics, at, ...(academic ? { academic } : {}) });
+    else if (nextAt === undefined || at < nextAt) nextAt = at;
+  }
   for (const word of study.words) {
     const topics = topicsByWord.get(word.id);
     if (word.language !== study.language || !topics || !word.meaning.trim()) continue;
-    const at = lessonReviewDue(study.results[word.id], topics.some(topic => topic.id === gatsbyPhraseTopicId));
-    if (at === undefined || !Number.isFinite(at)) continue;
-    if (at <= now) due.push({ word, topics, at });
-    else if (nextAt === undefined || at < nextAt) nextAt = at;
+    const academic = topics.filter(isAcademicTopic);
+    const legacyDue = materialReviewDue(study.results[word.id]);
+    if (academic.length) addWord(word, academic, word.academicReview?.due ?? legacyDue, true);
+    // Older AWL results used the same schedule as lesson vocabulary.
+    const other = topics.filter(topic => !isAcademicTopic(topic));
+    if (other.length && (!academic.length || word.academicReview || legacyDue === undefined)) {
+      addWord(word, other, legacyDue ?? (other.some(topic => topic.id === gatsbyPhraseTopicId) ? 0 : undefined));
+    }
   }
 
   due.sort((a, b) => a.at - b.at);
