@@ -1,0 +1,161 @@
+{
+  "format": "fluent-thread",
+  "version": 1,
+  "language": "en",
+  "topic": {
+    "title": "Academic Word List · Sublist 10",
+    "prompt": "Опиши исследование, его метод и результаты. Используй несколько слов из подсписка."
+  },
+  "words": [
+    {
+      "title": "adjacent",
+      "meaning": "соседний, смежный",
+      "example": "The contaminated soil was removed from an adjacent field."
+    },
+    {
+      "title": "albeit",
+      "meaning": "хотя и, пусть даже",
+      "example": "The intervention improved attendance, albeit by a small margin."
+    },
+    {
+      "title": "assembly",
+      "meaning": "сборка; собрание",
+      "example": "The appendix provides instructions for the assembly of the sensor."
+    },
+    {
+      "title": "collapse",
+      "meaning": "крах, обрушение; рушиться",
+      "example": "The report examines the collapse of the local banking system."
+    },
+    {
+      "title": "colleagues",
+      "meaning": "коллеги",
+      "example": "We circulated the draft among colleagues for feedback."
+    },
+    {
+      "title": "compiled",
+      "meaning": "составленный; собрал(и)",
+      "example": "The researchers compiled a list of all reported incidents."
+    },
+    {
+      "title": "conceived",
+      "meaning": "задуманный, разработанный",
+      "example": "The survey was originally conceived as a pilot project."
+    },
+    {
+      "title": "convinced",
+      "meaning": "убеждённый; убедил(и)",
+      "example": "The reviewers were convinced that the evidence supported the claim."
+    },
+    {
+      "title": "depression",
+      "meaning": "депрессия; экономический спад",
+      "example": "The study examined sleep patterns in adults with depression."
+    },
+    {
+      "title": "encountered",
+      "meaning": "встретил(и), столкнулся с",
+      "example": "The team encountered several obstacles during recruitment."
+    },
+    {
+      "title": "enormous",
+      "meaning": "огромный",
+      "example": "The project required an enormous amount of computing power."
+    },
+    {
+      "title": "forthcoming",
+      "meaning": "предстоящий, готовящийся к выходу",
+      "example": "The full results will appear in a forthcoming issue of the journal."
+    },
+    {
+      "title": "inclination",
+      "meaning": "склонность; наклон",
+      "example": "The interviews revealed a strong inclination to avoid conflict."
+    },
+    {
+      "title": "integrity",
+      "meaning": "целостность; добросовестность",
+      "example": "Regular backups helped protect the integrity of the data."
+    },
+    {
+      "title": "intrinsic",
+      "meaning": "присущий, внутренний",
+      "example": "The activity encouraged students' intrinsic motivation to learn."
+    },
+    {
+      "title": "invoked",
+      "meaning": "сослался на; применил(и)",
+      "example": "The court invoked a precedent from an earlier case."
+    },
+    {
+      "title": "levy",
+      "meaning": "сбор, налог; взимать",
+      "example": "A levy on plastic bags reduced their use in supermarkets."
+    },
+    {
+      "title": "likewise",
+      "meaning": "также, аналогично",
+      "example": "First-year students preferred online registration, and final-year students did likewise."
+    },
+    {
+      "title": "nonetheless",
+      "meaning": "тем не менее",
+      "example": "The sample was small, but the results are nonetheless useful."
+    },
+    {
+      "title": "notwithstanding",
+      "meaning": "несмотря на",
+      "example": "Notwithstanding these limitations, the findings merit further study."
+    },
+    {
+      "title": "odd",
+      "meaning": "нечётный; странный",
+      "example": "Participants with an odd identification number joined the first group."
+    },
+    {
+      "title": "ongoing",
+      "meaning": "продолжающийся",
+      "example": "The team presented preliminary findings from its ongoing study."
+    },
+    {
+      "title": "panel",
+      "meaning": "группа экспертов; панель",
+      "example": "An independent panel reviewed the proposals."
+    },
+    {
+      "title": "persistent",
+      "meaning": "устойчивый, сохраняющийся",
+      "example": "The city continues to face a persistent shortage of affordable housing."
+    },
+    {
+      "title": "posed",
+      "meaning": "создал(и); поставил(и)",
+      "example": "The absence of reliable records posed a challenge for the researchers."
+    },
+    {
+      "title": "reluctant",
+      "meaning": "неохотный; не склонный",
+      "example": "Some respondents were reluctant to discuss their income."
+    },
+    {
+      "title": "so-called",
+      "meaning": "так называемый",
+      "example": "The article examines the assumptions behind the so-called digital divide."
+    },
+    {
+      "title": "straightforward",
+      "meaning": "простой, понятный",
+      "example": "The calculation is straightforward once the units have been converted."
+    },
+    {
+      "title": "undergo",
+      "meaning": "проходить, подвергаться",
+      "example": "All samples undergo the same quality checks before analysis."
+    },
+    {
+      "title": "whereby",
+      "meaning": "посредством которого, при котором",
+      "example": "The authors propose a process whereby reviewers can flag disputed entries."
+    }
+  ]
+}

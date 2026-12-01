@@ -1,0 +1,311 @@
+{
+  "format": "fluent-thread",
+  "version": 1,
+  "language": "en",
+  "topic": {
+    "title": "Academic Word List · Sublist 6",
+    "prompt": "Опиши исследование, его метод и результаты. Используй несколько слов из подсписка."
+  },
+  "words": [
+    {
+      "title": "abstract",
+      "meaning": "аннотация",
+      "example": "The abstract summarizes the research question, the method, and the main finding."
+    },
+    {
+      "title": "accurate",
+      "meaning": "точный",
+      "example": "The calibration procedure ensures that measurements remain accurate at low temperatures."
+    },
+    {
+      "title": "acknowledged",
+      "meaning": "признал, признали",
+      "example": "The authors acknowledged that the sample underrepresented rural households."
+    },
+    {
+      "title": "aggregate",
+      "meaning": "совокупный",
+      "example": "The aggregate figures conceal large differences between the four districts."
+    },
+    {
+      "title": "allocation",
+      "meaning": "распределение",
+      "example": "The audit examined the allocation of research funds across departments."
+    },
+    {
+      "title": "assigned",
+      "meaning": "назначил, назначили",
+      "example": "The coordinator assigned a separate identification number to each participant."
+    },
+    {
+      "title": "attached",
+      "meaning": "приложил, приложили",
+      "example": "The authors attached a copy of the survey to the final report."
+    },
+    {
+      "title": "author",
+      "meaning": "автор",
+      "example": "The author distinguishes between direct observations and later interpretations."
+    },
+    {
+      "title": "bond",
+      "meaning": "связь",
+      "example": "The study examined how children form a bond with a new caregiver."
+    },
+    {
+      "title": "brief",
+      "meaning": "краткий",
+      "example": "The report opens with a brief overview of the data collection process."
+    },
+    {
+      "title": "capable",
+      "meaning": "способный",
+      "example": "The instrument is capable of detecting small changes in pressure."
+    },
+    {
+      "title": "cited",
+      "meaning": "сослался, сослались",
+      "example": "The reviewers cited two earlier trials that had reached similar conclusions."
+    },
+    {
+      "title": "cooperative",
+      "meaning": "совместный",
+      "example": "The cooperative agreement allowed the two universities to share laboratory space."
+    },
+    {
+      "title": "discrimination",
+      "meaning": "дискриминация",
+      "example": "The survey measured reported experiences of discrimination in the rental market."
+    },
+    {
+      "title": "display",
+      "meaning": "отображать",
+      "example": "The charts display monthly averages for each monitoring site."
+    },
+    {
+      "title": "diversity",
+      "meaning": "разнообразие",
+      "example": "The survey documented a decline in plant diversity near heavily used paths."
+    },
+    {
+      "title": "domain",
+      "meaning": "область",
+      "example": "The framework was tested first in the domain of public health."
+    },
+    {
+      "title": "edition",
+      "meaning": "издание",
+      "example": "The revised edition includes a chapter on qualitative methods."
+    },
+    {
+      "title": "enhanced",
+      "meaning": "улучшил, улучшили",
+      "example": "The additional sensors enhanced the accuracy of the measurements."
+    },
+    {
+      "title": "estate",
+      "meaning": "имущество, наследственная масса",
+      "example": "The study tracked how the value of each estate was calculated after the owner's death."
+    },
+    {
+      "title": "exceed",
+      "meaning": "превышать",
+      "example": "Recorded noise levels often exceed the recommended limit during construction."
+    },
+    {
+      "title": "expert",
+      "meaning": "эксперт",
+      "example": "An independent expert reviewed the proposed classification scheme."
+    },
+    {
+      "title": "explicit",
+      "meaning": "явный",
+      "example": "The guidelines set explicit criteria for excluding incomplete responses."
+    },
+    {
+      "title": "federal",
+      "meaning": "федеральный",
+      "example": "The federal agency publishes regional employment figures each quarter."
+    },
+    {
+      "title": "fees",
+      "meaning": "сборы, плата",
+      "example": "The comparison includes registration fees and other charges paid by applicants."
+    },
+    {
+      "title": "flexibility",
+      "meaning": "гибкость",
+      "example": "The revised schedule gives field teams greater flexibility during the rainy season."
+    },
+    {
+      "title": "furthermore",
+      "meaning": "кроме того",
+      "example": "The recordings were incomplete. Furthermore, several had no reliable timestamps."
+    },
+    {
+      "title": "gender",
+      "meaning": "гендер",
+      "example": "The analysis examined whether participation rates varied by gender."
+    },
+    {
+      "title": "ignored",
+      "meaning": "проигнорировал, проигнорировали",
+      "example": "The initial model ignored changes in household size over time."
+    },
+    {
+      "title": "incentive",
+      "meaning": "стимул",
+      "example": "The rebate provided an incentive for households to replace inefficient appliances."
+    },
+    {
+      "title": "incidence",
+      "meaning": "частота новых случаев",
+      "example": "The study compared the incidence of asthma across three age groups."
+    },
+    {
+      "title": "incorporated",
+      "meaning": "включил, включили",
+      "example": "The planners incorporated feedback from residents into the final proposal."
+    },
+    {
+      "title": "index",
+      "meaning": "индекс, сводный показатель",
+      "example": "The index combines three measures of household financial security."
+    },
+    {
+      "title": "inhibition",
+      "meaning": "подавление, торможение",
+      "example": "The experiment measured the inhibition of enzyme activity at different temperatures."
+    },
+    {
+      "title": "initiatives",
+      "meaning": "инициативы",
+      "example": "The evaluation covered three initiatives aimed at improving adult literacy."
+    },
+    {
+      "title": "input",
+      "meaning": "вклад, предложения",
+      "example": "The committee sought input from teachers before revising the curriculum."
+    },
+    {
+      "title": "instructions",
+      "meaning": "инструкции",
+      "example": "All interviewers received the same instructions for recording responses."
+    },
+    {
+      "title": "intelligence",
+      "meaning": "интеллект",
+      "example": "The assessment used multiple tasks to measure different aspects of intelligence."
+    },
+    {
+      "title": "interval",
+      "meaning": "интервал",
+      "example": "The interval between visits varied from two to four weeks."
+    },
+    {
+      "title": "lecture",
+      "meaning": "лекция",
+      "example": "The opening lecture introduced the principles of comparative research."
+    },
+    {
+      "title": "migration",
+      "meaning": "миграция, переселение",
+      "example": "The census records show an increase in migration from rural areas to cities."
+    },
+    {
+      "title": "minimum",
+      "meaning": "минимум",
+      "example": "The protocol requires a minimum of ten observations per site."
+    },
+    {
+      "title": "ministry",
+      "meaning": "министерство",
+      "example": "The ministry commissioned a review of national training programmes."
+    },
+    {
+      "title": "motivation",
+      "meaning": "мотивация",
+      "example": "The interviews explored students' motivation to continue with evening classes."
+    },
+    {
+      "title": "neutral",
+      "meaning": "нейтральный",
+      "example": "The researchers used neutral wording to reduce bias in the questionnaire."
+    },
+    {
+      "title": "nevertheless",
+      "meaning": "тем не менее",
+      "example": "The sample was small. Nevertheless, the measurements showed a consistent pattern."
+    },
+    {
+      "title": "overseas",
+      "meaning": "зарубежный",
+      "example": "The archive holds correspondence between local officials and overseas suppliers."
+    },
+    {
+      "title": "preceding",
+      "meaning": "предыдущий, предшествующий",
+      "example": "The chart compares current rainfall with the average for the preceding decade."
+    },
+    {
+      "title": "presumption",
+      "meaning": "презумпция, допущение",
+      "example": "The analysis questions the presumption that all applicants face the same costs."
+    },
+    {
+      "title": "rational",
+      "meaning": "рациональный",
+      "example": "The authors examine whether the observed decisions were rational under uncertainty."
+    },
+    {
+      "title": "recovery",
+      "meaning": "восстановление",
+      "example": "The report tracks the recovery of river habitats after the flood."
+    },
+    {
+      "title": "revealed",
+      "meaning": "выявил, выявили",
+      "example": "The follow-up interviews revealed several barriers to using the service."
+    },
+    {
+      "title": "scope",
+      "meaning": "охват, рамки",
+      "example": "The scope of the review includes both public and private providers."
+    },
+    {
+      "title": "subsidiary",
+      "meaning": "дочерняя компания",
+      "example": "The subsidiary reported its operating costs separately from the parent company."
+    },
+    {
+      "title": "tapes",
+      "meaning": "магнитные ленты, записи на них",
+      "example": "The archive digitized the tapes that contained the original interviews."
+    },
+    {
+      "title": "trace",
+      "meaning": "проследить",
+      "example": "The researchers used shipping records to trace changes in regional trade."
+    },
+    {
+      "title": "transformation",
+      "meaning": "преобразование",
+      "example": "The paper examines the transformation of former industrial sites into public spaces."
+    },
+    {
+      "title": "transport",
+      "meaning": "транспорт",
+      "example": "The survey asked residents how often they used public transport to get to work."
+    },
+    {
+      "title": "underlying",
+      "meaning": "лежащий в основе",
+      "example": "The study identified several underlying causes of absenteeism."
+    },
+    {
+      "title": "utility",
+      "meaning": "практическая польза",
+      "example": "The trial assessed the utility of a shorter questionnaire in routine screening."
+    }
+  ]
+}

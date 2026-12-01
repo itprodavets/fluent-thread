@@ -6,5 +6,85 @@
     "title": "The Story of an Hour · свобода и неожиданные чувства",
     "path": "resources/esl-bits/story-of-an-hour/lesson.json",
     "source": "https://esl-bits.eu/home.html"
+  },
+  {
+    "id": "academic-word-list/sublist-1",
+    "language": "en",
+    "provider": "Te Herenga Waka—Victoria University of Wellington",
+    "title": "Academic Word List · Sublist 1",
+    "path": "resources/academic-word-list/sublist-1/lesson.json",
+    "source": "https://www.wgtn.ac.nz/lals/resources/academicwordlist/sublist/sublist01"
+  },
+  {
+    "id": "academic-word-list/sublist-2",
+    "language": "en",
+    "provider": "Te Herenga Waka—Victoria University of Wellington",
+    "title": "Academic Word List · Sublist 2",
+    "path": "resources/academic-word-list/sublist-2/lesson.json",
+    "source": "https://www.wgtn.ac.nz/lals/resources/academicwordlist/sublist/sublist02"
+  },
+  {
+    "id": "academic-word-list/sublist-3",
+    "language": "en",
+    "provider": "Te Herenga Waka—Victoria University of Wellington",
+    "title": "Academic Word List · Sublist 3",
+    "path": "resources/academic-word-list/sublist-3/lesson.json",
+    "source": "https://www.wgtn.ac.nz/lals/resources/academicwordlist/sublist/sublist03"
+  },
+  {
+    "id": "academic-word-list/sublist-4",
+    "language": "en",
+    "provider": "Te Herenga Waka—Victoria University of Wellington",
+    "title": "Academic Word List · Sublist 4",
+    "path": "resources/academic-word-list/sublist-4/lesson.json",
+    "source": "https://www.wgtn.ac.nz/lals/resources/academicwordlist/sublist/sublist04"
+  },
+  {
+    "id": "academic-word-list/sublist-5",
+    "language": "en",
+    "provider": "Te Herenga Waka—Victoria University of Wellington",
+    "title": "Academic Word List · Sublist 5",
+    "path": "resources/academic-word-list/sublist-5/lesson.json",
+    "source": "https://www.wgtn.ac.nz/lals/resources/academicwordlist/sublist/sublist05"
+  },
+  {
+    "id": "academic-word-list/sublist-6",
+    "language": "en",
+    "provider": "Te Herenga Waka—Victoria University of Wellington",
+    "title": "Academic Word List · Sublist 6",
+    "path": "resources/academic-word-list/sublist-6/lesson.json",
+    "source": "https://www.wgtn.ac.nz/lals/resources/academicwordlist/sublist/sublist06"
+  },
+  {
+    "id": "academic-word-list/sublist-7",
+    "language": "en",
+    "provider": "Te Herenga Waka—Victoria University of Wellington",
+    "title": "Academic Word List · Sublist 7",
+    "path": "resources/academic-word-list/sublist-7/lesson.json",
+    "source": "https://www.wgtn.ac.nz/lals/resources/academicwordlist/sublist/sublist07"
+  },
+  {
+    "id": "academic-word-list/sublist-8",
+    "language": "en",
+    "provider": "Te Herenga Waka—Victoria University of Wellington",
+    "title": "Academic Word List · Sublist 8",
+    "path": "resources/academic-word-list/sublist-8/lesson.json",
+    "source": "https://www.wgtn.ac.nz/lals/resources/academicwordlist/sublist/sublist08"
+  },
+  {
+    "id": "academic-word-list/sublist-9",
+    "language": "en",
+    "provider": "Te Herenga Waka—Victoria University of Wellington",
+    "title": "Academic Word List · Sublist 9",
+    "path": "resources/academic-word-list/sublist-9/lesson.json",
+    "source": "https://www.wgtn.ac.nz/lals/resources/academicwordlist/sublist/sublist09"
+  },
+  {
+    "id": "academic-word-list/sublist-10",
+    "language": "en",
+    "provider": "Te Herenga Waka—Victoria University of Wellington",
+    "title": "Academic Word List · Sublist 10",
+    "path": "resources/academic-word-list/sublist-10/lesson.json",
+    "source": "https://www.wgtn.ac.nz/lals/resources/academicwordlist/sublist/sublist10"
   }
 ]

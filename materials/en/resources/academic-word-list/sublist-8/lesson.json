@@ -1,0 +1,311 @@
+{
+  "format": "fluent-thread",
+  "version": 1,
+  "language": "en",
+  "topic": {
+    "title": "Academic Word List · Sublist 8",
+    "prompt": "Опиши исследование, его метод и результаты. Используй несколько слов из подсписка."
+  },
+  "words": [
+    {
+      "title": "abandon",
+      "meaning": "отказаться от",
+      "example": "We decided to abandon the original sampling strategy after the pilot study."
+    },
+    {
+      "title": "accompanied",
+      "meaning": "сопровождалось",
+      "example": "A decline in water levels was accompanied by a rise in salinity."
+    },
+    {
+      "title": "accumulation",
+      "meaning": "накопление",
+      "example": "The accumulation of sediment gradually reduced the depth of the reservoir."
+    },
+    {
+      "title": "ambiguous",
+      "meaning": "неоднозначный",
+      "example": "The instructions were ambiguous about whether the second survey was mandatory."
+    },
+    {
+      "title": "appendix",
+      "meaning": "приложение",
+      "example": "The appendix lists all variables used in the statistical analysis."
+    },
+    {
+      "title": "appreciation",
+      "meaning": "понимание, осознание",
+      "example": "The interviews gave us a deeper appreciation of the barriers facing rural patients."
+    },
+    {
+      "title": "arbitrary",
+      "meaning": "произвольный",
+      "example": "The cutoff was arbitrary and had little effect on the overall trend."
+    },
+    {
+      "title": "automatically",
+      "meaning": "автоматически",
+      "example": "The software automatically removes duplicate entries before calculating totals."
+    },
+    {
+      "title": "bias",
+      "meaning": "систематическое смещение",
+      "example": "Surveying only daytime commuters may introduce bias into the estimates."
+    },
+    {
+      "title": "chart",
+      "meaning": "диаграмма",
+      "example": "The chart shows how electricity demand changes across the seasons."
+    },
+    {
+      "title": "clarity",
+      "meaning": "ясность",
+      "example": "We revised the questionnaire to improve the clarity of the instructions."
+    },
+    {
+      "title": "commodity",
+      "meaning": "сырьевой товар",
+      "example": "Copper remains an important commodity for manufacturers of electrical equipment."
+    },
+    {
+      "title": "complement",
+      "meaning": "дополнять",
+      "example": "The interviews complement the survey by showing how residents experienced the changes."
+    },
+    {
+      "title": "conformity",
+      "meaning": "соответствие",
+      "example": "The inspection assessed conformity with the revised building standards."
+    },
+    {
+      "title": "contemporary",
+      "meaning": "современный",
+      "example": "The archive supports research on both historical and contemporary migration."
+    },
+    {
+      "title": "contradiction",
+      "meaning": "противоречие",
+      "example": "The report identifies a contradiction between the stated policy and everyday practice."
+    },
+    {
+      "title": "crucial",
+      "meaning": "решающий",
+      "example": "Access to reliable transport was crucial to the success of the recruitment campaign."
+    },
+    {
+      "title": "currency",
+      "meaning": "валюта",
+      "example": "We converted all costs into the same currency before comparing the projects."
+    },
+    {
+      "title": "denote",
+      "meaning": "обозначать",
+      "example": "In the table, asterisks denote values that fell below the detection limit."
+    },
+    {
+      "title": "detected",
+      "meaning": "обнаружили",
+      "example": "Researchers detected traces of the compound in three of the water samples."
+    },
+    {
+      "title": "deviation",
+      "meaning": "отклонение",
+      "example": "Any deviation from the approved sampling plan was recorded in the field notes."
+    },
+    {
+      "title": "displacement",
+      "meaning": "вынужденное переселение",
+      "example": "The survey documented the displacement of households after the reservoir was built."
+    },
+    {
+      "title": "dramatic",
+      "meaning": "резкий",
+      "example": "We observed a dramatic increase in attendance after the course moved online."
+    },
+    {
+      "title": "eventually",
+      "meaning": "в конечном счёте",
+      "example": "The two teams eventually agreed on a common method for coding interviews."
+    },
+    {
+      "title": "exhibit",
+      "meaning": "проявлять",
+      "example": "These materials exhibit greater flexibility at higher temperatures."
+    },
+    {
+      "title": "exploitation",
+      "meaning": "эксплуатация",
+      "example": "The report examines how labor inspections can reduce exploitation in seasonal agriculture."
+    },
+    {
+      "title": "fluctuations",
+      "meaning": "колебания",
+      "example": "Seasonal fluctuations in river flow affected the availability of drinking water."
+    },
+    {
+      "title": "guidelines",
+      "meaning": "рекомендации",
+      "example": "The guidelines advise researchers to document why any observations were excluded."
+    },
+    {
+      "title": "highlighted",
+      "meaning": "выделены",
+      "example": "The regions with incomplete records are highlighted in gray on the map."
+    },
+    {
+      "title": "implicit",
+      "meaning": "неявный",
+      "example": "The model contains an implicit assumption that travel costs remain constant."
+    },
+    {
+      "title": "induced",
+      "meaning": "вызванный",
+      "example": "The researchers measured changes in pressure induced by a sudden drop in temperature."
+    },
+    {
+      "title": "inevitably",
+      "meaning": "неизбежно",
+      "example": "Changes in the eligibility rules inevitably affect comparisons across years."
+    },
+    {
+      "title": "infrastructure",
+      "meaning": "инфраструктура",
+      "example": "Coastal towns need reliable infrastructure to maintain services during storms."
+    },
+    {
+      "title": "inspection",
+      "meaning": "осмотр",
+      "example": "A routine inspection revealed several cracks in the concrete foundation."
+    },
+    {
+      "title": "intensity",
+      "meaning": "интенсивность",
+      "example": "Most sensors recorded a steady decline in light intensity after sunset."
+    },
+    {
+      "title": "manipulation",
+      "meaning": "изменение, управление",
+      "example": "The experiment involved direct manipulation of the amount of light each plant received."
+    },
+    {
+      "title": "minimised",
+      "meaning": "свели к минимуму",
+      "example": "We minimised measurement error by calibrating the instruments each morning."
+    },
+    {
+      "title": "nuclear",
+      "meaning": "ядерный",
+      "example": "The report compares the operating costs of nuclear and hydroelectric power stations."
+    },
+    {
+      "title": "offset",
+      "meaning": "компенсировать",
+      "example": "Lower maintenance costs could offset the initial investment in new equipment."
+    },
+    {
+      "title": "paragraph",
+      "meaning": "абзац",
+      "example": "The final paragraph explains why the findings may apply to other regions."
+    },
+    {
+      "title": "plus",
+      "meaning": "плюс, с прибавлением",
+      "example": "The fee covered laboratory testing plus transport to the collection site."
+    },
+    {
+      "title": "practitioners",
+      "meaning": "практикующие специалисты",
+      "example": "The workshop brought together researchers and practitioners in urban planning."
+    },
+    {
+      "title": "predominantly",
+      "meaning": "преимущественно",
+      "example": "The participants were predominantly residents of small coastal towns."
+    },
+    {
+      "title": "prospect",
+      "meaning": "перспектива",
+      "example": "The prospect of higher energy costs influenced the investment decisions."
+    },
+    {
+      "title": "radical",
+      "meaning": "радикальный",
+      "example": "The reform involved a radical change in the way schools receive funding."
+    },
+    {
+      "title": "random",
+      "meaning": "случайный",
+      "example": "A random sample of households received the questionnaire in May."
+    },
+    {
+      "title": "reinforced",
+      "meaning": "подкрепили",
+      "example": "The interviews reinforced the conclusion that travel costs limited participation."
+    },
+    {
+      "title": "restore",
+      "meaning": "восстановить",
+      "example": "The project aims to restore wetlands along the lower stretch of the river."
+    },
+    {
+      "title": "revision",
+      "meaning": "пересмотр, правка",
+      "example": "The committee recommended a revision of the rules on data retention."
+    },
+    {
+      "title": "schedule",
+      "meaning": "график",
+      "example": "We adjusted the schedule to allow more time for field observations."
+    },
+    {
+      "title": "tension",
+      "meaning": "напряжённость",
+      "example": "The interviews revealed tension between local officials and community groups."
+    },
+    {
+      "title": "termination",
+      "meaning": "прекращение",
+      "example": "The contract specifies which costs are payable after early termination."
+    },
+    {
+      "title": "theme",
+      "meaning": "тема",
+      "example": "Access to affordable housing was a recurring theme in the interviews."
+    },
+    {
+      "title": "thereby",
+      "meaning": "тем самым",
+      "example": "The new layout shortened walking distances, thereby improving access to the clinic."
+    },
+    {
+      "title": "uniform",
+      "meaning": "одинаковый, единообразный",
+      "example": "All sites followed a uniform procedure for collecting soil samples."
+    },
+    {
+      "title": "vehicle",
+      "meaning": "транспортное средство",
+      "example": "Each vehicle was weighed before and after unloading."
+    },
+    {
+      "title": "via",
+      "meaning": "через, посредством",
+      "example": "Participants submitted their responses via a secure online portal."
+    },
+    {
+      "title": "virtually",
+      "meaning": "практически",
+      "example": "The revised method produced virtually identical results across the three laboratories."
+    },
+    {
+      "title": "visual",
+      "meaning": "визуальный",
+      "example": "A visual comparison of the maps revealed a shift in the flood boundary."
+    },
+    {
+      "title": "widespread",
+      "meaning": "широко распространённый",
+      "example": "The survey revealed widespread support for improving public transport."
+    }
+  ]
+}

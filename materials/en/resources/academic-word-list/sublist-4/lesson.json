@@ -1,0 +1,311 @@
+{
+  "format": "fluent-thread",
+  "version": 1,
+  "language": "en",
+  "topic": {
+    "title": "Academic Word List · Sublist 4",
+    "prompt": "Опиши исследование, его метод и результаты. Используй несколько слов из подсписка."
+  },
+  "words": [
+    {
+      "title": "access",
+      "meaning": "доступ",
+      "example": "Participants had access to the course materials for six weeks."
+    },
+    {
+      "title": "adequate",
+      "meaning": "достаточный",
+      "example": "The pilot study provided adequate evidence to justify a larger trial."
+    },
+    {
+      "title": "annual",
+      "meaning": "ежегодный",
+      "example": "The annual report compares household spending across five regions."
+    },
+    {
+      "title": "apparent",
+      "meaning": "заметный, очевидный",
+      "example": "The difference between the groups became apparent after the second round of interviews."
+    },
+    {
+      "title": "approximated",
+      "meaning": "приблизительно оценённый",
+      "example": "For earlier years, the population was approximated using census records from nearby districts."
+    },
+    {
+      "title": "attitudes",
+      "meaning": "взгляды, отношение",
+      "example": "The survey measured attitudes toward remote work among new employees."
+    },
+    {
+      "title": "attributed",
+      "meaning": "объяснили, приписали",
+      "example": "The authors attributed the drop in attendance to a change in the bus schedule."
+    },
+    {
+      "title": "civil",
+      "meaning": "гражданский",
+      "example": "The legal review focused on civil disputes over access to public records."
+    },
+    {
+      "title": "code",
+      "meaning": "код",
+      "example": "The research team published the code used to produce the figures."
+    },
+    {
+      "title": "commitment",
+      "meaning": "обязательство, готовность выполнять его",
+      "example": "The agreement renewed the university's commitment to open access publishing."
+    },
+    {
+      "title": "communication",
+      "meaning": "общение, обмен информацией",
+      "example": "Regular communication between the teams helped resolve discrepancies in the records."
+    },
+    {
+      "title": "concentration",
+      "meaning": "концентрация",
+      "example": "The concentration of salt in the samples varied with distance from the coast."
+    },
+    {
+      "title": "conference",
+      "meaning": "конференция",
+      "example": "The lead author presented the preliminary findings at an education conference."
+    },
+    {
+      "title": "contrast",
+      "meaning": "контраст, резкое различие",
+      "example": "The archive reveals a sharp contrast between national policy and local practice."
+    },
+    {
+      "title": "cycle",
+      "meaning": "цикл",
+      "example": "The budget cycle begins with estimates from each department."
+    },
+    {
+      "title": "debate",
+      "meaning": "дискуссия, обсуждение",
+      "example": "The findings reopened the debate over how schools should measure progress."
+    },
+    {
+      "title": "despite",
+      "meaning": "несмотря на",
+      "example": "The study reached its recruitment target despite a late start."
+    },
+    {
+      "title": "dimensions",
+      "meaning": "измерения, аспекты",
+      "example": "The questionnaire covered three dimensions of job satisfaction."
+    },
+    {
+      "title": "domestic",
+      "meaning": "внутренний, внутри страны",
+      "example": "Domestic demand rose while exports remained steady."
+    },
+    {
+      "title": "emerged",
+      "meaning": "возник, выявился",
+      "example": "A clear pattern emerged when the responses were grouped by age."
+    },
+    {
+      "title": "error",
+      "meaning": "ошибка",
+      "example": "An error in the survey software caused some responses to be recorded twice."
+    },
+    {
+      "title": "ethnic",
+      "meaning": "этнический",
+      "example": "The report examined differences in access to housing across ethnic groups."
+    },
+    {
+      "title": "goals",
+      "meaning": "цели",
+      "example": "The goals for the first year were to raise attendance and shorten waiting times."
+    },
+    {
+      "title": "granted",
+      "meaning": "предоставили, дали",
+      "example": "The archive granted the researchers permission to inspect the original records."
+    },
+    {
+      "title": "hence",
+      "meaning": "поэтому, следовательно",
+      "example": "The original records were incomplete, hence the use of a second data source."
+    },
+    {
+      "title": "hypothesis",
+      "meaning": "гипотеза",
+      "example": "The experiment tested the hypothesis that shorter lessons improve recall."
+    },
+    {
+      "title": "implementation",
+      "meaning": "внедрение, реализация",
+      "example": "The evaluation tracked the implementation of the new attendance policy in twelve schools."
+    },
+    {
+      "title": "implications",
+      "meaning": "последствия, выводы",
+      "example": "The findings have implications for how rural clinics schedule appointments."
+    },
+    {
+      "title": "imposed",
+      "meaning": "ввёл, установил",
+      "example": "The agency imposed new reporting requirements on large suppliers."
+    },
+    {
+      "title": "integration",
+      "meaning": "интеграция, объединение",
+      "example": "The integration of two databases reduced duplicate records."
+    },
+    {
+      "title": "internal",
+      "meaning": "внутренний",
+      "example": "An internal review found inconsistencies in how costs were recorded."
+    },
+    {
+      "title": "investigation",
+      "meaning": "расследование, исследование",
+      "example": "The investigation examined why water levels fell in three nearby wells."
+    },
+    {
+      "title": "job",
+      "meaning": "работа, должность",
+      "example": "Each job listed in the survey required at least some training."
+    },
+    {
+      "title": "label",
+      "meaning": "метка, обозначение",
+      "example": "Each sample received a label with its collection date."
+    },
+    {
+      "title": "mechanism",
+      "meaning": "механизм",
+      "example": "The study examined the mechanism that allows seeds to survive periods of drought."
+    },
+    {
+      "title": "obvious",
+      "meaning": "очевидный",
+      "example": "The most obvious difference between the two samples was their size."
+    },
+    {
+      "title": "occupational",
+      "meaning": "профессиональный, связанный с работой",
+      "example": "The survey recorded occupational injuries in small manufacturing firms."
+    },
+    {
+      "title": "option",
+      "meaning": "вариант",
+      "example": "The committee considered a lower-cost option for storing the records."
+    },
+    {
+      "title": "output",
+      "meaning": "объём производства, выпуск",
+      "example": "Factory output increased in the months after the equipment upgrade."
+    },
+    {
+      "title": "overall",
+      "meaning": "общий, совокупный",
+      "example": "The overall response rate reached 72 percent."
+    },
+    {
+      "title": "parallel",
+      "meaning": "параллельный",
+      "example": "A parallel study in a neighboring district collected data from parents."
+    },
+    {
+      "title": "parameters",
+      "meaning": "параметры",
+      "example": "The model's parameters were estimated from five years of observations."
+    },
+    {
+      "title": "phase",
+      "meaning": "этап, фаза",
+      "example": "The first phase of the project focused on collecting baseline data."
+    },
+    {
+      "title": "predicted",
+      "meaning": "предсказал, спрогнозировал",
+      "example": "The model predicted a rise in demand during the winter months."
+    },
+    {
+      "title": "principal",
+      "meaning": "главный, основной",
+      "example": "The principal reason for the delay was a shortage of trained staff."
+    },
+    {
+      "title": "prior",
+      "meaning": "предшествующий, предыдущий",
+      "example": "The analysis took account of each participant's prior experience with the software."
+    },
+    {
+      "title": "professional",
+      "meaning": "профессиональный",
+      "example": "The interviews explored how nurses maintain their professional skills throughout their careers."
+    },
+    {
+      "title": "project",
+      "meaning": "проект",
+      "example": "The project brought together researchers from three universities."
+    },
+    {
+      "title": "promote",
+      "meaning": "способствовать, содействовать",
+      "example": "The initiative aims to promote collaboration between schools and local libraries."
+    },
+    {
+      "title": "regime",
+      "meaning": "режим, система регулирования",
+      "example": "The new tax regime reduced reporting requirements for small businesses."
+    },
+    {
+      "title": "resolution",
+      "meaning": "урегулирование, разрешение",
+      "example": "The report recommends mediation to speed up the resolution of workplace disputes."
+    },
+    {
+      "title": "retained",
+      "meaning": "сохранила, оставила",
+      "example": "The team retained the original categories to allow comparisons over time."
+    },
+    {
+      "title": "series",
+      "meaning": "серия, ряд",
+      "example": "A series of interviews documented how residents adapted to the change."
+    },
+    {
+      "title": "statistics",
+      "meaning": "статистические данные",
+      "example": "The report uses official statistics to track changes in household income."
+    },
+    {
+      "title": "status",
+      "meaning": "статус, положение",
+      "example": "Students could check the status of their applications through the university portal."
+    },
+    {
+      "title": "stress",
+      "meaning": "стресс, напряжение",
+      "example": "The researchers measured stress levels before and after the exam period."
+    },
+    {
+      "title": "subsequent",
+      "meaning": "последующий",
+      "example": "A subsequent analysis separated the results by age group."
+    },
+    {
+      "title": "sum",
+      "meaning": "сумма",
+      "example": "The sum of the individual payments matched the amount in the annual accounts."
+    },
+    {
+      "title": "summary",
+      "meaning": "краткое изложение, сводка",
+      "example": "The executive summary lists the main findings and their practical implications."
+    },
+    {
+      "title": "undertaken",
+      "meaning": "проведённый, предпринятый",
+      "example": "The review was undertaken to assess how well the policy worked in rural schools."
+    }
+  ]
+}

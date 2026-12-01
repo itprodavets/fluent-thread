@@ -1,0 +1,311 @@
+{
+  "format": "fluent-thread",
+  "version": 1,
+  "language": "en",
+  "topic": {
+    "title": "Academic Word List · Sublist 2",
+    "prompt": "Опиши исследование, его метод и результаты. Используй несколько слов из подсписка."
+  },
+  "words": [
+    {
+      "title": "achieve",
+      "meaning": "достичь",
+      "example": "To achieve comparable response rates, all four teams used the same recruitment procedure."
+    },
+    {
+      "title": "acquisition",
+      "meaning": "усвоение",
+      "example": "Regular exposure to academic texts supports the acquisition of new vocabulary."
+    },
+    {
+      "title": "administration",
+      "meaning": "администрация",
+      "example": "The university administration commissioned a review of student housing."
+    },
+    {
+      "title": "affect",
+      "meaning": "влиять на",
+      "example": "Small changes in humidity can affect the accuracy of the measurements."
+    },
+    {
+      "title": "appropriate",
+      "meaning": "подходящий",
+      "example": "A paired test was appropriate because each participant was measured twice."
+    },
+    {
+      "title": "aspects",
+      "meaning": "аспекты",
+      "example": "The questionnaire covered three aspects of well-being: sleep, stress, and social support."
+    },
+    {
+      "title": "assistance",
+      "meaning": "помощь",
+      "example": "Participants could request assistance if they had difficulty reading the form."
+    },
+    {
+      "title": "categories",
+      "meaning": "категории",
+      "example": "The researchers sorted the responses into five categories before comparing their frequency."
+    },
+    {
+      "title": "chapter",
+      "meaning": "глава",
+      "example": "The final chapter examines the implications of the findings for local policy."
+    },
+    {
+      "title": "commission",
+      "meaning": "комиссия",
+      "example": "The commission reviewed testimony from residents in all six districts."
+    },
+    {
+      "title": "community",
+      "meaning": "местное сообщество",
+      "example": "Members of the community helped identify gaps in public transport."
+    },
+    {
+      "title": "complex",
+      "meaning": "сложный",
+      "example": "The relationship between housing costs and migration is more complex than the model suggests."
+    },
+    {
+      "title": "computer",
+      "meaning": "компьютер",
+      "example": "The same computer was used to record the timing of each response."
+    },
+    {
+      "title": "conclusion",
+      "meaning": "вывод",
+      "example": "The authors reached the same conclusion using a different statistical model."
+    },
+    {
+      "title": "conduct",
+      "meaning": "проводить",
+      "example": "The team will conduct a follow-up survey at the end of the semester."
+    },
+    {
+      "title": "consequences",
+      "meaning": "последствия",
+      "example": "The report considers the long-term consequences of reduced funding."
+    },
+    {
+      "title": "construction",
+      "meaning": "строительство",
+      "example": "Bridge construction changed the flow of traffic through nearby villages."
+    },
+    {
+      "title": "consumer",
+      "meaning": "потребитель",
+      "example": "The survey asked each consumer how often they compared prices before making a purchase."
+    },
+    {
+      "title": "credit",
+      "meaning": "кредит",
+      "example": "Access to credit allowed small firms to invest in new equipment."
+    },
+    {
+      "title": "cultural",
+      "meaning": "культурный",
+      "example": "The interview schedule was adapted to suit the cultural context of each site."
+    },
+    {
+      "title": "design",
+      "meaning": "план исследования",
+      "example": "The study design allowed the team to compare changes across three age groups."
+    },
+    {
+      "title": "distinction",
+      "meaning": "различие",
+      "example": "The analysis draws a distinction between short-term and permanent employment."
+    },
+    {
+      "title": "elements",
+      "meaning": "элементы",
+      "example": "Each lesson included two elements shared across all versions of the course."
+    },
+    {
+      "title": "equation",
+      "meaning": "уравнение",
+      "example": "The equation gives the expected temperature at any point along the pipe."
+    },
+    {
+      "title": "evaluation",
+      "meaning": "оценка",
+      "example": "The evaluation compared outcomes before and after the new curriculum was introduced."
+    },
+    {
+      "title": "features",
+      "meaning": "особенности",
+      "example": "The review identifies features that make public buildings easier to navigate."
+    },
+    {
+      "title": "final",
+      "meaning": "итоговый",
+      "example": "The final report summarizes the evidence collected during the two-year study."
+    },
+    {
+      "title": "focus",
+      "meaning": "основное внимание",
+      "example": "The main focus of the study was the transition from school to work."
+    },
+    {
+      "title": "impact",
+      "meaning": "влияние",
+      "example": "The impact of the subsidy varied with household income."
+    },
+    {
+      "title": "injury",
+      "meaning": "травма",
+      "example": "The study recorded the time each athlete needed to recover from an injury."
+    },
+    {
+      "title": "institute",
+      "meaning": "институт",
+      "example": "The institute maintains an archive of regional census records."
+    },
+    {
+      "title": "investment",
+      "meaning": "инвестиции",
+      "example": "Investment in drainage reduced the number of days that fields remained flooded."
+    },
+    {
+      "title": "items",
+      "meaning": "пункты",
+      "example": "The first six items on the questionnaire asked about travel habits."
+    },
+    {
+      "title": "journal",
+      "meaning": "научный журнал",
+      "example": "The journal requires authors to describe how they selected their sample."
+    },
+    {
+      "title": "maintenance",
+      "meaning": "техническое обслуживание",
+      "example": "Regular maintenance helped prevent measurement errors during the field season."
+    },
+    {
+      "title": "normal",
+      "meaning": "нормальный",
+      "example": "Measurements returned to the normal range once the room temperature stabilized."
+    },
+    {
+      "title": "obtained",
+      "meaning": "получили",
+      "example": "The researchers obtained daily rainfall records from six weather stations."
+    },
+    {
+      "title": "participation",
+      "meaning": "участие",
+      "example": "Participation increased after the workshops moved to Saturday mornings."
+    },
+    {
+      "title": "perceived",
+      "meaning": "воспринимаемый",
+      "example": "The survey measured perceived barriers to accessing childcare."
+    },
+    {
+      "title": "positive",
+      "meaning": "положительный",
+      "example": "The analysis found a positive association between sleep duration and test scores."
+    },
+    {
+      "title": "potential",
+      "meaning": "потенциальный",
+      "example": "The report identifies two potential sources of bias in the survey."
+    },
+    {
+      "title": "previous",
+      "meaning": "предыдущий",
+      "example": "The current sample covers a wider age range than the previous sample."
+    },
+    {
+      "title": "primary",
+      "meaning": "основной",
+      "example": "The primary aim of the study was to measure changes in reading fluency."
+    },
+    {
+      "title": "purchase",
+      "meaning": "покупка",
+      "example": "Each purchase was recorded with its date, price, and product category."
+    },
+    {
+      "title": "range",
+      "meaning": "диапазон",
+      "example": "The instrument can measure temperatures over a wide range."
+    },
+    {
+      "title": "region",
+      "meaning": "регион",
+      "example": "The region has experienced larger seasonal variations in rainfall since 2010."
+    },
+    {
+      "title": "regulations",
+      "meaning": "нормативные требования",
+      "example": "The new regulations require annual inspections of laboratory equipment."
+    },
+    {
+      "title": "relevant",
+      "meaning": "относящийся к теме",
+      "example": "The review included all studies relevant to the research question."
+    },
+    {
+      "title": "resident",
+      "meaning": "житель",
+      "example": "Each resident received one invitation to take part in the survey."
+    },
+    {
+      "title": "resources",
+      "meaning": "ресурсы",
+      "example": "The curriculum provides resources for students who need additional practice."
+    },
+    {
+      "title": "restricted",
+      "meaning": "ограничили",
+      "example": "The researchers restricted the analysis to households with complete records."
+    },
+    {
+      "title": "security",
+      "meaning": "безопасность",
+      "example": "The audit identified gaps in the security of student records."
+    },
+    {
+      "title": "sought",
+      "meaning": "стремились",
+      "example": "The researchers sought to explain why attendance declined in the second term."
+    },
+    {
+      "title": "select",
+      "meaning": "отбирать",
+      "example": "The team used a random number generator to select schools for the study."
+    },
+    {
+      "title": "site",
+      "meaning": "площадка",
+      "example": "The site was chosen because it contained several soil types in a small area."
+    },
+    {
+      "title": "strategies",
+      "meaning": "стратегии",
+      "example": "The authors compared two strategies for reducing electricity use in schools."
+    },
+    {
+      "title": "survey",
+      "meaning": "опрос",
+      "example": "The survey asked tenants how often they used shared spaces."
+    },
+    {
+      "title": "text",
+      "meaning": "текст",
+      "example": "Each student read the same text before answering the comprehension questions."
+    },
+    {
+      "title": "traditional",
+      "meaning": "традиционный",
+      "example": "The study compared a traditional lecture with a discussion-based class."
+    },
+    {
+      "title": "transfer",
+      "meaning": "перенос",
+      "example": "The researchers assessed transfer of learning by asking students to solve an unfamiliar problem."
+    }
+  ]
+}
