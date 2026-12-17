@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-16",
+  "asOf": "2026-12-18",
   "programs": [
     {
       "name": "ACE TEFL",
@@ -146,7 +146,7 @@
       "cost": "Бесплатно",
       "category": "free",
       "registration": "Анкета",
-      "details": "Выбрать уровень и онлайн-группу. Сверить даты на странице школы. Минимальный возраст 16 лет.",
+      "details": "Выбрать уровень и онлайн-группу. Школа опубликовала даты подготовки преподавателей на 2027 год. Расписание бесплатных групп для учеников уточняйте отдельно. Минимальный возраст 16 лет.",
       "level": "A1, A2, B1 и B2; уровни зависят от набора.",
       "link": "https://forms.office.com/r/kiVWX2en9Y",
       "site": "https://ihbangkok.com/free-online-lessons/"
@@ -156,7 +156,7 @@
       "cost": "Бесплатно",
       "category": "free",
       "registration": "Анкета",
-      "details": "На странице выбрать нужный уровень и заполнить форму. Проверить актуальные даты: известный B2/C1 слот заходит за полночь SGT.",
+      "details": "Онлайн-блоки B2 идут с 30 января по 10 апреля, с 19 июня по 28 августа и с 25 сентября по 27 ноября 2027 года, пн и ср 17:30–20:00 по Бухаресту. На каждый уровень отводится 5 недель, точные даты сообщат после теста. Блоки B2/C1 идут с 9 февраля по 22 мая и с 15 сентября по 27 ноября, вт и чт 19:00–21:00 по Бухаресту. В Сингапуре оба варианта заканчиваются после полуночи.",
       "level": "B2 и C1 в известном наборе. Для A1–B1 пройти тест и уточнить группы у школы.",
       "link": "https://ih.ro/en/cursuri-de-engleza-gratuite/#formular-inscriere",
       "site": "https://ih.ro/en/cursuri-de-engleza-gratuite/"
@@ -180,6 +180,16 @@
       "level": "Elementary, Pre-intermediate, Intermediate, Upper-intermediate и Advanced. Даты зависят от группы.",
       "link": "https://universityprogrammes.smartschoolsupport.com/tpreg/",
       "site": "https://universityprogrammes.smartschoolsupport.com/englishclass/"
+    },
+    {
+      "name": "ILSC Canada (Montréal CELTA)",
+      "cost": "Бесплатно",
+      "category": "free",
+      "registration": "Отдельная форма на каждый поток",
+      "details": "Утренние онлайн-потоки в Сингапуре идут с 10 июля по 4 сентября и с 23 октября по 18 декабря 2027 года. Занятия по пт и сб 06:00–08:30, с 12 ноября 07:00–09:30. Весенние потоки заканчиваются после полуночи по Сингапуру. Приглашение в WhatsApp присылают за 1–2 недели до старта.",
+      "level": "От Pre-intermediate до B2. Возраст 18+. Наличие группы зависит от набора.",
+      "link": "https://celta.ilsc.com/free-english-classes/#online-classes",
+      "site": "https://celta.ilsc.com/free-english-classes/"
     },
     {
       "name": "Langclub",
@@ -226,7 +236,7 @@
       "cost": "Бесплатно",
       "category": "free",
       "registration": "Набор по расписанию",
-      "details": "На странице Free English открыть даты курса и использовать инструкцию к выбранной группе. 18+.",
+      "details": "Онлайн-блок 3 апреля – 15 июня 2027, вт и чт 18:00–20:00 по расписанию NILE. В Сингапуре занятия проходят после полуночи. Для записи нужен короткий тест.",
       "level": "B2; 18+, до 12 участников",
       "link": "https://www.nile-elt.com/products/FreeEnglish",
       "site": "https://www.nile-elt.com/products/FreeEnglish"
@@ -246,7 +256,7 @@
       "cost": "€0 за весь курс группы",
       "category": "free",
       "registration": "Весь курс группы — €0",
-      "details": "Билет Eventzilla за €0 покрывает курс выбранной группы. Если запись закрыта, спросить о следующем наборе: ecocourses@oxfordhousebcn.com.",
+      "details": "В 2027 году дневные группы B2/C1 идут по пятницам до 12 марта и по воскресеньям до 28 февраля. Время Сингапура 17:00–20:10. Билет Eventzilla за €0 покрывает весь курс группы. Праздничные исключения и места уточняйте у организатора.",
       "level": "A2/B1 и B2/C1; наличие мест уточнить.",
       "link": "https://myliveclassroom.eventzilla.net/e/2138600686",
       "site": "https://myliveclassroom.eventzilla.net/e/2138600686"
@@ -305,11 +315,21 @@
       "name": "RMIT UP",
       "cost": "Бесплатно",
       "category": "free",
-      "registration": "Набор 2027",
-      "details": "На странице RMIT проверить ближайший онлайн-цикл. Допуск из-за рубежа нужно уточнить.",
-      "level": "B2; не курс C1/C2",
+      "registration": "Заявка на участие",
+      "details": "Все часы указаны по Сингапуру. 23 марта – 27 мая 2027, вт и чт 14:00–16:00, с 6 апреля 15:00–17:00. 12 июля – 13 августа, пн, вт, чт и пт 12:00–14:00. 24 августа – 28 октября, вт и чт 15:00–17:00, с 5 октября 14:00–16:00. Подать заявку на сайте. Школа сообщает о наличии места отдельно.",
+      "level": "Pre-intermediate и Upper-intermediate (B2)",
       "link": "https://www.rmit.edu.au/study-with-us/levels-of-study/pre-university-study/english-language/celta/free-australian-english-classes",
       "site": "https://www.rmit.edu.au/study-with-us/levels-of-study/pre-university-study/english-language/celta/free-australian-english-classes"
+    },
+    {
+      "name": "South Australian College of English (SACE)",
+      "cost": "Бесплатно",
+      "category": "free",
+      "registration": "Анкета и подтверждение расписания",
+      "details": "Бесплатный онлайн-курс длится 5 недель. Школа требует посещать минимум 90% занятий. 8 февраля 2027 начинается подготовка преподавателей CELTA. Даты и часы группы для учеников школа публикует отдельно.",
+      "level": "Pre-intermediate и Upper-intermediate (B2)",
+      "link": "https://sace.edu.au/free-english-course/",
+      "site": "https://sace.edu.au/cambridge-celta-online/"
     },
     {
       "name": "Speaking Club",
@@ -326,8 +346,8 @@
       "cost": "Бесплатно",
       "category": "free",
       "registration": "Анкета",
-      "details": "Указать уровень и дождаться, пока школа предложит группу. Наличие мест нужно подтвердить.",
-      "level": "Организатор указывает A2, B2 и C1. Известный онлайн-курс — B2; даты A2 уточнить.",
+      "details": "Субботние группы B2 и Advanced идут с 9 января по 13 февраля 2027 года, 18:00–21:15 по Сингапуру. Воскресная группа B2 занимается 10 и 17 января, 14:00–17:00 по Сингапуру. Место и ссылку подтверждает школа.",
+      "level": "A2, B2 и Advanced (C1). Уровни зависят от набора.",
       "link": "https://forms.cloud.microsoft/e/Cnpg9wczLL",
       "site": "https://www.meetup.com/free-english-lessons-stafford-house/"
     },
@@ -336,10 +356,20 @@
       "cost": "Бесплатно",
       "category": "free",
       "registration": "Анкета",
-      "details": "Заполнить форму и в ответе координатору выбрать часовой пояс и уровень. Для B2 спросить Upper-intermediate. 18+.",
+      "details": "С 12 января 2027 года по вт–пт 07:30–09:45 (Нью-Йорк, ESTPT) или 10:30–12:45 (Лос-Анджелес, PSTPT) по Сингапуру. С 23 января по субботам 18:00–21:15 (Лондон, UKSS). Выбрать группу в анкете или написать координатору с кодом. 18+.",
       "level": "Подтверждена Upper-intermediate. Более начальные группы уточнить у координатора.",
       "link": "https://4i4d9.share.hsforms.com/2GTDQYBIjRTmHonHUe_WuLQ",
       "site": "https://www.teachinghouse.com/"
+    },
+    {
+      "name": "University College Cork — Language Centre",
+      "cost": "Бесплатно",
+      "category": "free",
+      "registration": "Запрос анкеты по email и тест",
+      "details": "Летний онлайн-курс 28 июня – 29 июля 2027, пн–чт 21:30–23:30 по Сингапуру. Зимний курс по вт и чт указан на сайте с расходящимися датами и заканчивается в 00:30 по Сингапуру. Для анкеты написать с темой Free English Course.",
+      "level": "A2, B1 и B2. Уровень определяет короткий тест.",
+      "link": "mailto:r.flynn@ucc.ie?subject=Free%20English%20Course",
+      "site": "https://www.ucc.ie/en/esol/teach-train/freeenglishlessonstaughtbytraineeteachers/"
     },
     {
       "name": "UUCA ESOL",

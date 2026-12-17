@@ -7,6 +7,10 @@ const categories = [
   ['self', 'Самостоятельно'], ['check', 'Уточнить набор или цену'], ['paid', 'Платные']
 ] as const;
 
+const directoryDate = new Date(directory.asOf).toLocaleDateString('ru-RU', {
+  day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'
+});
+
 export function SchoolDirectory() {
   const [category, choose] = useState<string>('all');
   const [query, search] = useState('');
@@ -16,7 +20,7 @@ export function SchoolDirectory() {
   return <><Heading title="Школы и курсы" detail="Каталог программ английского с условиями участия и ссылками для записи." />
   <section className="school-directory" aria-label="Школы и программы">
     <div className="directory-controls">
-      <p className="sub">Данные каталога на 16 ноября 2026. Ближайший набор и доступ из Сингапура проверяй у организатора.</p>
+      <p className="sub">Последнее обновление — {directoryDate} Расписание и наличие мест уточняйте у организатора.</p>
       <label>Найти школу, уровень или формат<input type="search" value={query} onChange={event => search(event.target.value)} /></label>
       <div className="actions" role="group" aria-label="Условия участия">
         {categories.map(([id, label]) => <button key={id} type="button" aria-pressed={category === id} onClick={() => choose(id)}>{label}</button>)}
